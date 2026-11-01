@@ -1,0 +1,212 @@
+[
+  {
+    "file": "01_peak_escape_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      630,
+      622,
+      6374,
+      6063
+    ],
+    "transparent_pixels": 27623883,
+    "partial_alpha_pixels": 1024774,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "02_tidal_days_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      558,
+      603,
+      6360,
+      6063
+    ],
+    "transparent_pixels": 31790987,
+    "partial_alpha_pixels": 832671,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "03_desert_roamer_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      675,
+      686,
+      6267,
+      6063
+    ],
+    "transparent_pixels": 28851850,
+    "partial_alpha_pixels": 963372,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "04_camp_slow_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      709,
+      611,
+      6423,
+      6063
+    ],
+    "transparent_pixels": 28635177,
+    "partial_alpha_pixels": 957907,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "05_lake_silence_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      640,
+      639,
+      6364,
+      6063
+    ],
+    "transparent_pixels": 29204238,
+    "partial_alpha_pixels": 939181,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "06_coastal_miles_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      738,
+      673,
+      6311,
+      6063
+    ],
+    "transparent_pixels": 29822825,
+    "partial_alpha_pixels": 703695,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "07_pedal_free_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      611,
+      593,
+      6393,
+      6063
+    ],
+    "transparent_pixels": 30459567,
+    "partial_alpha_pixels": 2371843,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "08_island_drift_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      637,
+      643,
+      6401,
+      6063
+    ],
+    "transparent_pixels": 29385268,
+    "partial_alpha_pixels": 932002,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "09_river_bound_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      640,
+      629,
+      6269,
+      6063
+    ],
+    "transparent_pixels": 29307076,
+    "partial_alpha_pixels": 888514,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "10_trail_buddy_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      588,
+      616,
+      6420,
+      6063
+    ],
+    "transparent_pixels": 31575643,
+    "partial_alpha_pixels": 794983,
+    "corner_alpha_zero": true
+  }
+]

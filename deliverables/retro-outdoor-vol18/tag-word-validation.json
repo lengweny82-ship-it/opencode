@@ -1,0 +1,3286 @@
+{
+  "total_tags": 600,
+  "maximum_words": 2,
+  "validation": [
+    {
+      "design": "01_peak_escape",
+      "language": "English",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "mountain escape",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "alpine peaks",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "winding trail",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "pine trees",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "teal mountains",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "rust orange",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "curved lettering",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "weathered ink",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "hiking mood",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "wilderness badge",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "retro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "outdoor art",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "nature art",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "sunset",
+          "words": 1,
+          "characters": 6
+        }
+      ]
+    },
+    {
+      "design": "01_peak_escape",
+      "language": "Deutsch",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "Bergflucht",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "Alpengipfel",
+          "words": 1,
+          "characters": 11
+        },
+        {
+          "tag": "gewundener Pfad",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "Kiefern",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "türkise Berge",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "Rostorange",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "gebogene Schrift",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "verwitterte Druckoptik",
+          "words": 2,
+          "characters": 22
+        },
+        {
+          "tag": "Wanderstimmung",
+          "words": 1,
+          "characters": 14
+        },
+        {
+          "tag": "Wildnisemblem",
+          "words": 1,
+          "characters": 13
+        },
+        {
+          "tag": "Retro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "Vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "Outdoor Kunst",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "Naturmotiv",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "Sonnenuntergang",
+          "words": 1,
+          "characters": 15
+        }
+      ]
+    },
+    {
+      "design": "01_peak_escape",
+      "language": "Français",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "évasion montagne",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "sommets alpins",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "sentier sinueux",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "pins",
+          "words": 1,
+          "characters": 4
+        },
+        {
+          "tag": "montagnes turquoise",
+          "words": 2,
+          "characters": 19
+        },
+        {
+          "tag": "orange rouille",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "lettres courbes",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "encre patinée",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "esprit randonnée",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "écusson sauvage",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "rétro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "plein air",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "nature",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "soleil couchant",
+          "words": 2,
+          "characters": 15
+        }
+      ]
+    },
+    {
+      "design": "01_peak_escape",
+      "language": "Español",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "escapada montañera",
+          "words": 2,
+          "characters": 18
+        },
+        {
+          "tag": "cumbres alpinas",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "sendero sinuoso",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "pinos",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "montañas turquesa",
+          "words": 2,
+          "characters": 17
+        },
+        {
+          "tag": "naranja óxido",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "letras curvas",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "tinta desgastada",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "espíritu senderista",
+          "words": 2,
+          "characters": 19
+        },
+        {
+          "tag": "emblema silvestre",
+          "words": 2,
+          "characters": 17
+        },
+        {
+          "tag": "retro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "aire libre",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "naturaleza",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "atardecer",
+          "words": 1,
+          "characters": 9
+        }
+      ]
+    },
+    {
+      "design": "02_tidal_days",
+      "language": "English",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "ocean waves",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "curling wave",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "tiny sailboat",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "seabirds",
+          "words": 1,
+          "characters": 8
+        },
+        {
+          "tag": "cream foam",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "teal water",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "striped sky",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "curved lettering",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "weathered print",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "coastal calm",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "retro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "outdoor art",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "nature art",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "sunset",
+          "words": 1,
+          "characters": 6
+        }
+      ]
+    },
+    {
+      "design": "02_tidal_days",
+      "language": "Deutsch",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "Meereswellen",
+          "words": 1,
+          "characters": 12
+        },
+        {
+          "tag": "brechende Welle",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "kleines Segelboot",
+          "words": 2,
+          "characters": 17
+        },
+        {
+          "tag": "Seevögel",
+          "words": 1,
+          "characters": 8
+        },
+        {
+          "tag": "cremefarbener Schaum",
+          "words": 2,
+          "characters": 20
+        },
+        {
+          "tag": "türkises Wasser",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "gestreifter Himmel",
+          "words": 2,
+          "characters": 18
+        },
+        {
+          "tag": "gebogene Schrift",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "verwitterte Druckoptik",
+          "words": 2,
+          "characters": 22
+        },
+        {
+          "tag": "Küstenruhe",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "Retro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "Vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "Outdoor Kunst",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "Naturmotiv",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "Sonnenuntergang",
+          "words": 1,
+          "characters": 15
+        }
+      ]
+    },
+    {
+      "design": "02_tidal_days",
+      "language": "Français",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "vagues océaniques",
+          "words": 2,
+          "characters": 17
+        },
+        {
+          "tag": "vague courbée",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "petit voilier",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "oiseaux marins",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "écume crème",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "eau turquoise",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "ciel rayé",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "lettres courbes",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "impression patinée",
+          "words": 2,
+          "characters": 18
+        },
+        {
+          "tag": "calme côtier",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "rétro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "plein air",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "nature",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "soleil couchant",
+          "words": 2,
+          "characters": 15
+        }
+      ]
+    },
+    {
+      "design": "02_tidal_days",
+      "language": "Español",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "olas oceánicas",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "ola curvada",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "velero pequeño",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "aves marinas",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "espuma crema",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "agua turquesa",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "cielo rayado",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "letras curvas",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "estampado desgastado",
+          "words": 2,
+          "characters": 20
+        },
+        {
+          "tag": "calma costera",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "retro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "aire libre",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "naturaleza",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "atardecer",
+          "words": 1,
+          "characters": 9
+        }
+      ]
+    },
+    {
+      "design": "03_desert_roamer",
+      "language": "English",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "desert badge",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "saguaro cactus",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "distant mesas",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "winding path",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "agave",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "ochre sand",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "coral stripes",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "curved lettering",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "weathered ink",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "open country",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "retro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "outdoor art",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "nature art",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "sunset",
+          "words": 1,
+          "characters": 6
+        }
+      ]
+    },
+    {
+      "design": "03_desert_roamer",
+      "language": "Deutsch",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "Wüstenmotiv",
+          "words": 1,
+          "characters": 11
+        },
+        {
+          "tag": "Saguarokakteen",
+          "words": 1,
+          "characters": 14
+        },
+        {
+          "tag": "ferne Tafelberge",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "gewundener Pfad",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "Agave",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "ockerfarbener Sand",
+          "words": 2,
+          "characters": 18
+        },
+        {
+          "tag": "korallfarbene Streifen",
+          "words": 2,
+          "characters": 22
+        },
+        {
+          "tag": "gebogene Schrift",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "verwitterte Druckoptik",
+          "words": 2,
+          "characters": 22
+        },
+        {
+          "tag": "weites Land",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "Retro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "Vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "Outdoor Kunst",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "Naturmotiv",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "Sonnenuntergang",
+          "words": 1,
+          "characters": 15
+        }
+      ]
+    },
+    {
+      "design": "03_desert_roamer",
+      "language": "Français",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "désert rétro",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "cactus saguaro",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "mesas lointaines",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "sentier sinueux",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "agave",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "sable ocre",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "rayures corail",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "lettres courbes",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "encre patinée",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "grands espaces",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "rétro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "plein air",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "nature",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "soleil couchant",
+          "words": 2,
+          "characters": 15
+        }
+      ]
+    },
+    {
+      "design": "03_desert_roamer",
+      "language": "Español",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "desierto retro",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "cactus saguaro",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "mesetas lejanas",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "sendero sinuoso",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "agave",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "arena ocre",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "franjas coral",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "letras curvas",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "tinta desgastada",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "espacios abiertos",
+          "words": 2,
+          "characters": 17
+        },
+        {
+          "tag": "retro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "aire libre",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "naturaleza",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "atardecer",
+          "words": 1,
+          "characters": 9
+        }
+      ]
+    },
+    {
+      "design": "04_camp_slow",
+      "language": "English",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "camping life",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "canvas tent",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "small campfire",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "tall pines",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "forest hills",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "ochre canvas",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "warm stripes",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "curved lettering",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "weathered ink",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "slow evenings",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "retro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "outdoor art",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "nature art",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "sunset",
+          "words": 1,
+          "characters": 6
+        }
+      ]
+    },
+    {
+      "design": "04_camp_slow",
+      "language": "Deutsch",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "Campingleben",
+          "words": 1,
+          "characters": 12
+        },
+        {
+          "tag": "Leinenzelt",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "kleines Lagerfeuer",
+          "words": 2,
+          "characters": 18
+        },
+        {
+          "tag": "hohe Kiefern",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "Waldhügel",
+          "words": 1,
+          "characters": 9
+        },
+        {
+          "tag": "ockerfarbenes Zelttuch",
+          "words": 2,
+          "characters": 22
+        },
+        {
+          "tag": "warme Streifen",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "gebogene Schrift",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "verwitterte Druckoptik",
+          "words": 2,
+          "characters": 22
+        },
+        {
+          "tag": "langsame Abende",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "Retro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "Vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "Outdoor Kunst",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "Naturmotiv",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "Sonnenuntergang",
+          "words": 1,
+          "characters": 15
+        }
+      ]
+    },
+    {
+      "design": "04_camp_slow",
+      "language": "Français",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "camping",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "tente toile",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "petit feu",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "grands pins",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "collines boisées",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "toile ocre",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "rayures chaudes",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "lettres courbes",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "encre patinée",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "soirées tranquilles",
+          "words": 2,
+          "characters": 19
+        },
+        {
+          "tag": "rétro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "plein air",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "nature",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "soleil couchant",
+          "words": 2,
+          "characters": 15
+        }
+      ]
+    },
+    {
+      "design": "04_camp_slow",
+      "language": "Español",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "vida campista",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "tienda lona",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "fogata pequeña",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "pinos altos",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "colinas boscosas",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "lona ocre",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "franjas cálidas",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "letras curvas",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "tinta desgastada",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "tardes tranquilas",
+          "words": 2,
+          "characters": 17
+        },
+        {
+          "tag": "retro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "aire libre",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "naturaleza",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "atardecer",
+          "words": 1,
+          "characters": 9
+        }
+      ]
+    },
+    {
+      "design": "05_lake_silence",
+      "language": "English",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "lake retreat",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "empty canoe",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "still water",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "forest island",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "sunset arcs",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "teal lake",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "gentle reflections",
+          "words": 2,
+          "characters": 18
+        },
+        {
+          "tag": "curved lettering",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "weathered ink",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "quiet escape",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "retro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "outdoor art",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "nature art",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "sunset",
+          "words": 1,
+          "characters": 6
+        }
+      ]
+    },
+    {
+      "design": "05_lake_silence",
+      "language": "Deutsch",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "Seeruhe",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "leeres Kanu",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "stilles Wasser",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "Waldinsel",
+          "words": 1,
+          "characters": 9
+        },
+        {
+          "tag": "Abendlichtbögen",
+          "words": 1,
+          "characters": 15
+        },
+        {
+          "tag": "türkiser See",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "sanfte Spiegelungen",
+          "words": 2,
+          "characters": 19
+        },
+        {
+          "tag": "gebogene Schrift",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "verwitterte Druckoptik",
+          "words": 2,
+          "characters": 22
+        },
+        {
+          "tag": "stille Auszeit",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "Retro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "Vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "Outdoor Kunst",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "Naturmotiv",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "Sonnenuntergang",
+          "words": 1,
+          "characters": 15
+        }
+      ]
+    },
+    {
+      "design": "05_lake_silence",
+      "language": "Français",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "lac paisible",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "canoë vide",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "eau calme",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "île boisée",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "arcs solaires",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "lac turquoise",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "reflets doux",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "lettres courbes",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "encre patinée",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "évasion tranquille",
+          "words": 2,
+          "characters": 18
+        },
+        {
+          "tag": "rétro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "plein air",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "nature",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "soleil couchant",
+          "words": 2,
+          "characters": 15
+        }
+      ]
+    },
+    {
+      "design": "05_lake_silence",
+      "language": "Español",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "lago tranquilo",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "canoa vacía",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "agua quieta",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "isla boscosa",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "arcos solares",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "lago turquesa",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "reflejos suaves",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "letras curvas",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "tinta desgastada",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "escapada tranquila",
+          "words": 2,
+          "characters": 18
+        },
+        {
+          "tag": "retro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "aire libre",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "naturaleza",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "atardecer",
+          "words": 1,
+          "characters": 9
+        }
+      ]
+    },
+    {
+      "design": "06_coastal_miles",
+      "language": "English",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "coastal road",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "camper van",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "winding road",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "rocky cliff",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "tiny lighthouse",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "teal ocean",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "cream roadway",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "curved lettering",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "weathered ink",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "road trip",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "retro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "outdoor art",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "nature art",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "sunset",
+          "words": 1,
+          "characters": 6
+        }
+      ]
+    },
+    {
+      "design": "06_coastal_miles",
+      "language": "Deutsch",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "Küstenstraße",
+          "words": 1,
+          "characters": 12
+        },
+        {
+          "tag": "kleiner Camper",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "gewundene Straße",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "Felsklippe",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "kleiner Leuchtturm",
+          "words": 2,
+          "characters": 18
+        },
+        {
+          "tag": "türkises Meer",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "cremefarbene Fahrbahn",
+          "words": 2,
+          "characters": 21
+        },
+        {
+          "tag": "gebogene Schrift",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "verwitterte Druckoptik",
+          "words": 2,
+          "characters": 22
+        },
+        {
+          "tag": "Straßenreise",
+          "words": 1,
+          "characters": 12
+        },
+        {
+          "tag": "Retro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "Vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "Outdoor Kunst",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "Naturmotiv",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "Sonnenuntergang",
+          "words": 1,
+          "characters": 15
+        }
+      ]
+    },
+    {
+      "design": "06_coastal_miles",
+      "language": "Français",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "route côtière",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "petit van",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "route sinueuse",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "falaise rocheuse",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "petit phare",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "océan turquoise",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "chaussée crème",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "lettres courbes",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "encre patinée",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "voyage routier",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "rétro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "plein air",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "nature",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "soleil couchant",
+          "words": 2,
+          "characters": 15
+        }
+      ]
+    },
+    {
+      "design": "06_coastal_miles",
+      "language": "Español",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "carretera costera",
+          "words": 2,
+          "characters": 17
+        },
+        {
+          "tag": "furgoneta camper",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "camino sinuoso",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "acantilado rocoso",
+          "words": 2,
+          "characters": 17
+        },
+        {
+          "tag": "faro pequeño",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "océano turquesa",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "carretera crema",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "letras curvas",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "tinta desgastada",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "viaje costero",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "retro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "aire libre",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "naturaleza",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "atardecer",
+          "words": 1,
+          "characters": 9
+        }
+      ]
+    },
+    {
+      "design": "07_pedal_free",
+      "language": "English",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "cycling freedom",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "classic bicycle",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "country trail",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "rolling hills",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "pine silhouettes",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "spoked wheels",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "striped sky",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "curved lettering",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "weathered ink",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "slow travel",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "retro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "outdoor art",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "nature art",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "sunset",
+          "words": 1,
+          "characters": 6
+        }
+      ]
+    },
+    {
+      "design": "07_pedal_free",
+      "language": "Deutsch",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "Radfreiheit",
+          "words": 1,
+          "characters": 11
+        },
+        {
+          "tag": "klassisches Fahrrad",
+          "words": 2,
+          "characters": 19
+        },
+        {
+          "tag": "Landweg",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "sanfte Hügel",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "Kiefernsilhouetten",
+          "words": 1,
+          "characters": 18
+        },
+        {
+          "tag": "Speichenräder",
+          "words": 1,
+          "characters": 13
+        },
+        {
+          "tag": "gestreifter Himmel",
+          "words": 2,
+          "characters": 18
+        },
+        {
+          "tag": "gebogene Schrift",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "verwitterte Druckoptik",
+          "words": 2,
+          "characters": 22
+        },
+        {
+          "tag": "langsames Reisen",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "Retro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "Vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "Outdoor Kunst",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "Naturmotiv",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "Sonnenuntergang",
+          "words": 1,
+          "characters": 15
+        }
+      ]
+    },
+    {
+      "design": "07_pedal_free",
+      "language": "Français",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "vélo libre",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "bicyclette classique",
+          "words": 2,
+          "characters": 20
+        },
+        {
+          "tag": "chemin rural",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "collines douces",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "silhouettes pins",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "roues rayonnées",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "ciel rayé",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "lettres courbes",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "encre patinée",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "voyage lent",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "rétro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "plein air",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "nature",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "soleil couchant",
+          "words": 2,
+          "characters": 15
+        }
+      ]
+    },
+    {
+      "design": "07_pedal_free",
+      "language": "Español",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "ciclismo libre",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "bicicleta clásica",
+          "words": 2,
+          "characters": 17
+        },
+        {
+          "tag": "camino rural",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "colinas suaves",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "siluetas pinos",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "ruedas radiadas",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "cielo rayado",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "letras curvas",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "tinta desgastada",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "viaje lento",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "retro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "aire libre",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "naturaleza",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "atardecer",
+          "words": 1,
+          "characters": 9
+        }
+      ]
+    },
+    {
+      "design": "08_island_drift",
+      "language": "English",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "island hammock",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "leaning palms",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "woven hammock",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "sandy island",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "distant birds",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "teal sea",
+          "words": 2,
+          "characters": 8
+        },
+        {
+          "tag": "ochre sand",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "curved lettering",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "weathered ink",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "tropical pause",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "retro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "outdoor art",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "nature art",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "sunset",
+          "words": 1,
+          "characters": 6
+        }
+      ]
+    },
+    {
+      "design": "08_island_drift",
+      "language": "Deutsch",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "Inselhängematte",
+          "words": 1,
+          "characters": 15
+        },
+        {
+          "tag": "geneigte Palmen",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "gewebte Hängematte",
+          "words": 2,
+          "characters": 18
+        },
+        {
+          "tag": "Sandinsel",
+          "words": 1,
+          "characters": 9
+        },
+        {
+          "tag": "ferne Vögel",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "türkises Meer",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "ockerfarbener Sand",
+          "words": 2,
+          "characters": 18
+        },
+        {
+          "tag": "gebogene Schrift",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "verwitterte Druckoptik",
+          "words": 2,
+          "characters": 22
+        },
+        {
+          "tag": "tropische Pause",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "Retro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "Vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "Outdoor Kunst",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "Naturmotiv",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "Sonnenuntergang",
+          "words": 1,
+          "characters": 15
+        }
+      ]
+    },
+    {
+      "design": "08_island_drift",
+      "language": "Français",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "hamac tropical",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "palmiers inclinés",
+          "words": 2,
+          "characters": 17
+        },
+        {
+          "tag": "hamac tissé",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "îlot sableux",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "oiseaux lointains",
+          "words": 2,
+          "characters": 17
+        },
+        {
+          "tag": "mer turquoise",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "sable ocre",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "lettres courbes",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "encre patinée",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "pause tropicale",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "rétro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "plein air",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "nature",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "soleil couchant",
+          "words": 2,
+          "characters": 15
+        }
+      ]
+    },
+    {
+      "design": "08_island_drift",
+      "language": "Español",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "hamaca tropical",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "palmeras inclinadas",
+          "words": 2,
+          "characters": 19
+        },
+        {
+          "tag": "hamaca tejida",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "isla arenosa",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "aves lejanas",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "mar turquesa",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "arena ocre",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "letras curvas",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "tinta desgastada",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "pausa tropical",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "retro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "aire libre",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "naturaleza",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "atardecer",
+          "words": 1,
+          "characters": 9
+        }
+      ]
+    },
+    {
+      "design": "09_river_bound",
+      "language": "English",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "river adventure",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "winding river",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "tiny kayak",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "resting paddle",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "canyon walls",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "conifer trees",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "teal water",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "curved lettering",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "weathered ink",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "quiet current",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "retro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "outdoor art",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "nature art",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "sunset",
+          "words": 1,
+          "characters": 6
+        }
+      ]
+    },
+    {
+      "design": "09_river_bound",
+      "language": "Deutsch",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "Flussabenteuer",
+          "words": 1,
+          "characters": 14
+        },
+        {
+          "tag": "gewundener Fluss",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "kleines Kajak",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "ruhendes Paddel",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "Schluchtwände",
+          "words": 1,
+          "characters": 13
+        },
+        {
+          "tag": "Nadelbäume",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "türkises Wasser",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "gebogene Schrift",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "verwitterte Druckoptik",
+          "words": 2,
+          "characters": 22
+        },
+        {
+          "tag": "stille Strömung",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "Retro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "Vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "Outdoor Kunst",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "Naturmotiv",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "Sonnenuntergang",
+          "words": 1,
+          "characters": 15
+        }
+      ]
+    },
+    {
+      "design": "09_river_bound",
+      "language": "Français",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "aventure fluviale",
+          "words": 2,
+          "characters": 17
+        },
+        {
+          "tag": "rivière sinueuse",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "petit kayak",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "pagaie posée",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "parois canyon",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "conifères",
+          "words": 1,
+          "characters": 9
+        },
+        {
+          "tag": "eau turquoise",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "lettres courbes",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "encre patinée",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "courant paisible",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "rétro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "plein air",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "nature",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "soleil couchant",
+          "words": 2,
+          "characters": 15
+        }
+      ]
+    },
+    {
+      "design": "09_river_bound",
+      "language": "Español",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "aventura fluvial",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "río sinuoso",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "kayak pequeño",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "remo apoyado",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "paredes rocosas",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "coníferas",
+          "words": 1,
+          "characters": 9
+        },
+        {
+          "tag": "agua turquesa",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "letras curvas",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "tinta desgastada",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "corriente tranquila",
+          "words": 2,
+          "characters": 19
+        },
+        {
+          "tag": "retro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "aire libre",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "naturaleza",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "atardecer",
+          "words": 1,
+          "characters": 9
+        }
+      ]
+    },
+    {
+      "design": "10_trail_buddy",
+      "language": "English",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "hiking gear",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "canvas backpack",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "hiking boots",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "walking poles",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "ochre straps",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "teal pack",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "spruce trees",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "curved lettering",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "weathered ink",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "trail plans",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "retro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "outdoor art",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "nature art",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "sunset",
+          "words": 1,
+          "characters": 6
+        }
+      ]
+    },
+    {
+      "design": "10_trail_buddy",
+      "language": "Deutsch",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "Wanderausrüstung",
+          "words": 1,
+          "characters": 16
+        },
+        {
+          "tag": "Leinenrucksack",
+          "words": 1,
+          "characters": 14
+        },
+        {
+          "tag": "Wanderstiefel",
+          "words": 1,
+          "characters": 13
+        },
+        {
+          "tag": "Wanderstöcke",
+          "words": 1,
+          "characters": 12
+        },
+        {
+          "tag": "ockerfarbene Gurte",
+          "words": 2,
+          "characters": 18
+        },
+        {
+          "tag": "türkiser Rucksack",
+          "words": 2,
+          "characters": 17
+        },
+        {
+          "tag": "Fichten",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "gebogene Schrift",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "verwitterte Druckoptik",
+          "words": 2,
+          "characters": 22
+        },
+        {
+          "tag": "Wanderpläne",
+          "words": 1,
+          "characters": 11
+        },
+        {
+          "tag": "Retro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "Vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "Outdoor Kunst",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "Naturmotiv",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "Sonnenuntergang",
+          "words": 1,
+          "characters": 15
+        }
+      ]
+    },
+    {
+      "design": "10_trail_buddy",
+      "language": "Français",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "équipement randonnée",
+          "words": 2,
+          "characters": 20
+        },
+        {
+          "tag": "sac toile",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "chaussures randonnée",
+          "words": 2,
+          "characters": 20
+        },
+        {
+          "tag": "bâtons marche",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "sangles ocre",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "sac turquoise",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "épicéas",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "lettres courbes",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "encre patinée",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "projets randonnée",
+          "words": 2,
+          "characters": 17
+        },
+        {
+          "tag": "rétro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "plein air",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "nature",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "soleil couchant",
+          "words": 2,
+          "characters": 15
+        }
+      ]
+    },
+    {
+      "design": "10_trail_buddy",
+      "language": "Español",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "equipo senderista",
+          "words": 2,
+          "characters": 17
+        },
+        {
+          "tag": "mochila lona",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "botas senderismo",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "bastones",
+          "words": 1,
+          "characters": 8
+        },
+        {
+          "tag": "correas ocre",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "mochila turquesa",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "abetos",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "letras curvas",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "tinta desgastada",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "planes senderistas",
+          "words": 2,
+          "characters": 18
+        },
+        {
+          "tag": "retro",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "vintage",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "aire libre",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "naturaleza",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "atardecer",
+          "words": 1,
+          "characters": 9
+        }
+      ]
+    }
+  ]
+}

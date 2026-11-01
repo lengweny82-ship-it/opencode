@@ -1,0 +1,189 @@
+# العناوين والألوان مجمعة — مجموعة الريترو Vol.18
+
+١٠ تصاميم؛ العناوين بالأربع لغات مع لون اللبس وكود HEX. الألوان مرجع شاشة وليست ضمانًا لدرجة القماش.
+
+| رقم | التصميم | العنوان الإنجليزي | لون اللبس | HEX |
+|---|---|---|---|---|
+| 01 | Peak Escape — الجبال والمسار | Peak Escape Retro Mountain Sunset Badge | عاجي شوفاني | #E8DFCF |
+| 02 | Tidal Days — الموجة والمركب | Tidal Days Retro Ocean Wave Sunset | كريمي رملي | #E8DCC4 |
+| 03 | Desert Roamer — الصبار والصحراء | Desert Roamer Vintage Cactus Sunset Badge | رمادي حجري فاتح | #DEDAD0 |
+| 04 | Camp Slow — المخيم والغابة | Camp Slow Vintage Tent and Forest | أزرق رمادي مطفي | #9DAFAF |
+| 05 | Lake Silence — الكانو والجزيرة | Lake Silence Retro Canoe at Sunset | عاجي طبيعي | #E9DFC9 |
+| 06 | Coastal Miles — طريق الساحل | Coastal Miles Vintage Camper Road Escape | حجري كريمي | #E3DDCF |
+| 07 | Pedal Free — العجلة والمسار | Pedal Free Vintage Bicycle Sunset Badge | كريمي رملي | #E5DBC5 |
+| 08 | Island Drift — الأرجوحة والنخل | Island Drift Retro Palm Hammock Escape | رملي فاتح | #E9D9BB |
+| 09 | River Bound — النهر والكاياك | River Bound Retro Kayak Canyon Adventure | رمادي دافي فاتح | #DCDDD3 |
+| 10 | Trail Buddy — عدة الهايكنج | Trail Buddy Vintage Hiking Gear Sunset | أخضر مريمي فاتح | #BBC5B3 |
+
+## 01 — Peak Escape — الجبال والمسار
+
+لون اللبس: عاجي شوفاني — #E8DFCF
+
+English
+Peak Escape Retro Mountain Sunset Badge
+
+Deutsch
+Peak Escape Bergmotiv im warmen Retrolook
+
+Français
+Peak Escape Montagnes et soleil rétro
+
+Español
+Peak Escape Montañas bajo un sol retro
+
+
+## 02 — Tidal Days — الموجة والمركب
+
+لون اللبس: كريمي رملي — #E8DCC4
+
+English
+Tidal Days Retro Ocean Wave Sunset
+
+Deutsch
+Tidal Days Meereswellen im warmen Retrolicht
+
+Français
+Tidal Days Vagues sous un soleil rétro
+
+Español
+Tidal Days Olas bajo un sol retro
+
+
+## 03 — Desert Roamer — الصبار والصحراء
+
+لون اللبس: رمادي حجري فاتح — #DEDAD0
+
+English
+Desert Roamer Vintage Cactus Sunset Badge
+
+Deutsch
+Desert Roamer Wüstenlandschaft mit Kakteen im Retrolook
+
+Français
+Desert Roamer Cactus et désert rétro
+
+Español
+Desert Roamer Cactus bajo un sol retro
+
+
+## 04 — Camp Slow — المخيم والغابة
+
+لون اللبس: أزرق رمادي مطفي — #9DAFAF
+
+English
+Camp Slow Vintage Tent and Forest
+
+Deutsch
+Camp Slow Zelt und Wald im Retrolook
+
+Français
+Camp Slow Tente et forêt rétro
+
+Español
+Camp Slow Tienda bajo un cielo retro
+
+
+## 05 — Lake Silence — الكانو والجزيرة
+
+لون اللبس: عاجي طبيعي — #E9DFC9
+
+English
+Lake Silence Retro Canoe at Sunset
+
+Deutsch
+Lake Silence Kanumotiv am ruhigen Abendsee
+
+Français
+Lake Silence Canoë et île au crépuscule
+
+Español
+Lake Silence Canoa sobre un lago tranquilo
+
+
+## 06 — Coastal Miles — طريق الساحل
+
+لون اللبس: حجري كريمي — #E3DDCF
+
+English
+Coastal Miles Vintage Camper Road Escape
+
+Deutsch
+Coastal Miles Küstenstraße mit kleinem Retrocamper
+
+Français
+Coastal Miles Escapade rétro en van
+
+Español
+Coastal Miles Viaje retro por la costa
+
+
+## 07 — Pedal Free — العجلة والمسار
+
+لون اللبس: كريمي رملي — #E5DBC5
+
+English
+Pedal Free Vintage Bicycle Sunset Badge
+
+Deutsch
+Pedal Free Fahrradtour im warmen Retrolicht
+
+Français
+Pedal Free Balade rétro à vélo
+
+Español
+Pedal Free Paseo retro en bicicleta
+
+
+## 08 — Island Drift — الأرجوحة والنخل
+
+لون اللبس: رملي فاتح — #E9D9BB
+
+English
+Island Drift Retro Palm Hammock Escape
+
+Deutsch
+Island Drift Hängematte unter Palmen im Retrolook
+
+Français
+Island Drift Hamac et palmiers rétro
+
+Español
+Island Drift Hamaca tropical bajo las palmeras
+
+
+## 09 — River Bound — النهر والكاياك
+
+لون اللبس: رمادي دافي فاتح — #DCDDD3
+
+English
+River Bound Retro Kayak Canyon Adventure
+
+Deutsch
+River Bound Kajak und Schlucht im Retrolook
+
+Français
+River Bound Aventure rétro en kayak
+
+Español
+River Bound Aventura retro por el río
+
+
+## 10 — Trail Buddy — عدة الهايكنج
+
+لون اللبس: أخضر مريمي فاتح — #BBC5B3
+
+English
+Trail Buddy Vintage Hiking Gear Sunset
+
+Deutsch
+Trail Buddy Wanderausrüstung vor warmem Retrohimmel
+
+Français
+Trail Buddy Équipement de randonnée rétro
+
+Español
+Trail Buddy Equipo para una escapada retro
+
+---
+
+رسوم مولدة بالذكاء الاصطناعي مع كتابة مضافة رقميًا؛ البيانات ليست فحصًا للحقوق أو العلامات التجارية.

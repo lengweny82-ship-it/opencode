@@ -1,0 +1,182 @@
+[
+  {
+    "file": "01_peak_escape.png",
+    "slogan": "PEAK ESCAPE",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "crop_box": [
+      105,
+      166,
+      919,
+      828
+    ],
+    "removed_generated_headline": false,
+    "white_negative_space_pixels": 618133,
+    "lettering": "independently typeset curved DejaVu Sans Bold; procedurally distressed",
+    "cream_areas": "intentional opaque printed cream, retained"
+  },
+  {
+    "file": "02_tidal_days.png",
+    "slogan": "TIDAL DAYS",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "crop_box": [
+      152,
+      161,
+      872,
+      862
+    ],
+    "removed_generated_headline": false,
+    "white_negative_space_pixels": 671451,
+    "lettering": "independently typeset curved DejaVu Sans Bold; procedurally distressed",
+    "cream_areas": "intentional opaque printed cream, retained"
+  },
+  {
+    "file": "03_desert_roamer.png",
+    "slogan": "DESERT ROAMER",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "crop_box": [
+      142,
+      200,
+      882,
+      825
+    ],
+    "removed_generated_headline": false,
+    "white_negative_space_pixels": 682690,
+    "lettering": "independently typeset curved DejaVu Sans Bold; procedurally distressed",
+    "cream_areas": "intentional opaque printed cream, retained"
+  },
+  {
+    "file": "04_camp_slow.png",
+    "slogan": "CAMP SLOW",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "crop_box": [
+      110,
+      178,
+      914,
+      847
+    ],
+    "removed_generated_headline": false,
+    "white_negative_space_pixels": 635049,
+    "lettering": "independently typeset curved DejaVu Sans Bold; procedurally distressed",
+    "cream_areas": "intentional opaque printed cream, retained"
+  },
+  {
+    "file": "05_lake_silence.png",
+    "slogan": "LAKE SILENCE",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "crop_box": [
+      105,
+      153,
+      920,
+      870
+    ],
+    "removed_generated_headline": false,
+    "white_negative_space_pixels": 580934,
+    "lettering": "independently typeset curved DejaVu Sans Bold; procedurally distressed",
+    "cream_areas": "intentional opaque printed cream, retained"
+  },
+  {
+    "file": "06_coastal_miles.png",
+    "slogan": "COASTAL MILES",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "crop_box": [
+      138,
+      154,
+      887,
+      869
+    ],
+    "removed_generated_headline": false,
+    "white_negative_space_pixels": 591063,
+    "lettering": "independently typeset curved DejaVu Sans Bold; procedurally distressed",
+    "cream_areas": "intentional opaque printed cream, retained"
+  },
+  {
+    "file": "07_pedal_free.png",
+    "slogan": "PEDAL FREE",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "crop_box": [
+      130,
+      202,
+      894,
+      820
+    ],
+    "removed_generated_headline": false,
+    "white_negative_space_pixels": 741405,
+    "lettering": "independently typeset curved DejaVu Sans Bold; procedurally distressed",
+    "cream_areas": "intentional opaque printed cream, retained"
+  },
+  {
+    "file": "08_island_drift.png",
+    "slogan": "ISLAND DRIFT",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "crop_box": [
+      133,
+      161,
+      891,
+      866
+    ],
+    "removed_generated_headline": true,
+    "white_negative_space_pixels": 601031,
+    "lettering": "independently typeset curved DejaVu Sans Bold; procedurally distressed",
+    "cream_areas": "intentional opaque printed cream, retained"
+  },
+  {
+    "file": "09_river_bound.png",
+    "slogan": "RIVER BOUND",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "crop_box": [
+      73,
+      138,
+      951,
+      885
+    ],
+    "removed_generated_headline": false,
+    "white_negative_space_pixels": 547805,
+    "lettering": "independently typeset curved DejaVu Sans Bold; procedurally distressed",
+    "cream_areas": "intentional opaque printed cream, retained"
+  },
+  {
+    "file": "10_trail_buddy.png",
+    "slogan": "TRAIL BUDDY",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "crop_box": [
+      83,
+      115,
+      940,
+      908
+    ],
+    "removed_generated_headline": false,
+    "white_negative_space_pixels": 553972,
+    "lettering": "independently typeset curved DejaVu Sans Bold; procedurally distressed",
+    "cream_areas": "intentional opaque printed cream, retained"
+  }
+]

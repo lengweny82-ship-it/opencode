@@ -1,0 +1,142 @@
+{
+  "reference": {
+    "origin": "user-uploaded image-2.png",
+    "usage": "style inspiration, not traced; reference not redistributed",
+    "sha256": "76e3077fccec8894f53216e588a123b4f8f71563f86b854bc129f4e06e6808ad"
+  },
+  "illustrations": [
+    {
+      "design": "01_peak_escape",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "79ebf48a23cbf4799f5bd88c8b245a0ac5f4ad0c4435fcc109cf76383d61f9e8",
+      "native": "sources/native/01_peak_escape.png",
+      "clean-artwork": "sources/clean-artwork/01_peak_escape.png",
+      "clean-artwork_sha256": "da9cbbdcf111a1bfede459b3e48bcaefac830e07b3d97a397f81084960d67493",
+      "composition": "sources/composition/01_peak_escape.png",
+      "composition_sha256": "4f44c34cf9bc954d40c55a69aa07d70a1f2c3287487e6b175bce4e233573d1ec"
+    },
+    {
+      "design": "02_tidal_days",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "c75bd63d7aff24a24fbaa10c4a0f859a7123eb4ccb5e975610e7648c3273613e",
+      "native": "sources/native/02_tidal_days.png",
+      "clean-artwork": "sources/clean-artwork/02_tidal_days.png",
+      "clean-artwork_sha256": "0c26a9c9962a9c4713e38217517df15a734cee7505ac355b57f59bad543ce808",
+      "composition": "sources/composition/02_tidal_days.png",
+      "composition_sha256": "67d9c4f88686fc995dabfba47cc920956b146a66524329a71d6bc04b04232821"
+    },
+    {
+      "design": "03_desert_roamer",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "08bf9c16071cf671544b6c5e407b4e588a02727bb416371b70d72eef5a6f6bbf",
+      "native": "sources/native/03_desert_roamer.png",
+      "clean-artwork": "sources/clean-artwork/03_desert_roamer.png",
+      "clean-artwork_sha256": "990b58edb61ef0b44367dae1d105bba421e56aba639e09eafdbc6cee8a454e8f",
+      "composition": "sources/composition/03_desert_roamer.png",
+      "composition_sha256": "d4824fcb8151be9c1d2e45a6a5a144ed78d629b5864d6e80094920f3ab11a086"
+    },
+    {
+      "design": "04_camp_slow",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "f13fddd9aaa5ffcb6e83d31d3244daffcc213d7aca6f310b4cdd7f844ccfbb2e",
+      "native": "sources/native/04_camp_slow.png",
+      "clean-artwork": "sources/clean-artwork/04_camp_slow.png",
+      "clean-artwork_sha256": "8419bc39498f4bf747fa7a740653264145892f24aa098b7cc02d12c057b5f838",
+      "composition": "sources/composition/04_camp_slow.png",
+      "composition_sha256": "2738b4795cec92187468405a1aad24695eb03074e0751d2f3d7d770e4e98dd5b"
+    },
+    {
+      "design": "05_lake_silence",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "d5cdbf94ba5d0eb77c93047058c8d70855f5a25a958f10256f371b93d377530d",
+      "native": "sources/native/05_lake_silence.png",
+      "clean-artwork": "sources/clean-artwork/05_lake_silence.png",
+      "clean-artwork_sha256": "f67e5c7887c924d96191390ec3f7f355f3469c90eb41c0b64cb5536a40b87aef",
+      "composition": "sources/composition/05_lake_silence.png",
+      "composition_sha256": "886e22cb1bf8db88f5544a9622b4e05da6633731fcff5768d59bd4978aefba3f"
+    },
+    {
+      "design": "06_coastal_miles",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "bc0430a172a7711efc298daa12ab72cd17b8a58308a17a086de43af245e66927",
+      "native": "sources/native/06_coastal_miles.png",
+      "clean-artwork": "sources/clean-artwork/06_coastal_miles.png",
+      "clean-artwork_sha256": "3bfa60fa12b44d1d449c9890ebf033a382d208664498145c256cc1077b108307",
+      "composition": "sources/composition/06_coastal_miles.png",
+      "composition_sha256": "d92fafe31c6057f8f0b83372ffc83709342b9dd9a34d0a5f343fd4a74924c2db"
+    },
+    {
+      "design": "07_pedal_free",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "1927e8f9186c673fdaeac5f33ddda3c3e6456c04e6615b2d88425078ebcf0fb3",
+      "native": "sources/native/07_pedal_free.png",
+      "clean-artwork": "sources/clean-artwork/07_pedal_free.png",
+      "clean-artwork_sha256": "445d69fdb41137129ca2fd4109b274c13854e6fe89cc37c6632a83aa59ddc404",
+      "composition": "sources/composition/07_pedal_free.png",
+      "composition_sha256": "39da263837eb0ac0f31c897dfedd091dd834956f9577d405c65cef3f3afe4e06"
+    },
+    {
+      "design": "08_island_drift",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "e2b013e0d47f800af0c470e314804b1b1a3ad257a79c4424a85437f444a2408e",
+      "native": "sources/native/08_island_drift.png",
+      "clean-artwork": "sources/clean-artwork/08_island_drift.png",
+      "clean-artwork_sha256": "906e172943fb79515624e71d3795cb48ef5e2eeabfca65cea0dd7c6c3696eca8",
+      "composition": "sources/composition/08_island_drift.png",
+      "composition_sha256": "43bea719f839f8be68974e3ec4d82f1a18352b852809aadfb8eb7406bbd0b0e4",
+      "corrected-input": "sources/corrected-input/08_island_drift.png",
+      "corrected-input_sha256": "b5388419979cc3a6780c5821c49b34a6be6f02a7c2862cc0d34b4e299a9ef4b8"
+    },
+    {
+      "design": "09_river_bound",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "e9ee7214240f83cbf2d2030a771622403c0e7290837d1cce36607e09c3b0735f",
+      "native": "sources/native/09_river_bound.png",
+      "clean-artwork": "sources/clean-artwork/09_river_bound.png",
+      "clean-artwork_sha256": "a9cfc6365444930ac25979761dc655306c0df3062aad03f4403d96cbde45d41e",
+      "composition": "sources/composition/09_river_bound.png",
+      "composition_sha256": "c8c4f0ed2b0c1f5bc66f0e5a2489a3cdb7773f9c111c2cf4097064b93b9b952e"
+    },
+    {
+      "design": "10_trail_buddy",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "391fd4dfa4e00b6cbb2557d9d8815c1063b51a2a325e734c67e02b4f3c3eb844",
+      "native": "sources/native/10_trail_buddy.png",
+      "clean-artwork": "sources/clean-artwork/10_trail_buddy.png",
+      "clean-artwork_sha256": "c6d0dee633ab6b25af41acb6592e03cf14d6a2691d3ff0b1324a6dbb518b76bf",
+      "composition": "sources/composition/10_trail_buddy.png",
+      "composition_sha256": "c02cc5180cc9a5e5e2d89c4a372f40bc469c17762d2c5f2db49a67c8dd54be89"
+    }
+  ],
+  "lettering": "DejaVu Sans Bold; independently typeset curved text at final resolution"
+}
