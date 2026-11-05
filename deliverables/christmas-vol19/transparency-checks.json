@@ -1,0 +1,182 @@
+[
+  {
+    "file": "01_merry_trails.png",
+    "style": "retro",
+    "slogan": "MERRY TRAILS",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "crop_box": [
+      161,
+      229,
+      865,
+      794
+    ],
+    "background_method": "global white negative space; cream retained",
+    "removed_pixels": 729900,
+    "special": null
+  },
+  {
+    "file": "02_cozy_christmas.png",
+    "style": "retro",
+    "slogan": "COZY CHRISTMAS",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "crop_box": [
+      163,
+      98,
+      861,
+      940
+    ],
+    "background_method": "global white negative space; cream retained",
+    "removed_pixels": 579687,
+    "special": null
+  },
+  {
+    "file": "03_festive_miles.png",
+    "style": "retro",
+    "slogan": "FESTIVE MILES",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "crop_box": [
+      96,
+      136,
+      927,
+      888
+    ],
+    "background_method": "global white negative space; cream retained",
+    "removed_pixels": 531176,
+    "special": null
+  },
+  {
+    "file": "04_winter_wander.png",
+    "style": "retro",
+    "slogan": "WINTER WANDER",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "crop_box": [
+      127,
+      186,
+      897,
+      838
+    ],
+    "background_method": "global white negative space; cream retained",
+    "removed_pixels": 642380,
+    "special": null
+  },
+  {
+    "file": "05_forest_noel.png",
+    "style": "retro",
+    "slogan": "FOREST NOEL",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "crop_box": [
+      126,
+      184,
+      898,
+      835
+    ],
+    "background_method": "global white negative space; cream retained",
+    "removed_pixels": 658991,
+    "special": null
+  },
+  {
+    "file": "06_santa_light_tangle.png",
+    "style": "cute cartoon",
+    "slogan": null,
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "crop_box": [
+      170,
+      76,
+      885,
+      964
+    ],
+    "background_method": "edge-connected neutral white/gray removal; interior whites preserved",
+    "removed_pixels": 606163,
+    "special": null
+  },
+  {
+    "file": "07_gingerbread_icing_chaos.png",
+    "style": "cute cartoon",
+    "slogan": null,
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "crop_box": [
+      222,
+      105,
+      754,
+      920
+    ],
+    "background_method": "edge-connected neutral white/gray removal; interior whites preserved",
+    "removed_pixels": 807036,
+    "special": null
+  },
+  {
+    "file": "08_snowman_hot_cocoa.png",
+    "style": "cute cartoon",
+    "slogan": null,
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "crop_box": [
+      166,
+      99,
+      858,
+      922
+    ],
+    "background_method": "edge-connected neutral white/gray removal; interior whites preserved",
+    "removed_pixels": 686416,
+    "special": "steam rematted to translucent gray"
+  },
+  {
+    "file": "09_penguin_gift_wrap.png",
+    "style": "cute cartoon",
+    "slogan": null,
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "crop_box": [
+      86,
+      152,
+      942,
+      933
+    ],
+    "background_method": "edge-connected neutral white/gray removal; interior whites preserved",
+    "removed_pixels": 553359,
+    "special": null
+  },
+  {
+    "file": "10_elf_delivery_problem.png",
+    "style": "cute cartoon",
+    "slogan": null,
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "crop_box": [
+      179,
+      76,
+      864,
+      948
+    ],
+    "background_method": "edge-connected neutral white/gray removal; interior whites preserved",
+    "removed_pixels": 732417,
+    "special": null
+  }
+]

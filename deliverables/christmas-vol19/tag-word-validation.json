@@ -1,0 +1,3286 @@
+{
+  "total_tags": 600,
+  "maximum_words": 2,
+  "validation": [
+    {
+      "design": "01_merry_trails",
+      "language": "English",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "Christmas cabin",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "wood cabin",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "evergreen trees",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "red wreath",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "ochre windows",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "snowy trail",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "cream snow",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "striped sky",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "curved lettering",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "vintage ink",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "Christmas",
+          "words": 1,
+          "characters": 9
+        },
+        {
+          "tag": "winter",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "festive art",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "holiday mood",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "illustration",
+          "words": 1,
+          "characters": 12
+        }
+      ]
+    },
+    {
+      "design": "01_merry_trails",
+      "language": "Deutsch",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "Weihnachtshütte",
+          "words": 1,
+          "characters": 15
+        },
+        {
+          "tag": "Blockhütte",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "Tannenbäume",
+          "words": 1,
+          "characters": 11
+        },
+        {
+          "tag": "roter Kranz",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "ockerfarbene Fenster",
+          "words": 2,
+          "characters": 20
+        },
+        {
+          "tag": "verschneiter Pfad",
+          "words": 2,
+          "characters": 17
+        },
+        {
+          "tag": "cremefarbener Schnee",
+          "words": 2,
+          "characters": 20
+        },
+        {
+          "tag": "gestreifter Himmel",
+          "words": 2,
+          "characters": 18
+        },
+        {
+          "tag": "gebogene Schrift",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "alte Druckoptik",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "Weihnachten",
+          "words": 1,
+          "characters": 11
+        },
+        {
+          "tag": "Winter",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "Festmotiv",
+          "words": 1,
+          "characters": 9
+        },
+        {
+          "tag": "Feiertagsstimmung",
+          "words": 1,
+          "characters": 17
+        },
+        {
+          "tag": "Illustration",
+          "words": 1,
+          "characters": 12
+        }
+      ]
+    },
+    {
+      "design": "01_merry_trails",
+      "language": "Français",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "chalet Noël",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "chalet",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "sapins",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "couronne rouge",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "fenêtres ocre",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "sentier enneigé",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "neige crème",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "ciel rayé",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "lettres courbes",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "encre patinée",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "Noël",
+          "words": 1,
+          "characters": 4
+        },
+        {
+          "tag": "hiver",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "art festif",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "fêtes",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "illustration",
+          "words": 1,
+          "characters": 12
+        }
+      ]
+    },
+    {
+      "design": "01_merry_trails",
+      "language": "Español",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "cabaña navideña",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "cabaña",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "abetos",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "corona roja",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "ventanas ocre",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "sendero nevado",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "nieve crema",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "cielo rayado",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "letras curvas",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "tinta desgastada",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "Navidad",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "invierno",
+          "words": 1,
+          "characters": 8
+        },
+        {
+          "tag": "arte festivo",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "fiestas",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "ilustración",
+          "words": 1,
+          "characters": 11
+        }
+      ]
+    },
+    {
+      "design": "02_cozy_christmas",
+      "language": "English",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "snow globe",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "Christmas tree",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "tiny cottage",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "golden star",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "falling snow",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "green base",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "glass gleam",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "striped sky",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "curved lettering",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "vintage ink",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "Christmas",
+          "words": 1,
+          "characters": 9
+        },
+        {
+          "tag": "winter",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "festive art",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "holiday mood",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "illustration",
+          "words": 1,
+          "characters": 12
+        }
+      ]
+    },
+    {
+      "design": "02_cozy_christmas",
+      "language": "Deutsch",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "Schneekugel",
+          "words": 1,
+          "characters": 11
+        },
+        {
+          "tag": "Weihnachtsbaum",
+          "words": 1,
+          "characters": 14
+        },
+        {
+          "tag": "kleines Häuschen",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "goldener Stern",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "fallender Schnee",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "grüner Sockel",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "Glasreflex",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "gestreifter Himmel",
+          "words": 2,
+          "characters": 18
+        },
+        {
+          "tag": "gebogene Schrift",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "alte Druckoptik",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "Weihnachten",
+          "words": 1,
+          "characters": 11
+        },
+        {
+          "tag": "Winter",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "Festmotiv",
+          "words": 1,
+          "characters": 9
+        },
+        {
+          "tag": "Feiertagsstimmung",
+          "words": 1,
+          "characters": 17
+        },
+        {
+          "tag": "Illustration",
+          "words": 1,
+          "characters": 12
+        }
+      ]
+    },
+    {
+      "design": "02_cozy_christmas",
+      "language": "Français",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "globe enneigé",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "sapin décoré",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "petit chalet",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "étoile dorée",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "neige tombante",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "socle vert",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "reflet verre",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "ciel rayé",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "lettres courbes",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "encre patinée",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "Noël",
+          "words": 1,
+          "characters": 4
+        },
+        {
+          "tag": "hiver",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "art festif",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "fêtes",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "illustration",
+          "words": 1,
+          "characters": 12
+        }
+      ]
+    },
+    {
+      "design": "02_cozy_christmas",
+      "language": "Español",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "bola navideña",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "árbol decorado",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "cabaña pequeña",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "estrella dorada",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "nieve cayendo",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "base verde",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "reflejo cristal",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "cielo rayado",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "letras curvas",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "tinta desgastada",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "Navidad",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "invierno",
+          "words": 1,
+          "characters": 8
+        },
+        {
+          "tag": "arte festivo",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "fiestas",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "ilustración",
+          "words": 1,
+          "characters": 11
+        }
+      ]
+    },
+    {
+      "design": "03_festive_miles",
+      "language": "English",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "Christmas camper",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "roof tree",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "red ribbon",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "snowy road",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "evergreen trees",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "ochre van",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "teal shadows",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "striped sky",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "curved lettering",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "vintage ink",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "Christmas",
+          "words": 1,
+          "characters": 9
+        },
+        {
+          "tag": "winter",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "festive art",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "holiday mood",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "illustration",
+          "words": 1,
+          "characters": 12
+        }
+      ]
+    },
+    {
+      "design": "03_festive_miles",
+      "language": "Deutsch",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "Weihnachtscamper",
+          "words": 1,
+          "characters": 16
+        },
+        {
+          "tag": "Dachbaum",
+          "words": 1,
+          "characters": 8
+        },
+        {
+          "tag": "rotes Band",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "verschneite Straße",
+          "words": 2,
+          "characters": 18
+        },
+        {
+          "tag": "Tannenbäume",
+          "words": 1,
+          "characters": 11
+        },
+        {
+          "tag": "ockerfarbener Camper",
+          "words": 2,
+          "characters": 20
+        },
+        {
+          "tag": "türkise Schatten",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "gestreifter Himmel",
+          "words": 2,
+          "characters": 18
+        },
+        {
+          "tag": "gebogene Schrift",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "alte Druckoptik",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "Weihnachten",
+          "words": 1,
+          "characters": 11
+        },
+        {
+          "tag": "Winter",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "Festmotiv",
+          "words": 1,
+          "characters": 9
+        },
+        {
+          "tag": "Feiertagsstimmung",
+          "words": 1,
+          "characters": 17
+        },
+        {
+          "tag": "Illustration",
+          "words": 1,
+          "characters": 12
+        }
+      ]
+    },
+    {
+      "design": "03_festive_miles",
+      "language": "Français",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "camper Noël",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "sapin transporté",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "ruban rouge",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "route enneigée",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "sapins",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "van ocre",
+          "words": 2,
+          "characters": 8
+        },
+        {
+          "tag": "ombres turquoise",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "ciel rayé",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "lettres courbes",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "encre patinée",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "Noël",
+          "words": 1,
+          "characters": 4
+        },
+        {
+          "tag": "hiver",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "art festif",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "fêtes",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "illustration",
+          "words": 1,
+          "characters": 12
+        }
+      ]
+    },
+    {
+      "design": "03_festive_miles",
+      "language": "Español",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "camper navideño",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "árbol transportado",
+          "words": 2,
+          "characters": 18
+        },
+        {
+          "tag": "cinta roja",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "carretera nevada",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "abetos",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "furgoneta ocre",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "sombras turquesa",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "cielo rayado",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "letras curvas",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "tinta desgastada",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "Navidad",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "invierno",
+          "words": 1,
+          "characters": 8
+        },
+        {
+          "tag": "arte festivo",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "fiestas",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "ilustración",
+          "words": 1,
+          "characters": 11
+        }
+      ]
+    },
+    {
+      "design": "04_winter_wander",
+      "language": "English",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "Christmas skis",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "crossed skis",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "slim poles",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "festive tree",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "red baubles",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "gold star",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "cream snow",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "striped sky",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "curved lettering",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "vintage ink",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "Christmas",
+          "words": 1,
+          "characters": 9
+        },
+        {
+          "tag": "winter",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "festive art",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "holiday mood",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "illustration",
+          "words": 1,
+          "characters": 12
+        }
+      ]
+    },
+    {
+      "design": "04_winter_wander",
+      "language": "Deutsch",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "Weihnachtsski",
+          "words": 1,
+          "characters": 13
+        },
+        {
+          "tag": "gekreuzte Ski",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "schmale Stöcke",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "festlicher Baum",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "rote Kugeln",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "goldener Stern",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "cremefarbener Schnee",
+          "words": 2,
+          "characters": 20
+        },
+        {
+          "tag": "gestreifter Himmel",
+          "words": 2,
+          "characters": 18
+        },
+        {
+          "tag": "gebogene Schrift",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "alte Druckoptik",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "Weihnachten",
+          "words": 1,
+          "characters": 11
+        },
+        {
+          "tag": "Winter",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "Festmotiv",
+          "words": 1,
+          "characters": 9
+        },
+        {
+          "tag": "Feiertagsstimmung",
+          "words": 1,
+          "characters": 17
+        },
+        {
+          "tag": "Illustration",
+          "words": 1,
+          "characters": 12
+        }
+      ]
+    },
+    {
+      "design": "04_winter_wander",
+      "language": "Français",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "skis Noël",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "skis croisés",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "bâtons fins",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "sapin festif",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "boules rouges",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "étoile dorée",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "neige crème",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "ciel rayé",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "lettres courbes",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "encre patinée",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "Noël",
+          "words": 1,
+          "characters": 4
+        },
+        {
+          "tag": "hiver",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "art festif",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "fêtes",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "illustration",
+          "words": 1,
+          "characters": 12
+        }
+      ]
+    },
+    {
+      "design": "04_winter_wander",
+      "language": "Español",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "esquís navideños",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "esquís cruzados",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "bastones finos",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "árbol festivo",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "bolas rojas",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "estrella dorada",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "nieve crema",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "cielo rayado",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "letras curvas",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "tinta desgastada",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "Navidad",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "invierno",
+          "words": 1,
+          "characters": 8
+        },
+        {
+          "tag": "arte festivo",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "fiestas",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "ilustración",
+          "words": 1,
+          "characters": 11
+        }
+      ]
+    },
+    {
+      "design": "05_forest_noel",
+      "language": "English",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "Christmas stag",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "stag silhouette",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "hanging baubles",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "gold star",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "forest pines",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "cream snow",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "teal shadows",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "striped sky",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "curved lettering",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "vintage ink",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "Christmas",
+          "words": 1,
+          "characters": 9
+        },
+        {
+          "tag": "winter",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "festive art",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "holiday mood",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "illustration",
+          "words": 1,
+          "characters": 12
+        }
+      ]
+    },
+    {
+      "design": "05_forest_noel",
+      "language": "Deutsch",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "Weihnachtshirsch",
+          "words": 1,
+          "characters": 16
+        },
+        {
+          "tag": "Hirschsilhouette",
+          "words": 1,
+          "characters": 16
+        },
+        {
+          "tag": "hängende Kugeln",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "goldener Stern",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "Waldkiefern",
+          "words": 1,
+          "characters": 11
+        },
+        {
+          "tag": "cremefarbener Schnee",
+          "words": 2,
+          "characters": 20
+        },
+        {
+          "tag": "türkise Schatten",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "gestreifter Himmel",
+          "words": 2,
+          "characters": 18
+        },
+        {
+          "tag": "gebogene Schrift",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "alte Druckoptik",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "Weihnachten",
+          "words": 1,
+          "characters": 11
+        },
+        {
+          "tag": "Winter",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "Festmotiv",
+          "words": 1,
+          "characters": 9
+        },
+        {
+          "tag": "Feiertagsstimmung",
+          "words": 1,
+          "characters": 17
+        },
+        {
+          "tag": "Illustration",
+          "words": 1,
+          "characters": 12
+        }
+      ]
+    },
+    {
+      "design": "05_forest_noel",
+      "language": "Français",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "cerf Noël",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "silhouette cerf",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "boules suspendues",
+          "words": 2,
+          "characters": 17
+        },
+        {
+          "tag": "étoile dorée",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "pins forestiers",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "neige crème",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "ombres turquoise",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "ciel rayé",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "lettres courbes",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "encre patinée",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "Noël",
+          "words": 1,
+          "characters": 4
+        },
+        {
+          "tag": "hiver",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "art festif",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "fêtes",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "illustration",
+          "words": 1,
+          "characters": 12
+        }
+      ]
+    },
+    {
+      "design": "05_forest_noel",
+      "language": "Español",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "ciervo navideño",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "silueta ciervo",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "bolas colgantes",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "estrella dorada",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "pinos forestales",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "nieve crema",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "sombras turquesa",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "cielo rayado",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "letras curvas",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "tinta desgastada",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "Navidad",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "invierno",
+          "words": 1,
+          "characters": 8
+        },
+        {
+          "tag": "arte festivo",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "fiestas",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "ilustración",
+          "words": 1,
+          "characters": 11
+        }
+      ]
+    },
+    {
+      "design": "06_santa_light_tangle",
+      "language": "English",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "Santa lights",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "Santa Claus",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "tangled lights",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "fluffy beard",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "red suit",
+          "words": 2,
+          "characters": 8
+        },
+        {
+          "tag": "black boots",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "crossed legs",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "mittened hands",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "annoyed face",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "festive mishap",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "Christmas",
+          "words": 1,
+          "characters": 9
+        },
+        {
+          "tag": "winter",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "festive art",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "holiday mood",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "illustration",
+          "words": 1,
+          "characters": 12
+        }
+      ]
+    },
+    {
+      "design": "06_santa_light_tangle",
+      "language": "Deutsch",
+      "title_words": 6,
+      "tags": [
+        {
+          "tag": "Weihnachtsmann",
+          "words": 1,
+          "characters": 14
+        },
+        {
+          "tag": "Märchenfigur",
+          "words": 1,
+          "characters": 12
+        },
+        {
+          "tag": "Lichterkette",
+          "words": 1,
+          "characters": 12
+        },
+        {
+          "tag": "flauschiger Bart",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "roter Anzug",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "schwarze Stiefel",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "Schneidersitz",
+          "words": 1,
+          "characters": 13
+        },
+        {
+          "tag": "Fäustlinge",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "genervter Blick",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "Festpanne",
+          "words": 1,
+          "characters": 9
+        },
+        {
+          "tag": "Weihnachten",
+          "words": 1,
+          "characters": 11
+        },
+        {
+          "tag": "Winter",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "Festmotiv",
+          "words": 1,
+          "characters": 9
+        },
+        {
+          "tag": "Feiertagsstimmung",
+          "words": 1,
+          "characters": 17
+        },
+        {
+          "tag": "Illustration",
+          "words": 1,
+          "characters": 12
+        }
+      ]
+    },
+    {
+      "design": "06_santa_light_tangle",
+      "language": "Français",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "père Noël",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "guirlande emmêlée",
+          "words": 2,
+          "characters": 17
+        },
+        {
+          "tag": "barbe moelleuse",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "costume rouge",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "bottes noires",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "jambes croisées",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "moufles rouges",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "air agacé",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "ampoules colorées",
+          "words": 2,
+          "characters": 17
+        },
+        {
+          "tag": "accident festif",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "Noël",
+          "words": 1,
+          "characters": 4
+        },
+        {
+          "tag": "hiver",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "art festif",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "fêtes",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "illustration",
+          "words": 1,
+          "characters": 12
+        }
+      ]
+    },
+    {
+      "design": "06_santa_light_tangle",
+      "language": "Español",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "Papá Noel",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "luces enredadas",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "barba esponjosa",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "traje rojo",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "botas negras",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "piernas cruzadas",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "manoplas rojas",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "cara molesta",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "bombillas coloridas",
+          "words": 2,
+          "characters": 19
+        },
+        {
+          "tag": "accidente festivo",
+          "words": 2,
+          "characters": 17
+        },
+        {
+          "tag": "Navidad",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "invierno",
+          "words": 1,
+          "characters": 8
+        },
+        {
+          "tag": "arte festivo",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "fiestas",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "ilustración",
+          "words": 1,
+          "characters": 11
+        }
+      ]
+    },
+    {
+      "design": "07_gingerbread_icing_chaos",
+      "language": "English",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "gingerbread baker",
+          "words": 2,
+          "characters": 17
+        },
+        {
+          "tag": "icing hat",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "cherry topping",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "piping bag",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "red bow",
+          "words": 2,
+          "characters": 7
+        },
+        {
+          "tag": "candy buttons",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "baking mishap",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "cookie character",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "white frosting",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "happy face",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "Christmas",
+          "words": 1,
+          "characters": 9
+        },
+        {
+          "tag": "winter",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "festive art",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "holiday mood",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "illustration",
+          "words": 1,
+          "characters": 12
+        }
+      ]
+    },
+    {
+      "design": "07_gingerbread_icing_chaos",
+      "language": "Deutsch",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "Lebkuchenbäcker",
+          "words": 1,
+          "characters": 15
+        },
+        {
+          "tag": "Glasurhut",
+          "words": 1,
+          "characters": 9
+        },
+        {
+          "tag": "rote Kirsche",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "Spritzbeutel",
+          "words": 1,
+          "characters": 12
+        },
+        {
+          "tag": "rote Schleife",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "Zuckerknöpfe",
+          "words": 1,
+          "characters": 12
+        },
+        {
+          "tag": "Backpanne",
+          "words": 1,
+          "characters": 9
+        },
+        {
+          "tag": "Keksfigur",
+          "words": 1,
+          "characters": 9
+        },
+        {
+          "tag": "weiße Glasur",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "fröhliches Gesicht",
+          "words": 2,
+          "characters": 18
+        },
+        {
+          "tag": "Weihnachten",
+          "words": 1,
+          "characters": 11
+        },
+        {
+          "tag": "Winter",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "Festmotiv",
+          "words": 1,
+          "characters": 9
+        },
+        {
+          "tag": "Feiertagsstimmung",
+          "words": 1,
+          "characters": 17
+        },
+        {
+          "tag": "Illustration",
+          "words": 1,
+          "characters": 12
+        }
+      ]
+    },
+    {
+      "design": "07_gingerbread_icing_chaos",
+      "language": "Français",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "biscuit pâtissier",
+          "words": 2,
+          "characters": 17
+        },
+        {
+          "tag": "glaçage débordant",
+          "words": 2,
+          "characters": 17
+        },
+        {
+          "tag": "cerise rouge",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "poche décoratrice",
+          "words": 2,
+          "characters": 17
+        },
+        {
+          "tag": "nœud rouge",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "boutons sucrés",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "accident pâtissier",
+          "words": 2,
+          "characters": 18
+        },
+        {
+          "tag": "biscuit vivant",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "glaçage blanc",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "visage heureux",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "Noël",
+          "words": 1,
+          "characters": 4
+        },
+        {
+          "tag": "hiver",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "art festif",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "fêtes",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "illustration",
+          "words": 1,
+          "characters": 12
+        }
+      ]
+    },
+    {
+      "design": "07_gingerbread_icing_chaos",
+      "language": "Español",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "galleta navideña",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "sombrero glaseado",
+          "words": 2,
+          "characters": 17
+        },
+        {
+          "tag": "cereza roja",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "manga pastelera",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "lazo rojo",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "botones dulces",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "accidente pastelero",
+          "words": 2,
+          "characters": 19
+        },
+        {
+          "tag": "galleta viviente",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "glaseado blanco",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "cara feliz",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "Navidad",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "invierno",
+          "words": 1,
+          "characters": 8
+        },
+        {
+          "tag": "arte festivo",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "fiestas",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "ilustración",
+          "words": 1,
+          "characters": 11
+        }
+      ]
+    },
+    {
+      "design": "08_snowman_hot_cocoa",
+      "language": "English",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "cocoa snowman",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "pale snowman",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "red mug",
+          "words": 2,
+          "characters": 7
+        },
+        {
+          "tag": "green scarf",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "carrot nose",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "Santa hat",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "twig hands",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "melting puddle",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "cream marshmallows",
+          "words": 2,
+          "characters": 18
+        },
+        {
+          "tag": "hot cocoa",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "Christmas",
+          "words": 1,
+          "characters": 9
+        },
+        {
+          "tag": "winter",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "festive art",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "holiday mood",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "illustration",
+          "words": 1,
+          "characters": 12
+        }
+      ]
+    },
+    {
+      "design": "08_snowman_hot_cocoa",
+      "language": "Deutsch",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "Schneemann",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "blaue Schneefigur",
+          "words": 2,
+          "characters": 17
+        },
+        {
+          "tag": "rote Tasse",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "grüner Schal",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "Karottennase",
+          "words": 1,
+          "characters": 12
+        },
+        {
+          "tag": "Weihnachtsmütze",
+          "words": 1,
+          "characters": 15
+        },
+        {
+          "tag": "Zweighände",
+          "words": 1,
+          "characters": 10
+        },
+        {
+          "tag": "Schmelzpfütze",
+          "words": 1,
+          "characters": 13
+        },
+        {
+          "tag": "cremefarbene Marshmallows",
+          "words": 2,
+          "characters": 25
+        },
+        {
+          "tag": "heißer Kakao",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "Weihnachten",
+          "words": 1,
+          "characters": 11
+        },
+        {
+          "tag": "Winter",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "Festmotiv",
+          "words": 1,
+          "characters": 9
+        },
+        {
+          "tag": "Feiertagsstimmung",
+          "words": 1,
+          "characters": 17
+        },
+        {
+          "tag": "Illustration",
+          "words": 1,
+          "characters": 12
+        }
+      ]
+    },
+    {
+      "design": "08_snowman_hot_cocoa",
+      "language": "Français",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "bonhomme glacé",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "neige bleutée",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "tasse rouge",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "écharpe verte",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "nez carotte",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "bonnet Noël",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "mains brindilles",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "flaque bleue",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "guimauves crème",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "chocolat chaud",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "Noël",
+          "words": 1,
+          "characters": 4
+        },
+        {
+          "tag": "hiver",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "art festif",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "fêtes",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "illustration",
+          "words": 1,
+          "characters": 12
+        }
+      ]
+    },
+    {
+      "design": "08_snowman_hot_cocoa",
+      "language": "Español",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "muñeco invernal",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "nieve azulada",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "taza roja",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "bufanda verde",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "nariz zanahoria",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "gorro navideño",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "brazos leñosos",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "charco azul",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "malvaviscos",
+          "words": 1,
+          "characters": 11
+        },
+        {
+          "tag": "chocolate caliente",
+          "words": 2,
+          "characters": 18
+        },
+        {
+          "tag": "Navidad",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "invierno",
+          "words": 1,
+          "characters": 8
+        },
+        {
+          "tag": "arte festivo",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "fiestas",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "ilustración",
+          "words": 1,
+          "characters": 11
+        }
+      ]
+    },
+    {
+      "design": "09_penguin_gift_wrap",
+      "language": "English",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "gift penguin",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "red gift",
+          "words": 2,
+          "characters": 8
+        },
+        {
+          "tag": "gold bow",
+          "words": 2,
+          "characters": 8
+        },
+        {
+          "tag": "teal scarf",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "Santa hat",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "tape dispenser",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "cream belly",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "orange feet",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "tired face",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "wrapping paper",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "Christmas",
+          "words": 1,
+          "characters": 9
+        },
+        {
+          "tag": "winter",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "festive art",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "holiday mood",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "illustration",
+          "words": 1,
+          "characters": 12
+        }
+      ]
+    },
+    {
+      "design": "09_penguin_gift_wrap",
+      "language": "Deutsch",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "Geschenkpinguin",
+          "words": 1,
+          "characters": 15
+        },
+        {
+          "tag": "rotes Geschenk",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "goldene Schleife",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "türkiser Schal",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "Weihnachtsmütze",
+          "words": 1,
+          "characters": 15
+        },
+        {
+          "tag": "Klebebandspender",
+          "words": 1,
+          "characters": 16
+        },
+        {
+          "tag": "cremefarbener Bauch",
+          "words": 2,
+          "characters": 19
+        },
+        {
+          "tag": "orange Füße",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "müder Blick",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "Geschenkpapier",
+          "words": 1,
+          "characters": 14
+        },
+        {
+          "tag": "Weihnachten",
+          "words": 1,
+          "characters": 11
+        },
+        {
+          "tag": "Winter",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "Festmotiv",
+          "words": 1,
+          "characters": 9
+        },
+        {
+          "tag": "Feiertagsstimmung",
+          "words": 1,
+          "characters": 17
+        },
+        {
+          "tag": "Illustration",
+          "words": 1,
+          "characters": 12
+        }
+      ]
+    },
+    {
+      "design": "09_penguin_gift_wrap",
+      "language": "Français",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "manchot Noël",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "cadeau rouge",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "nœud doré",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "écharpe turquoise",
+          "words": 2,
+          "characters": 17
+        },
+        {
+          "tag": "bonnet Noël",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "dévidoir adhésif",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "ventre crème",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "pieds orange",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "air fatigué",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "papier cadeau",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "Noël",
+          "words": 1,
+          "characters": 4
+        },
+        {
+          "tag": "hiver",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "art festif",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "fêtes",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "illustration",
+          "words": 1,
+          "characters": 12
+        }
+      ]
+    },
+    {
+      "design": "09_penguin_gift_wrap",
+      "language": "Español",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "pingüino navideño",
+          "words": 2,
+          "characters": 17
+        },
+        {
+          "tag": "regalo rojo",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "lazo dorado",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "bufanda turquesa",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "gorro navideño",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "dispensador cinta",
+          "words": 2,
+          "characters": 17
+        },
+        {
+          "tag": "barriga crema",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "patas naranja",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "cara cansada",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "papel regalo",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "Navidad",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "invierno",
+          "words": 1,
+          "characters": 8
+        },
+        {
+          "tag": "arte festivo",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "fiestas",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "ilustración",
+          "words": 1,
+          "characters": 11
+        }
+      ]
+    },
+    {
+      "design": "10_elf_delivery_problem",
+      "language": "English",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "gift elf",
+          "words": 2,
+          "characters": 8
+        },
+        {
+          "tag": "four presents",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "leaning stack",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "green hat",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "gold bell",
+          "words": 2,
+          "characters": 9
+        },
+        {
+          "tag": "striped leggings",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "curled shoes",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "worried face",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "pointy ears",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "delivery trouble",
+          "words": 2,
+          "characters": 16
+        },
+        {
+          "tag": "Christmas",
+          "words": 1,
+          "characters": 9
+        },
+        {
+          "tag": "winter",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "festive art",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "holiday mood",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "illustration",
+          "words": 1,
+          "characters": 12
+        }
+      ]
+    },
+    {
+      "design": "10_elf_delivery_problem",
+      "language": "Deutsch",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "Geschenkewichtel",
+          "words": 1,
+          "characters": 16
+        },
+        {
+          "tag": "vier Geschenke",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "schiefer Stapel",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "grüne Mütze",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "goldene Glocke",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "gestreifte Strümpfe",
+          "words": 2,
+          "characters": 19
+        },
+        {
+          "tag": "gebogene Schuhe",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "besorgter Blick",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "spitze Ohren",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "Lieferpanne",
+          "words": 1,
+          "characters": 11
+        },
+        {
+          "tag": "Weihnachten",
+          "words": 1,
+          "characters": 11
+        },
+        {
+          "tag": "Winter",
+          "words": 1,
+          "characters": 6
+        },
+        {
+          "tag": "Festmotiv",
+          "words": 1,
+          "characters": 9
+        },
+        {
+          "tag": "Feiertagsstimmung",
+          "words": 1,
+          "characters": 17
+        },
+        {
+          "tag": "Illustration",
+          "words": 1,
+          "characters": 12
+        }
+      ]
+    },
+    {
+      "design": "10_elf_delivery_problem",
+      "language": "Français",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "lutin livreur",
+          "words": 2,
+          "characters": 13
+        },
+        {
+          "tag": "quatre cadeaux",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "pile penchée",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "bonnet vert",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "clochette dorée",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "collants rayés",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "chaussures courbes",
+          "words": 2,
+          "characters": 18
+        },
+        {
+          "tag": "air inquiet",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "oreilles pointues",
+          "words": 2,
+          "characters": 17
+        },
+        {
+          "tag": "livraison difficile",
+          "words": 2,
+          "characters": 19
+        },
+        {
+          "tag": "Noël",
+          "words": 1,
+          "characters": 4
+        },
+        {
+          "tag": "hiver",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "art festif",
+          "words": 2,
+          "characters": 10
+        },
+        {
+          "tag": "fêtes",
+          "words": 1,
+          "characters": 5
+        },
+        {
+          "tag": "illustration",
+          "words": 1,
+          "characters": 12
+        }
+      ]
+    },
+    {
+      "design": "10_elf_delivery_problem",
+      "language": "Español",
+      "title_words": 7,
+      "tags": [
+        {
+          "tag": "elfo repartidor",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "cuatro regalos",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "pila inclinada",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "gorro verde",
+          "words": 2,
+          "characters": 11
+        },
+        {
+          "tag": "campana dorada",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "medias rayadas",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "zapatos curvos",
+          "words": 2,
+          "characters": 14
+        },
+        {
+          "tag": "cara preocupada",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "orejas puntiagudas",
+          "words": 2,
+          "characters": 18
+        },
+        {
+          "tag": "reparto difícil",
+          "words": 2,
+          "characters": 15
+        },
+        {
+          "tag": "Navidad",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "invierno",
+          "words": 1,
+          "characters": 8
+        },
+        {
+          "tag": "arte festivo",
+          "words": 2,
+          "characters": 12
+        },
+        {
+          "tag": "fiestas",
+          "words": 1,
+          "characters": 7
+        },
+        {
+          "tag": "ilustración",
+          "words": 1,
+          "characters": 11
+        }
+      ]
+    }
+  ]
+}

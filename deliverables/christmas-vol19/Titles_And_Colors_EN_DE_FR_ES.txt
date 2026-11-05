@@ -1,0 +1,189 @@
+# العناوين والألوان مجمعة — مجموعة الكريسماس Vol.19
+
+١٠ تصاميم؛ العناوين بالأربع لغات مع لون اللبس وكود HEX. الألوان مرجع شاشة وليست ضمانًا لدرجة القماش.
+
+| رقم | التصميم | العنوان الإنجليزي | لون اللبس | HEX |
+|---|---|---|---|---|
+| 01 | Merry Trails — كوخ الكريسماس | Merry Trails Retro Christmas Cabin Sunset | عاجي دافي | #E9DFCA |
+| 02 | Cozy Christmas — كرة الثلج | Cozy Christmas Vintage Tree Snow Globe | كريمي شوفاني | #E7DCC7 |
+| 03 | Festive Miles — رحلة الكامبر | Festive Miles Retro Camper Christmas Journey | حجري فاتح | #DFDCCF |
+| 04 | Winter Wander — التزلج والشجرة | Winter Wander Vintage Christmas Ski Escape | عاجي رملي | #E8DDC7 |
+| 05 | Forest Noel — غزال الغابة | Forest Noel Vintage Deer Christmas Sunset | كريمي حجري | #E4DDCB |
+| 06 | سانتا وشريط الإضاءة | Santa Has Become the Christmas Light Display | أزرق تلجي مطفي | #9EBDC3 |
+| 07 | بسكوت الزنجبيل والجليز | This Gingerbread Baker Has Iced Himself Instead | كحلي بترولي | #314959 |
+| 08 | رجل الثلج والكاكاو | Snowman Chooses Cocoa Against His Better Judgment | أزرق رمادي غامق | #2E4857 |
+| 09 | البطريق والهدية العملاقة | Penguin Wrapped a Gift Bigger Than Himself | أخضر مريمي فاتح | #A5B7A9 |
+| 10 | قزم الكريسماس وتوصيل الهدايا | This Elf Needs a Bigger Delivery Plan | عاجي شوفاني | #E7DFCE |
+
+## 01 — Merry Trails — كوخ الكريسماس
+
+لون اللبس: عاجي دافي — #E9DFCA
+
+English
+Merry Trails Retro Christmas Cabin Sunset
+
+Deutsch
+Merry Trails Weihnachtshütte im verschneiten Retrolook
+
+Français
+Merry Trails Chalet de Noël rétro
+
+Español
+Merry Trails Cabaña navideña al atardecer
+
+
+## 02 — Cozy Christmas — كرة الثلج
+
+لون اللبس: كريمي شوفاني — #E7DCC7
+
+English
+Cozy Christmas Vintage Tree Snow Globe
+
+Deutsch
+Cozy Christmas Schneekugel mit festlichem Retrobaum
+
+Français
+Cozy Christmas Boule de neige rétro
+
+Español
+Cozy Christmas Bola navideña de nieve
+
+
+## 03 — Festive Miles — رحلة الكامبر
+
+لون اللبس: حجري فاتح — #DFDCCF
+
+English
+Festive Miles Retro Camper Christmas Journey
+
+Deutsch
+Festive Miles Weihnachtsreise mit kleinem Retrocamper
+
+Français
+Festive Miles Voyage de Noël rétro
+
+Español
+Festive Miles Viaje navideño en camper
+
+
+## 04 — Winter Wander — التزلج والشجرة
+
+لون اللبس: عاجي رملي — #E8DDC7
+
+English
+Winter Wander Vintage Christmas Ski Escape
+
+Deutsch
+Winter Wander Skimotiv mit festlichem Retrobaum
+
+Français
+Winter Wander Skis et sapin rétro
+
+Español
+Winter Wander Esquís junto al árbol navideño
+
+
+## 05 — Forest Noel — غزال الغابة
+
+لون اللبس: كريمي حجري — #E4DDCB
+
+English
+Forest Noel Vintage Deer Christmas Sunset
+
+Deutsch
+Forest Noel Weihnachtsmotiv mit Hirsch im Retrolook
+
+Français
+Forest Noel Cerf sous un ciel rétro
+
+Español
+Forest Noel Ciervo bajo un cielo navideño
+
+
+## 06 — سانتا وشريط الإضاءة
+
+لون اللبس: أزرق تلجي مطفي — #9EBDC3
+
+English
+Santa Has Become the Christmas Light Display
+
+Deutsch
+Santa wird selbst zur verwickelten Weihnachtsbeleuchtung
+
+Français
+Le père Noël fait partie des guirlandes
+
+Español
+Papá Noel forma parte de las luces
+
+
+## 07 — بسكوت الزنجبيل والجليز
+
+لون اللبس: كحلي بترولي — #314959
+
+English
+This Gingerbread Baker Has Iced Himself Instead
+
+Deutsch
+Dieser Lebkuchenbäcker hat sich versehentlich selbst glasiert
+
+Français
+Ce petit biscuit a raté son glaçage
+
+Español
+Esta galleta se ha decorado por accidente
+
+
+## 08 — رجل الثلج والكاكاو
+
+لون اللبس: أزرق رمادي غامق — #2E4857
+
+English
+Snowman Chooses Cocoa Against His Better Judgment
+
+Deutsch
+Dieser Schneemann wählt Kakao trotz aller Bedenken
+
+Français
+Ce bonhomme de neige choisit le chocolat
+
+Español
+Este muñeco de nieve ha elegido chocolate
+
+
+## 09 — البطريق والهدية العملاقة
+
+لون اللبس: أخضر مريمي فاتح — #A5B7A9
+
+English
+Penguin Wrapped a Gift Bigger Than Himself
+
+Deutsch
+Dieser Pinguin hat ein riesiges Geschenk verpackt
+
+Français
+Ce manchot a emballé un cadeau géant
+
+Español
+Este pingüino ha envuelto un regalo gigante
+
+
+## 10 — قزم الكريسماس وتوصيل الهدايا
+
+لون اللبس: عاجي شوفاني — #E7DFCE
+
+English
+This Elf Needs a Bigger Delivery Plan
+
+Deutsch
+Dieser Wichtel braucht einen viel besseren Lieferplan
+
+Français
+Ce lutin a besoin d’un meilleur plan
+
+Español
+Este elfo necesita un plan de reparto
+
+---
+
+رسوم مولدة بالذكاء الاصطناعي مع كتابة مضافة رقميًا؛ البيانات ليست فحصًا للحقوق أو العلامات التجارية.

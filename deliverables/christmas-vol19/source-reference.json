@@ -1,0 +1,140 @@
+{
+  "reference": {
+    "origin": "user-uploaded image-2.png",
+    "usage": "retro style inspiration for 01-05 only; not traced; reference not redistributed",
+    "sha256": "76e3077fccec8894f53216e588a123b4f8f71563f86b854bc129f4e06e6808ad"
+  },
+  "illustrations": [
+    {
+      "design": "01_merry_trails",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "7d130954618f6e2d1bb5e8afb594eaf3825015559ad1dff9e999edc7a56c0f3a",
+      "native": "sources/native/01_merry_trails.png",
+      "clean-artwork": "sources/clean-artwork/01_merry_trails.png",
+      "clean-artwork_sha256": "f873c86ad2e56af3bfeb375593fdf4b1170ebec0acc8b7ba83cc2ebd2c21a466",
+      "composition": "sources/composition/01_merry_trails.png",
+      "composition_sha256": "89a01db97c4cdc930fff29972dbee77872a6e94463529b7ed6a7e04af5ba50c7"
+    },
+    {
+      "design": "02_cozy_christmas",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "1dae55190f3b4479b2d9a742bb45c649c8ab55f526f6015f13a31bfa32142477",
+      "native": "sources/native/02_cozy_christmas.png",
+      "clean-artwork": "sources/clean-artwork/02_cozy_christmas.png",
+      "clean-artwork_sha256": "02e8179e81534cc299e3942162ab7d6ec5d3d08ef4df944ba597e48749bb6a7c",
+      "composition": "sources/composition/02_cozy_christmas.png",
+      "composition_sha256": "8894d6674fdb4d662156c8871978021a4d8a4d038da207c794fecb5ce032c3c7"
+    },
+    {
+      "design": "03_festive_miles",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "9978c7a4fc0e287cbec40b50c8bc0abc4e11f60ed2f081d51a31eaf5d0534d47",
+      "native": "sources/native/03_festive_miles.png",
+      "clean-artwork": "sources/clean-artwork/03_festive_miles.png",
+      "clean-artwork_sha256": "cbdd21514c9ae5c1f9604aceb25dd46f44bd44b07189f7f25aa66a06e48f332c",
+      "composition": "sources/composition/03_festive_miles.png",
+      "composition_sha256": "171bb5618f74e51425c08e9132074d2939ecffbc8bf7fabdc7022f39e90e51ee"
+    },
+    {
+      "design": "04_winter_wander",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "e85ebee12ae8a983e10c342b744284c36443b068cc3f4c227b619348a5336886",
+      "native": "sources/native/04_winter_wander.png",
+      "clean-artwork": "sources/clean-artwork/04_winter_wander.png",
+      "clean-artwork_sha256": "dc1bdba2c0def724251654b8b29740463a11fb2ad30ed0219df70571c5052f29",
+      "composition": "sources/composition/04_winter_wander.png",
+      "composition_sha256": "6b2eb2116437e7e4cbe975ddee4d9fdcb8f4dfa69a4148b68d35b2c96a66cea9"
+    },
+    {
+      "design": "05_forest_noel",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "a0bf1bd9cf84c511c7673841e49e0a9f3eeb143bebb788cafe896b6f419887b2",
+      "native": "sources/native/05_forest_noel.png",
+      "clean-artwork": "sources/clean-artwork/05_forest_noel.png",
+      "clean-artwork_sha256": "65bb84bde838902b175289634250d275f870ed67d42e033eaa73a98b3e68272a",
+      "composition": "sources/composition/05_forest_noel.png",
+      "composition_sha256": "6696b4546799b57eebbc045148ea339e7350224438e3d330e39722d9dda3915a"
+    },
+    {
+      "design": "06_santa_light_tangle",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "5351a3dbfa5599b0fb0de59d09fe0bf0830441d8e70ab0a6043778d781186bda",
+      "native": "sources/native/06_santa_light_tangle.png",
+      "clean-artwork": "sources/clean-artwork/06_santa_light_tangle.png",
+      "clean-artwork_sha256": "1fd59c18ade0316eba9fbec14f4fa229a3df375ff8a58aa3a28c53ad52083517",
+      "composition": "sources/composition/06_santa_light_tangle.png",
+      "composition_sha256": "6b14b87cbe32cca8a3026f6e6be59d5201f9739c31e5757b6850197ce34e18e0"
+    },
+    {
+      "design": "07_gingerbread_icing_chaos",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "32b1c9e96e37534da00ccf8e513797944ac2294a1bb88bda7a59c967d2d6ba84",
+      "native": "sources/native/07_gingerbread_icing_chaos.png",
+      "clean-artwork": "sources/clean-artwork/07_gingerbread_icing_chaos.png",
+      "clean-artwork_sha256": "4587bfd9ffe25581286bab883701ccf3cb4a4125cf6530189b637d2a8fbd2a8c",
+      "composition": "sources/composition/07_gingerbread_icing_chaos.png",
+      "composition_sha256": "addf3d411bcfcc43d44c249a9dcaf06b939b380f208d38a984763ca47be82cf6"
+    },
+    {
+      "design": "08_snowman_hot_cocoa",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "3b18da8a62ab4ae3aa36ab8e46608e14c6d2e93722d4be983ca95bb0af2f2f1c",
+      "native": "sources/native/08_snowman_hot_cocoa.png",
+      "clean-artwork": "sources/clean-artwork/08_snowman_hot_cocoa.png",
+      "clean-artwork_sha256": "816cc055a16ffb13e9ccd9de1c6a2de5dd2440fe818c54edaca8ff4adc88d078",
+      "composition": "sources/composition/08_snowman_hot_cocoa.png",
+      "composition_sha256": "66ed33a18f2c3505fa06be27045248aa110cecf8133fb18111128ec60e9698e2"
+    },
+    {
+      "design": "09_penguin_gift_wrap",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "9106850872b50e18a91bc8f0bb26882ede9cc71a98f998cacbb26042154f1ffd",
+      "native": "sources/native/09_penguin_gift_wrap.png",
+      "clean-artwork": "sources/clean-artwork/09_penguin_gift_wrap.png",
+      "clean-artwork_sha256": "2b6ba8c1fe160e9cd3c5f5f2b5145fae4ae8e13df058ddec959a62ac5dc34b22",
+      "composition": "sources/composition/09_penguin_gift_wrap.png",
+      "composition_sha256": "84331b7f2f531edea8c84e7efb2d8cea8e10eada1c2e0523033f40994142ce4a"
+    },
+    {
+      "design": "10_elf_delivery_problem",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "f6e80c48936dfe169f7bd417783ad1b9c0a56c834ad86ab0bf58598ca34bf9b1",
+      "native": "sources/native/10_elf_delivery_problem.png",
+      "clean-artwork": "sources/clean-artwork/10_elf_delivery_problem.png",
+      "clean-artwork_sha256": "0be0cbf323f855d6a8b0ca0b78d258e1a4b369795e20c8ca6b402b941d395086",
+      "composition": "sources/composition/10_elf_delivery_problem.png",
+      "composition_sha256": "dc9810b294116271f902eabb1d45195c9d24b098def3dbc2adb8ce6b3570d284"
+    }
+  ],
+  "lettering": "DejaVu Sans Bold; curved text at final resolution for 01-05; no text on cute designs 06-10"
+}

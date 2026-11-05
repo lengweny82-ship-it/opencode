@@ -1,0 +1,212 @@
+[
+  {
+    "file": "01_merry_trails_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      649,
+      647,
+      6324,
+      6063
+    ],
+    "transparent_pixels": 27457712,
+    "partial_alpha_pixels": 1104165,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "02_cozy_christmas_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      746,
+      698,
+      6296,
+      6063
+    ],
+    "transparent_pixels": 34655732,
+    "partial_alpha_pixels": 280859,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "03_festive_miles_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      650,
+      652,
+      6324,
+      6063
+    ],
+    "transparent_pixels": 29223503,
+    "partial_alpha_pixels": 799222,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "04_winter_wander_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      651,
+      681,
+      6268,
+      6063
+    ],
+    "transparent_pixels": 28576132,
+    "partial_alpha_pixels": 766493,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "05_forest_noel_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      640,
+      625,
+      6232,
+      6063
+    ],
+    "transparent_pixels": 28877868,
+    "partial_alpha_pixels": 1131381,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "06_santa_light_tangle_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      885,
+      253,
+      6114,
+      6747
+    ],
+    "transparent_pixels": 25003576,
+    "partial_alpha_pixels": 683698,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "07_gingerbread_icing_chaos_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      1380,
+      253,
+      5619,
+      6747
+    ],
+    "transparent_pixels": 33318689,
+    "partial_alpha_pixels": 649767,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "08_snowman_hot_cocoa_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      770,
+      253,
+      6230,
+      6747
+    ],
+    "transparent_pixels": 25412375,
+    "partial_alpha_pixels": 1424163,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "09_penguin_gift_wrap_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      253,
+      537,
+      6747,
+      6462
+    ],
+    "transparent_pixels": 20154653,
+    "partial_alpha_pixels": 696119,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "10_elf_delivery_problem_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      949,
+      253,
+      6050,
+      6747
+    ],
+    "transparent_pixels": 31115322,
+    "partial_alpha_pixels": 723055,
+    "corner_alpha_zero": true
+  }
+]

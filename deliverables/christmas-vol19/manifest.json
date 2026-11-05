@@ -1,0 +1,122 @@
+[
+  {
+    "file": "01_merry_trails_7000x7000.png",
+    "slogan": "MERRY TRAILS",
+    "bytes": 4090044,
+    "sha256": "08e2babdddcfafd3de77e924cea7c5fa89ec750d3955c84c5690d445d2414fff",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "typography": "typeset at final 7000px export resolution",
+    "illustration": "AI-generated native 1024px source, trimmed and enlarged proportionally"
+  },
+  {
+    "file": "02_cozy_christmas_7000x7000.png",
+    "slogan": "COZY CHRISTMAS",
+    "bytes": 3117265,
+    "sha256": "d9acf54e9d30724298ff7207ee48275aedbdeb1bc260c9a32eeb8489e3fb6ae5",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "typography": "typeset at final 7000px export resolution",
+    "illustration": "AI-generated native 1024px source, trimmed and enlarged proportionally"
+  },
+  {
+    "file": "03_festive_miles_7000x7000.png",
+    "slogan": "FESTIVE MILES",
+    "bytes": 4087507,
+    "sha256": "b8c2dcb86e902d8641fab1477449c667de626cf325ebb40f6d610357b597b4db",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "typography": "typeset at final 7000px export resolution",
+    "illustration": "AI-generated native 1024px source, trimmed and enlarged proportionally"
+  },
+  {
+    "file": "04_winter_wander_7000x7000.png",
+    "slogan": "WINTER WANDER",
+    "bytes": 3673118,
+    "sha256": "149638e9a821e5d3517c7b61cf3edbe1f4237ebf5ddc097c419ffae2bdce4996",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "typography": "typeset at final 7000px export resolution",
+    "illustration": "AI-generated native 1024px source, trimmed and enlarged proportionally"
+  },
+  {
+    "file": "05_forest_noel_7000x7000.png",
+    "slogan": "FOREST NOEL",
+    "bytes": 3559683,
+    "sha256": "1b75c3b84db987da92faf99b906ff6fae4fa313e6b3a600677159ac144917c9c",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "typography": "typeset at final 7000px export resolution",
+    "illustration": "AI-generated native 1024px source, trimmed and enlarged proportionally"
+  },
+  {
+    "file": "06_santa_light_tangle_7000x7000.png",
+    "slogan": null,
+    "bytes": 7349759,
+    "sha256": "d4ac4a8898f8583e6636b2d886d643b2882ad8250cb9321cfc0d7bccbbf2cd70",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "typography": "no lettering",
+    "illustration": "AI-generated native 1024px source, trimmed and enlarged proportionally"
+  },
+  {
+    "file": "07_gingerbread_icing_chaos_7000x7000.png",
+    "slogan": null,
+    "bytes": 4861400,
+    "sha256": "3e119b26a400b5595ce9a0b979c77919690521fa718f4efc9a784796c44fc355",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "typography": "no lettering",
+    "illustration": "AI-generated native 1024px source, trimmed and enlarged proportionally"
+  },
+  {
+    "file": "08_snowman_hot_cocoa_7000x7000.png",
+    "slogan": null,
+    "bytes": 6571680,
+    "sha256": "0439b9184fcc9571cacfc9562b9910d9590dc522f4c788e7ce9c74a1070cfd4c",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "typography": "no lettering",
+    "illustration": "AI-generated native 1024px source, trimmed and enlarged proportionally"
+  },
+  {
+    "file": "09_penguin_gift_wrap_7000x7000.png",
+    "slogan": null,
+    "bytes": 6420336,
+    "sha256": "f84c2bdbb6da84d9e07730e95ab14aa6deecc16c8bf9dbc4ccbedc6496644a06",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "typography": "no lettering",
+    "illustration": "AI-generated native 1024px source, trimmed and enlarged proportionally"
+  },
+  {
+    "file": "10_elf_delivery_problem_7000x7000.png",
+    "slogan": null,
+    "bytes": 6125040,
+    "sha256": "c9e52be02ec1ad0528808de6f48e1946a70302b99de276cac021fc7a3afe1115",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "typography": "no lettering",
+    "illustration": "AI-generated native 1024px source, trimmed and enlarged proportionally"
+  }
+]
