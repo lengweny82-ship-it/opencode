@@ -1,0 +1,138 @@
+{
+  "illustrations": [
+    {
+      "design": "01_santa_wish_list",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "1cda0a5d6b4abcea2846a70fdb3ed41bbc076a6de0b56d4a0db6ee4a9ee7243d",
+      "native": "sources/native/01_santa_wish_list.png",
+      "clean-artwork": "sources/clean-artwork/01_santa_wish_list.png",
+      "clean-artwork_sha256": "f987ed0af2d8072ce8eacb9cac11f39958d5bcde57868ab24357ad7b3c191f4d",
+      "composition": "sources/composition/01_santa_wish_list.png",
+      "composition_sha256": "d9530f6a2aa7f419a4bd02997b480ef4bcca9caf9e77907832e108559f7b82be"
+    },
+    {
+      "design": "02_reindeer_sock_rack",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "eb7cec31228cff3f2d19866268e3d950d8525063ecdf8df6c22e64d3e1511c1a",
+      "native": "sources/native/02_reindeer_sock_rack.png",
+      "clean-artwork": "sources/clean-artwork/02_reindeer_sock_rack.png",
+      "clean-artwork_sha256": "dbc778fd6e2cc5f936d78fdc862c69219a6d0eda99a520a1d56d8ffc00b1af82",
+      "composition": "sources/composition/02_reindeer_sock_rack.png",
+      "composition_sha256": "edf69a9e83c62658e5fde2f42ad1c007765df78aad7b23a85e6962eee013c1ac"
+    },
+    {
+      "design": "03_snowman_carrot_choice",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "978fa6949366b68849b15b583438f3596a2ee7c175c8d69713ed786a827f13e3",
+      "native": "sources/native/03_snowman_carrot_choice.png",
+      "clean-artwork": "sources/clean-artwork/03_snowman_carrot_choice.png",
+      "clean-artwork_sha256": "43b61c4e0de46ca932589e2b601f839a73f9100b9302a638215ad83989774871",
+      "composition": "sources/composition/03_snowman_carrot_choice.png",
+      "composition_sha256": "ada2556300da6fca252cb9944126d728203edc16b91b7bcf2c3febc5fdeea63b"
+    },
+    {
+      "design": "04_penguin_oversized_sweater",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "662a1ff6e7c6d6bfcd4e11f4ecbc2ff2037d7bcacae0299140115a45ae4219c0",
+      "native": "sources/native/04_penguin_oversized_sweater.png",
+      "clean-artwork": "sources/clean-artwork/04_penguin_oversized_sweater.png",
+      "clean-artwork_sha256": "35a65a42d98ee863c3bde3048048fc2abe2c43a08d6b284cc5cdfae743aa2546",
+      "composition": "sources/composition/04_penguin_oversized_sweater.png",
+      "composition_sha256": "c6da171c3d3cf6d7a17fd03d4d3f18ed8a690e7375f10befe59e894956565cc0"
+    },
+    {
+      "design": "05_gingerbread_candy_workout",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "ef7066c273de92a2ea69836d370f324c1875e8d25db918af4b7f2f28f31f67ed",
+      "native": "sources/native/05_gingerbread_candy_workout.png",
+      "clean-artwork": "sources/clean-artwork/05_gingerbread_candy_workout.png",
+      "clean-artwork_sha256": "16cb9bc74c18b23513ac7fbc7d7d8a9609de511e88f6bd446124c761432e583a",
+      "composition": "sources/composition/05_gingerbread_candy_workout.png",
+      "composition_sha256": "0cd8fa3c9558af1be120460674318697f7a8ca2738f877e9d3b38111539159e8"
+    },
+    {
+      "design": "06_elf_wrapped_himself",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "db96c42879817b4e4cd9cd6422d89e5e3a6ed0c240b9499011931fb5f01cc524",
+      "native": "sources/native/06_elf_wrapped_himself.png",
+      "clean-artwork": "sources/clean-artwork/06_elf_wrapped_himself.png",
+      "clean-artwork_sha256": "7044094b214e50a8f2916d8be40a3751e6a18555297d91d5cbbd588f5fe2101a",
+      "composition": "sources/composition/06_elf_wrapped_himself.png",
+      "composition_sha256": "524411214f3859b2d45ff2255841ed34709b6a70f3016f8753acd7129e5fd77c"
+    },
+    {
+      "design": "07_cat_cookie_tin",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "2109b47e98db9b597a33bb8fe5c6a9bfa9c92bfe11db46aea21dc29a96276405",
+      "native": "sources/native/07_cat_cookie_tin.png",
+      "clean-artwork": "sources/clean-artwork/07_cat_cookie_tin.png",
+      "clean-artwork_sha256": "8859e7a6d5843e87d51bc67451c76607ebc538a8800507bc184cb722770c1006",
+      "composition": "sources/composition/07_cat_cookie_tin.png",
+      "composition_sha256": "645d8eb034b03127993b3a6a10914e9d7592964f44c638540f760b0c8dc4549f"
+    },
+    {
+      "design": "08_corgi_cookie_courier",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "ed2c44ef6dc4a8f7a8a23ce34b2a1bbbc0f8d0bf33c3011f31bb7a6c6b50fa67",
+      "native": "sources/native/08_corgi_cookie_courier.png",
+      "clean-artwork": "sources/clean-artwork/08_corgi_cookie_courier.png",
+      "clean-artwork_sha256": "e53b1a08f5d924de738680e8ac08e2c2814fb36963e553838129ebca7c470b8d",
+      "composition": "sources/composition/08_corgi_cookie_courier.png",
+      "composition_sha256": "186882499fa98e5ce191df53c9cba92e3f1fd53c7a1f0c01c42de48c0b8b75fa"
+    },
+    {
+      "design": "09_polar_bear_tiny_tree",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "1c54011582684aae74a0a2682636c9d11f21046a47744162fd2b25f89eaaa28b",
+      "native": "sources/native/09_polar_bear_tiny_tree.png",
+      "clean-artwork": "sources/clean-artwork/09_polar_bear_tiny_tree.png",
+      "clean-artwork_sha256": "b0166c35e5455edb282ae7658d903f998ec8aa251170ce84000b627035b034df",
+      "composition": "sources/composition/09_polar_bear_tiny_tree.png",
+      "composition_sha256": "a648673da8953324d5794a075bfb70c9cd15e0a70252c4e063a8a946f8eb58c5"
+    },
+    {
+      "design": "10_tree_shedding_problem",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "c9cea7f7a3770886bfe62e732ee409d9925438940dacaf51130b1b76d5719eaa",
+      "native": "sources/native/10_tree_shedding_problem.png",
+      "clean-artwork": "sources/clean-artwork/10_tree_shedding_problem.png",
+      "clean-artwork_sha256": "6e585267d5031e3774b9d360efc2b2efa837233830017805af70dce2d3b8ebcb",
+      "composition": "sources/composition/10_tree_shedding_problem.png",
+      "composition_sha256": "79cd3f7d24c95595e894ac7e83a80f57fafb4c73283962b020d9da237f9d75ab"
+    }
+  ],
+  "lettering": "none in final design PNGs",
+  "shop_tag": "elmestka",
+  "shop_name_printed_in_art": false,
+  "shop_tag_in_all_languages": true
+}

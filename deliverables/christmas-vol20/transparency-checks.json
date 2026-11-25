@@ -1,0 +1,187 @@
+[
+  {
+    "file": "01_santa_wish_list.png",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "crop_box": [
+      114,
+      81,
+      910,
+      948
+    ],
+    "background_method": "edge-connected neutral white and gray, with selected enclosed gaps; intentional whites retained",
+    "background_components": [
+      47,
+      48
+    ],
+    "internal_pixels_removed": 12345,
+    "floor_tint_pixels_removed": 0
+  },
+  {
+    "file": "02_reindeer_sock_rack.png",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "crop_box": [
+      171,
+      124,
+      853,
+      899
+    ],
+    "background_method": "edge-connected neutral white and gray, with selected enclosed gaps; intentional whites retained",
+    "background_components": [],
+    "internal_pixels_removed": 0,
+    "floor_tint_pixels_removed": 0
+  },
+  {
+    "file": "03_snowman_carrot_choice.png",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "crop_box": [
+      132,
+      125,
+      882,
+      897
+    ],
+    "background_method": "edge-connected neutral white and gray, with selected enclosed gaps; intentional whites retained",
+    "background_components": [
+      2
+    ],
+    "internal_pixels_removed": 2064,
+    "floor_tint_pixels_removed": 0
+  },
+  {
+    "file": "04_penguin_oversized_sweater.png",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "crop_box": [
+      106,
+      91,
+      933,
+      918
+    ],
+    "background_method": "edge-connected neutral white and gray, with selected enclosed gaps; intentional whites retained",
+    "background_components": [],
+    "internal_pixels_removed": 0,
+    "floor_tint_pixels_removed": 0
+  },
+  {
+    "file": "05_gingerbread_candy_workout.png",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "crop_box": [
+      115,
+      146,
+      940,
+      903
+    ],
+    "background_method": "edge-connected neutral white and gray, with selected enclosed gaps; intentional whites retained",
+    "background_components": [],
+    "internal_pixels_removed": 0,
+    "floor_tint_pixels_removed": 0
+  },
+  {
+    "file": "06_elf_wrapped_himself.png",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "crop_box": [
+      185,
+      102,
+      831,
+      921
+    ],
+    "background_method": "edge-connected neutral white and gray, with selected enclosed gaps; intentional whites retained",
+    "background_components": [],
+    "internal_pixels_removed": 0,
+    "floor_tint_pixels_removed": 0
+  },
+  {
+    "file": "07_cat_cookie_tin.png",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "crop_box": [
+      120,
+      180,
+      904,
+      835
+    ],
+    "background_method": "edge-connected neutral white and gray, with selected enclosed gaps; intentional whites retained",
+    "background_components": [],
+    "internal_pixels_removed": 0,
+    "floor_tint_pixels_removed": 0
+  },
+  {
+    "file": "08_corgi_cookie_courier.png",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "crop_box": [
+      153,
+      203,
+      866,
+      806
+    ],
+    "background_method": "edge-connected neutral white and gray, with selected enclosed gaps; intentional whites retained",
+    "background_components": [
+      69,
+      72,
+      73,
+      76,
+      77,
+      78,
+      79
+    ],
+    "internal_pixels_removed": 17351,
+    "floor_tint_pixels_removed": 13827
+  },
+  {
+    "file": "09_polar_bear_tiny_tree.png",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "crop_box": [
+      81,
+      87,
+      943,
+      952
+    ],
+    "background_method": "edge-connected neutral white and gray, with selected enclosed gaps; intentional whites retained",
+    "background_components": [
+      2
+    ],
+    "internal_pixels_removed": 1403,
+    "floor_tint_pixels_removed": 0
+  },
+  {
+    "file": "10_tree_shedding_problem.png",
+    "source_dimensions": [
+      1024,
+      1024
+    ],
+    "crop_box": [
+      179,
+      72,
+      845,
+      944
+    ],
+    "background_method": "edge-connected neutral white and gray, with selected enclosed gaps; intentional whites retained",
+    "background_components": [],
+    "internal_pixels_removed": 0,
+    "floor_tint_pixels_removed": 0
+  }
+]

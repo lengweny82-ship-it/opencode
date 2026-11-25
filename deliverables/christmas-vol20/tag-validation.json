@@ -1,0 +1,3411 @@
+{
+  "total_tags": 600,
+  "total_listing_sets": 40,
+  "word_limit": null,
+  "character_limit_exclusive": 50,
+  "brand": "elmestka",
+  "brand_occurrences": 40,
+  "maximum_words_observed": 8,
+  "validation": [
+    {
+      "design": "01_santa_wish_list",
+      "language": "English",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "funny Santa wish list",
+          "characters": 21,
+          "words": 4
+        },
+        {
+          "tag": "Santa reading a very long list",
+          "characters": 30,
+          "words": 6
+        },
+        {
+          "tag": "oversized blank wish list scroll",
+          "characters": 32,
+          "words": 5
+        },
+        {
+          "tag": "surprised Santa expression",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "red Santa suit and cream beard",
+          "characters": 30,
+          "words": 6
+        },
+        {
+          "tag": "Christmas shopping humor",
+          "characters": 24,
+          "words": 3
+        },
+        {
+          "tag": "curled parchment around boots",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "gift planning gone wrong",
+          "characters": 24,
+          "words": 4
+        },
+        {
+          "tag": "cozy winter character",
+          "characters": 21,
+          "words": 3
+        },
+        {
+          "tag": "holiday wish list joke",
+          "characters": 22,
+          "words": 4
+        },
+        {
+          "tag": "Christmas",
+          "characters": 9,
+          "words": 1
+        },
+        {
+          "tag": "cute Christmas art",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "funny holiday design",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "festive cartoon",
+          "characters": 15,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "01_santa_wish_list",
+      "language": "Deutsch",
+      "title_words": 6,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "lustiger Weihnachtsmann mit Wunschliste",
+          "characters": 39,
+          "words": 4
+        },
+        {
+          "tag": "Santa liest eine lange Liste",
+          "characters": 28,
+          "words": 5
+        },
+        {
+          "tag": "übergroße leere Wunschrolle",
+          "characters": 27,
+          "words": 3
+        },
+        {
+          "tag": "überraschter Weihnachtsmann",
+          "characters": 27,
+          "words": 2
+        },
+        {
+          "tag": "roter Anzug und cremefarbener Bart",
+          "characters": 34,
+          "words": 5
+        },
+        {
+          "tag": "Humor beim Weihnachtseinkauf",
+          "characters": 28,
+          "words": 3
+        },
+        {
+          "tag": "Pergamentrolle um die Stiefel",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "Geschenkplanung mit Hindernissen",
+          "characters": 32,
+          "words": 3
+        },
+        {
+          "tag": "gemütliche Winterfigur",
+          "characters": 22,
+          "words": 2
+        },
+        {
+          "tag": "Weihnachtswünsche ohne Ende",
+          "characters": 27,
+          "words": 3
+        },
+        {
+          "tag": "Weihnachten",
+          "characters": 11,
+          "words": 1
+        },
+        {
+          "tag": "niedliches Weihnachtsmotiv",
+          "characters": 26,
+          "words": 2
+        },
+        {
+          "tag": "lustiges Festtagsmotiv",
+          "characters": 22,
+          "words": 2
+        },
+        {
+          "tag": "festlicher Cartoon",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "01_santa_wish_list",
+      "language": "Français",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "père Noël et liste de cadeaux interminable",
+          "characters": 42,
+          "words": 7
+        },
+        {
+          "tag": "Santa lit une longue liste",
+          "characters": 26,
+          "words": 5
+        },
+        {
+          "tag": "grand rouleau de souhaits vierge",
+          "characters": 32,
+          "words": 5
+        },
+        {
+          "tag": "père Noël surpris",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "costume rouge et barbe crème",
+          "characters": 28,
+          "words": 5
+        },
+        {
+          "tag": "humour des achats de Noël",
+          "characters": 25,
+          "words": 5
+        },
+        {
+          "tag": "parchemin autour des bottes",
+          "characters": 27,
+          "words": 4
+        },
+        {
+          "tag": "cadeaux difficiles à organiser",
+          "characters": 30,
+          "words": 4
+        },
+        {
+          "tag": "personnage hivernal douillet",
+          "characters": 28,
+          "words": 3
+        },
+        {
+          "tag": "souhaits de Noël sans fin",
+          "characters": 25,
+          "words": 5
+        },
+        {
+          "tag": "Noël",
+          "characters": 4,
+          "words": 1
+        },
+        {
+          "tag": "illustration de Noël mignonne",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "dessin de fêtes amusant",
+          "characters": 23,
+          "words": 4
+        },
+        {
+          "tag": "personnage festif",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "01_santa_wish_list",
+      "language": "Español",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Papá Noel con lista de regalos interminable",
+          "characters": 43,
+          "words": 7
+        },
+        {
+          "tag": "Santa leyendo una lista enorme",
+          "characters": 30,
+          "words": 5
+        },
+        {
+          "tag": "pergamino de deseos en blanco",
+          "characters": 29,
+          "words": 5
+        },
+        {
+          "tag": "expresión sorprendida de Santa",
+          "characters": 30,
+          "words": 4
+        },
+        {
+          "tag": "traje rojo y barba crema",
+          "characters": 24,
+          "words": 5
+        },
+        {
+          "tag": "humor de compras navideñas",
+          "characters": 26,
+          "words": 4
+        },
+        {
+          "tag": "pergamino alrededor de las botas",
+          "characters": 32,
+          "words": 5
+        },
+        {
+          "tag": "planes de regalos complicados",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "personaje invernal acogedor",
+          "characters": 27,
+          "words": 3
+        },
+        {
+          "tag": "deseos navideños sin fin",
+          "characters": 24,
+          "words": 4
+        },
+        {
+          "tag": "Navidad",
+          "characters": 7,
+          "words": 1
+        },
+        {
+          "tag": "ilustración navideña adorable",
+          "characters": 29,
+          "words": 3
+        },
+        {
+          "tag": "diseño festivo divertido",
+          "characters": 24,
+          "words": 3
+        },
+        {
+          "tag": "personaje navideño",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "02_reindeer_sock_rack",
+      "language": "English",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "reindeer with Christmas socks",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "Christmas socks hanging from antlers",
+          "characters": 36,
+          "words": 5
+        },
+        {
+          "tag": "annoyed reindeer expression",
+          "characters": 27,
+          "words": 3
+        },
+        {
+          "tag": "three festive striped socks",
+          "characters": 27,
+          "words": 4
+        },
+        {
+          "tag": "brown reindeer with red scarf",
+          "characters": 29,
+          "words": 5
+        },
+        {
+          "tag": "woodland Christmas humor",
+          "characters": 24,
+          "words": 3
+        },
+        {
+          "tag": "antlers used as a drying rack",
+          "characters": 29,
+          "words": 6
+        },
+        {
+          "tag": "cozy knitted sock patterns",
+          "characters": 26,
+          "words": 4
+        },
+        {
+          "tag": "cute animal holiday mishap",
+          "characters": 26,
+          "words": 4
+        },
+        {
+          "tag": "red nose and tiny hooves",
+          "characters": 24,
+          "words": 5
+        },
+        {
+          "tag": "Christmas",
+          "characters": 9,
+          "words": 1
+        },
+        {
+          "tag": "cute Christmas art",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "funny holiday design",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "festive cartoon",
+          "characters": 15,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "02_reindeer_sock_rack",
+      "language": "Deutsch",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Rentier mit Weihnachtssocken im Geweih",
+          "characters": 38,
+          "words": 5
+        },
+        {
+          "tag": "Weihnachtssocken hängen am Geweih",
+          "characters": 33,
+          "words": 4
+        },
+        {
+          "tag": "genervter Blick eines Rentiers",
+          "characters": 30,
+          "words": 4
+        },
+        {
+          "tag": "drei festlich gestreifte Socken",
+          "characters": 31,
+          "words": 4
+        },
+        {
+          "tag": "braunes Rentier mit rotem Schal",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "weihnachtlicher Waldhumor",
+          "characters": 25,
+          "words": 2
+        },
+        {
+          "tag": "Geweih als Wäscheständer",
+          "characters": 24,
+          "words": 3
+        },
+        {
+          "tag": "gemütliche Stricksocken",
+          "characters": 23,
+          "words": 2
+        },
+        {
+          "tag": "niedliche tierische Festpanne",
+          "characters": 29,
+          "words": 3
+        },
+        {
+          "tag": "rote Nase und kleine Hufe",
+          "characters": 25,
+          "words": 5
+        },
+        {
+          "tag": "Weihnachten",
+          "characters": 11,
+          "words": 1
+        },
+        {
+          "tag": "niedliches Weihnachtsmotiv",
+          "characters": 26,
+          "words": 2
+        },
+        {
+          "tag": "lustiges Festtagsmotiv",
+          "characters": 22,
+          "words": 2
+        },
+        {
+          "tag": "festlicher Cartoon",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "02_reindeer_sock_rack",
+      "language": "Français",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "renne avec chaussettes de Noël aux bois",
+          "characters": 39,
+          "words": 7
+        },
+        {
+          "tag": "chaussettes suspendues aux bois",
+          "characters": 31,
+          "words": 4
+        },
+        {
+          "tag": "expression agacée du renne",
+          "characters": 26,
+          "words": 4
+        },
+        {
+          "tag": "trois chaussettes festives rayées",
+          "characters": 33,
+          "words": 4
+        },
+        {
+          "tag": "renne brun et écharpe rouge",
+          "characters": 27,
+          "words": 5
+        },
+        {
+          "tag": "humour de Noël en forêt",
+          "characters": 23,
+          "words": 5
+        },
+        {
+          "tag": "bois utilisés comme séchoir",
+          "characters": 27,
+          "words": 4
+        },
+        {
+          "tag": "motifs de chaussettes tricotées",
+          "characters": 31,
+          "words": 4
+        },
+        {
+          "tag": "petit accident animal festif",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "nez rouge et petits sabots",
+          "characters": 26,
+          "words": 5
+        },
+        {
+          "tag": "Noël",
+          "characters": 4,
+          "words": 1
+        },
+        {
+          "tag": "illustration de Noël mignonne",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "dessin de fêtes amusant",
+          "characters": 23,
+          "words": 4
+        },
+        {
+          "tag": "personnage festif",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "02_reindeer_sock_rack",
+      "language": "Español",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "reno con calcetines navideños en astas",
+          "characters": 38,
+          "words": 6
+        },
+        {
+          "tag": "calcetines colgados de las astas",
+          "characters": 32,
+          "words": 5
+        },
+        {
+          "tag": "expresión molesta del reno",
+          "characters": 26,
+          "words": 4
+        },
+        {
+          "tag": "tres calcetines festivos rayados",
+          "characters": 32,
+          "words": 4
+        },
+        {
+          "tag": "reno marrón con bufanda roja",
+          "characters": 28,
+          "words": 5
+        },
+        {
+          "tag": "humor navideño del bosque",
+          "characters": 25,
+          "words": 4
+        },
+        {
+          "tag": "astas usadas como tendedero",
+          "characters": 27,
+          "words": 4
+        },
+        {
+          "tag": "dibujos de calcetines tejidos",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "accidente festivo de animales",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "nariz roja y pezuñas pequeñas",
+          "characters": 29,
+          "words": 5
+        },
+        {
+          "tag": "Navidad",
+          "characters": 7,
+          "words": 1
+        },
+        {
+          "tag": "ilustración navideña adorable",
+          "characters": 29,
+          "words": 3
+        },
+        {
+          "tag": "diseño festivo divertido",
+          "characters": 24,
+          "words": 3
+        },
+        {
+          "tag": "personaje navideño",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "03_snowman_carrot_choice",
+      "language": "English",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "snowman choosing a carrot nose",
+          "characters": 30,
+          "words": 5
+        },
+        {
+          "tag": "two very different carrot sizes",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "snowman without a carrot nose",
+          "characters": 29,
+          "words": 5
+        },
+        {
+          "tag": "indecisive snowman expression",
+          "characters": 29,
+          "words": 3
+        },
+        {
+          "tag": "red earmuffs and green scarf",
+          "characters": 28,
+          "words": 5
+        },
+        {
+          "tag": "oversized orange carrot",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "tiny carrot in twig hand",
+          "characters": 24,
+          "words": 5
+        },
+        {
+          "tag": "pale blue snow character",
+          "characters": 24,
+          "words": 4
+        },
+        {
+          "tag": "funny winter decision",
+          "characters": 21,
+          "words": 3
+        },
+        {
+          "tag": "choosing a new Christmas nose",
+          "characters": 29,
+          "words": 5
+        },
+        {
+          "tag": "Christmas",
+          "characters": 9,
+          "words": 1
+        },
+        {
+          "tag": "cute Christmas art",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "funny holiday design",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "festive cartoon",
+          "characters": 15,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "03_snowman_carrot_choice",
+      "language": "Deutsch",
+      "title_words": 6,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Schneemann sucht die richtige Karottennase",
+          "characters": 42,
+          "words": 5
+        },
+        {
+          "tag": "zwei sehr unterschiedliche Karotten",
+          "characters": 35,
+          "words": 4
+        },
+        {
+          "tag": "Schneemann noch ohne Karottennase",
+          "characters": 33,
+          "words": 4
+        },
+        {
+          "tag": "unentschlossener Schneemann",
+          "characters": 27,
+          "words": 2
+        },
+        {
+          "tag": "rote Ohrenschützer und grüner Schal",
+          "characters": 35,
+          "words": 5
+        },
+        {
+          "tag": "riesige orangefarbene Karotte",
+          "characters": 29,
+          "words": 3
+        },
+        {
+          "tag": "winzige Karotte in der Zweighand",
+          "characters": 32,
+          "words": 5
+        },
+        {
+          "tag": "hellblaue Schneefigur",
+          "characters": 21,
+          "words": 2
+        },
+        {
+          "tag": "lustige Winterentscheidung",
+          "characters": 26,
+          "words": 2
+        },
+        {
+          "tag": "die richtige Weihnachtsnase finden",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "Weihnachten",
+          "characters": 11,
+          "words": 1
+        },
+        {
+          "tag": "niedliches Weihnachtsmotiv",
+          "characters": 26,
+          "words": 2
+        },
+        {
+          "tag": "lustiges Festtagsmotiv",
+          "characters": 22,
+          "words": 2
+        },
+        {
+          "tag": "festlicher Cartoon",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "03_snowman_carrot_choice",
+      "language": "Français",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "bonhomme de neige choisissant une carotte",
+          "characters": 41,
+          "words": 6
+        },
+        {
+          "tag": "deux carottes de tailles différentes",
+          "characters": 36,
+          "words": 5
+        },
+        {
+          "tag": "bonhomme de neige encore sans nez",
+          "characters": 33,
+          "words": 6
+        },
+        {
+          "tag": "personnage de neige indécis",
+          "characters": 27,
+          "words": 4
+        },
+        {
+          "tag": "cache-oreilles rouges et écharpe verte",
+          "characters": 38,
+          "words": 5
+        },
+        {
+          "tag": "carotte orange beaucoup trop grande",
+          "characters": 35,
+          "words": 5
+        },
+        {
+          "tag": "minuscule carotte dans une brindille",
+          "characters": 36,
+          "words": 5
+        },
+        {
+          "tag": "personnage de neige bleu pâle",
+          "characters": 29,
+          "words": 5
+        },
+        {
+          "tag": "décision hivernale amusante",
+          "characters": 27,
+          "words": 3
+        },
+        {
+          "tag": "choisir un nouveau nez de Noël",
+          "characters": 30,
+          "words": 6
+        },
+        {
+          "tag": "Noël",
+          "characters": 4,
+          "words": 1
+        },
+        {
+          "tag": "illustration de Noël mignonne",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "dessin de fêtes amusant",
+          "characters": 23,
+          "words": 4
+        },
+        {
+          "tag": "personnage festif",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "03_snowman_carrot_choice",
+      "language": "Español",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "muñeco de nieve eligiendo nariz de zanahoria",
+          "characters": 44,
+          "words": 7
+        },
+        {
+          "tag": "dos zanahorias de tamaños distintos",
+          "characters": 35,
+          "words": 5
+        },
+        {
+          "tag": "muñeco de nieve todavía sin nariz",
+          "characters": 33,
+          "words": 6
+        },
+        {
+          "tag": "muñeco de nieve indeciso",
+          "characters": 24,
+          "words": 4
+        },
+        {
+          "tag": "orejeras rojas y bufanda verde",
+          "characters": 30,
+          "words": 5
+        },
+        {
+          "tag": "zanahoria naranja demasiado grande",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "zanahoria diminuta en mano de rama",
+          "characters": 34,
+          "words": 6
+        },
+        {
+          "tag": "personaje de nieve azul pálido",
+          "characters": 30,
+          "words": 5
+        },
+        {
+          "tag": "decisión invernal divertida",
+          "characters": 27,
+          "words": 3
+        },
+        {
+          "tag": "elegir una nueva nariz navideña",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "Navidad",
+          "characters": 7,
+          "words": 1
+        },
+        {
+          "tag": "ilustración navideña adorable",
+          "characters": 29,
+          "words": 3
+        },
+        {
+          "tag": "diseño festivo divertido",
+          "characters": 24,
+          "words": 3
+        },
+        {
+          "tag": "personaje navideño",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "04_penguin_oversized_sweater",
+      "language": "English",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "penguin in oversized Christmas sweater",
+          "characters": 38,
+          "words": 5
+        },
+        {
+          "tag": "red Christmas sweater too large",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "long sleeves over small flippers",
+          "characters": 32,
+          "words": 5
+        },
+        {
+          "tag": "embarrassed penguin smile",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "cream snowflake sweater patterns",
+          "characters": 32,
+          "words": 4
+        },
+        {
+          "tag": "green knitted sweater collar",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "orange penguin feet",
+          "characters": 19,
+          "words": 3
+        },
+        {
+          "tag": "oversized holiday clothing joke",
+          "characters": 31,
+          "words": 4
+        },
+        {
+          "tag": "cute winter animal fashion",
+          "characters": 26,
+          "words": 4
+        },
+        {
+          "tag": "waving with an empty sleeve",
+          "characters": 27,
+          "words": 5
+        },
+        {
+          "tag": "Christmas",
+          "characters": 9,
+          "words": 1
+        },
+        {
+          "tag": "cute Christmas art",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "funny holiday design",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "festive cartoon",
+          "characters": 15,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "04_penguin_oversized_sweater",
+      "language": "Deutsch",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Pinguin im viel zu großen Weihnachtspullover",
+          "characters": 44,
+          "words": 6
+        },
+        {
+          "tag": "roter Weihnachtspullover zu groß",
+          "characters": 32,
+          "words": 4
+        },
+        {
+          "tag": "lange Ärmel über kurzen Flossen",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "verlegenes Pinguinlächeln",
+          "characters": 25,
+          "words": 2
+        },
+        {
+          "tag": "cremefarbene Schneeflockenmuster",
+          "characters": 32,
+          "words": 2
+        },
+        {
+          "tag": "grüner gestrickter Kragen",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "orangefarbene Pinguinfüße",
+          "characters": 25,
+          "words": 2
+        },
+        {
+          "tag": "Scherz über zu große Festkleidung",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "niedliche winterliche Tiermode",
+          "characters": 30,
+          "words": 3
+        },
+        {
+          "tag": "Winken mit einem leeren Ärmel",
+          "characters": 29,
+          "words": 5
+        },
+        {
+          "tag": "Weihnachten",
+          "characters": 11,
+          "words": 1
+        },
+        {
+          "tag": "niedliches Weihnachtsmotiv",
+          "characters": 26,
+          "words": 2
+        },
+        {
+          "tag": "lustiges Festtagsmotiv",
+          "characters": 22,
+          "words": 2
+        },
+        {
+          "tag": "festlicher Cartoon",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "04_penguin_oversized_sweater",
+      "language": "Français",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "manchot dans un pull de Noël trop grand",
+          "characters": 39,
+          "words": 8
+        },
+        {
+          "tag": "pull rouge de Noël trop grand",
+          "characters": 29,
+          "words": 6
+        },
+        {
+          "tag": "longues manches sur petites nageoires",
+          "characters": 37,
+          "words": 5
+        },
+        {
+          "tag": "sourire gêné de manchot",
+          "characters": 23,
+          "words": 4
+        },
+        {
+          "tag": "motifs de flocons couleur crème",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "col vert en maille",
+          "characters": 18,
+          "words": 4
+        },
+        {
+          "tag": "pieds orange de manchot",
+          "characters": 23,
+          "words": 4
+        },
+        {
+          "tag": "vêtement de fête surdimensionné",
+          "characters": 31,
+          "words": 4
+        },
+        {
+          "tag": "mode hivernale animale mignonne",
+          "characters": 31,
+          "words": 4
+        },
+        {
+          "tag": "saluer avec une manche vide",
+          "characters": 27,
+          "words": 5
+        },
+        {
+          "tag": "Noël",
+          "characters": 4,
+          "words": 1
+        },
+        {
+          "tag": "illustration de Noël mignonne",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "dessin de fêtes amusant",
+          "characters": 23,
+          "words": 4
+        },
+        {
+          "tag": "personnage festif",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "04_penguin_oversized_sweater",
+      "language": "Español",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "pingüino con jersey navideño demasiado grande",
+          "characters": 45,
+          "words": 6
+        },
+        {
+          "tag": "jersey rojo de Navidad muy grande",
+          "characters": 33,
+          "words": 6
+        },
+        {
+          "tag": "mangas largas sobre aletas pequeñas",
+          "characters": 35,
+          "words": 5
+        },
+        {
+          "tag": "sonrisa avergonzada de pingüino",
+          "characters": 31,
+          "words": 4
+        },
+        {
+          "tag": "copos de nieve color crema",
+          "characters": 26,
+          "words": 5
+        },
+        {
+          "tag": "cuello verde de punto",
+          "characters": 21,
+          "words": 4
+        },
+        {
+          "tag": "patas naranjas de pingüino",
+          "characters": 26,
+          "words": 4
+        },
+        {
+          "tag": "ropa festiva demasiado grande",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "moda invernal animal adorable",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "saludar con una manga vacía",
+          "characters": 27,
+          "words": 5
+        },
+        {
+          "tag": "Navidad",
+          "characters": 7,
+          "words": 1
+        },
+        {
+          "tag": "ilustración navideña adorable",
+          "characters": 29,
+          "words": 3
+        },
+        {
+          "tag": "diseño festivo divertido",
+          "characters": 24,
+          "words": 3
+        },
+        {
+          "tag": "personaje navideño",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "05_gingerbread_candy_workout",
+      "language": "English",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "gingerbread cookie weightlifting",
+          "characters": 32,
+          "words": 3
+        },
+        {
+          "tag": "peppermint candy barbell",
+          "characters": 24,
+          "words": 3
+        },
+        {
+          "tag": "determined gingerbread workout",
+          "characters": 30,
+          "words": 3
+        },
+        {
+          "tag": "candy cane striped weight bar",
+          "characters": 29,
+          "words": 5
+        },
+        {
+          "tag": "round peppermint disk weights",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "white icing and red bow tie",
+          "characters": 27,
+          "words": 6
+        },
+        {
+          "tag": "green candy button details",
+          "characters": 26,
+          "words": 4
+        },
+        {
+          "tag": "Christmas cookie gym humor",
+          "characters": 26,
+          "words": 4
+        },
+        {
+          "tag": "festive strength training joke",
+          "characters": 30,
+          "words": 4
+        },
+        {
+          "tag": "cute baking character exercise",
+          "characters": 30,
+          "words": 4
+        },
+        {
+          "tag": "Christmas",
+          "characters": 9,
+          "words": 1
+        },
+        {
+          "tag": "cute Christmas art",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "funny holiday design",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "festive cartoon",
+          "characters": 15,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "05_gingerbread_candy_workout",
+      "language": "Deutsch",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Lebkuchenfigur beim weihnachtlichen Krafttraining",
+          "characters": 49,
+          "words": 4
+        },
+        {
+          "tag": "Hantel aus Pfefferminzbonbons",
+          "characters": 29,
+          "words": 3
+        },
+        {
+          "tag": "entschlossenes Lebkuchentraining",
+          "characters": 32,
+          "words": 2
+        },
+        {
+          "tag": "gestreifte Zuckerstangenhantel",
+          "characters": 30,
+          "words": 2
+        },
+        {
+          "tag": "runde Pfefferminzgewichte",
+          "characters": 25,
+          "words": 2
+        },
+        {
+          "tag": "weiße Glasur und rote Fliege",
+          "characters": 28,
+          "words": 5
+        },
+        {
+          "tag": "grüne Zuckerknöpfe",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "Weihnachtshumor im Keksstudio",
+          "characters": 29,
+          "words": 3
+        },
+        {
+          "tag": "festlicher Krafttrainingsscherz",
+          "characters": 31,
+          "words": 2
+        },
+        {
+          "tag": "niedliche Backfigur beim Sport",
+          "characters": 30,
+          "words": 4
+        },
+        {
+          "tag": "Weihnachten",
+          "characters": 11,
+          "words": 1
+        },
+        {
+          "tag": "niedliches Weihnachtsmotiv",
+          "characters": 26,
+          "words": 2
+        },
+        {
+          "tag": "lustiges Festtagsmotiv",
+          "characters": 22,
+          "words": 2
+        },
+        {
+          "tag": "festlicher Cartoon",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "05_gingerbread_candy_workout",
+      "language": "Français",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "biscuit en pain d’épices et haltérophilie",
+          "characters": 41,
+          "words": 6
+        },
+        {
+          "tag": "haltère de bonbons à la menthe",
+          "characters": 30,
+          "words": 6
+        },
+        {
+          "tag": "biscuit sportif très déterminé",
+          "characters": 30,
+          "words": 4
+        },
+        {
+          "tag": "barre rayée de sucre d’orge",
+          "characters": 27,
+          "words": 5
+        },
+        {
+          "tag": "disques de menthe ronds",
+          "characters": 23,
+          "words": 4
+        },
+        {
+          "tag": "glaçage blanc et nœud rouge",
+          "characters": 27,
+          "words": 5
+        },
+        {
+          "tag": "petits boutons en sucre verts",
+          "characters": 29,
+          "words": 5
+        },
+        {
+          "tag": "humour sportif des biscuits de Noël",
+          "characters": 35,
+          "words": 6
+        },
+        {
+          "tag": "entraînement de force festif",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "personnage pâtissier faisant du sport",
+          "characters": 37,
+          "words": 5
+        },
+        {
+          "tag": "Noël",
+          "characters": 4,
+          "words": 1
+        },
+        {
+          "tag": "illustration de Noël mignonne",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "dessin de fêtes amusant",
+          "characters": 23,
+          "words": 4
+        },
+        {
+          "tag": "personnage festif",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "05_gingerbread_candy_workout",
+      "language": "Español",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "galleta de jengibre levantando pesas",
+          "characters": 36,
+          "words": 5
+        },
+        {
+          "tag": "barra de pesas de caramelo",
+          "characters": 26,
+          "words": 5
+        },
+        {
+          "tag": "entrenamiento de galleta decidida",
+          "characters": 33,
+          "words": 4
+        },
+        {
+          "tag": "barra rayada de bastón de caramelo",
+          "characters": 34,
+          "words": 6
+        },
+        {
+          "tag": "discos redondos de menta",
+          "characters": 24,
+          "words": 4
+        },
+        {
+          "tag": "glaseado blanco y pajarita roja",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "botones verdes de caramelo",
+          "characters": 26,
+          "words": 4
+        },
+        {
+          "tag": "humor de gimnasio y galletas navideñas",
+          "characters": 38,
+          "words": 6
+        },
+        {
+          "tag": "entrenamiento festivo de fuerza",
+          "characters": 31,
+          "words": 4
+        },
+        {
+          "tag": "personaje pastelero haciendo ejercicio",
+          "characters": 38,
+          "words": 4
+        },
+        {
+          "tag": "Navidad",
+          "characters": 7,
+          "words": 1
+        },
+        {
+          "tag": "ilustración navideña adorable",
+          "characters": 29,
+          "words": 3
+        },
+        {
+          "tag": "diseño festivo divertido",
+          "characters": 24,
+          "words": 3
+        },
+        {
+          "tag": "personaje navideño",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "06_elf_wrapped_himself",
+      "language": "English",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Christmas elf wrapping paper mishap",
+          "characters": 35,
+          "words": 5
+        },
+        {
+          "tag": "elf inside a wrapping paper roll",
+          "characters": 32,
+          "words": 6
+        },
+        {
+          "tag": "red paper with gold star pattern",
+          "characters": 32,
+          "words": 6
+        },
+        {
+          "tag": "embarrassed Christmas helper",
+          "characters": 28,
+          "words": 3
+        },
+        {
+          "tag": "green elf hat and gold bell",
+          "characters": 27,
+          "words": 6
+        },
+        {
+          "tag": "striped leggings and curled shoes",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "waving hand asking for help",
+          "characters": 27,
+          "words": 5
+        },
+        {
+          "tag": "accidentally wrapped himself",
+          "characters": 28,
+          "words": 3
+        },
+        {
+          "tag": "funny gift wrapping mistake",
+          "characters": 27,
+          "words": 4
+        },
+        {
+          "tag": "small unrolled paper flap",
+          "characters": 25,
+          "words": 4
+        },
+        {
+          "tag": "Christmas",
+          "characters": 9,
+          "words": 1
+        },
+        {
+          "tag": "cute Christmas art",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "funny holiday design",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "festive cartoon",
+          "characters": 15,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "06_elf_wrapped_himself",
+      "language": "Deutsch",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Weihnachtswichtel in einer Geschenkpapierrolle",
+          "characters": 46,
+          "words": 4
+        },
+        {
+          "tag": "Wichtel steckt in Geschenkpapier",
+          "characters": 32,
+          "words": 4
+        },
+        {
+          "tag": "rotes Papier mit goldenen Sternen",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "verlegener Weihnachtshelfer",
+          "characters": 27,
+          "words": 2
+        },
+        {
+          "tag": "grüne Mütze mit goldener Glocke",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "Ringelstrümpfe und gebogene Schuhe",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "winkende Hand bittet um Hilfe",
+          "characters": 29,
+          "words": 5
+        },
+        {
+          "tag": "versehentlich selbst eingepackt",
+          "characters": 31,
+          "words": 3
+        },
+        {
+          "tag": "lustige Panne beim Geschenkeverpacken",
+          "characters": 37,
+          "words": 4
+        },
+        {
+          "tag": "kleiner abgerollter Papierstreifen",
+          "characters": 34,
+          "words": 3
+        },
+        {
+          "tag": "Weihnachten",
+          "characters": 11,
+          "words": 1
+        },
+        {
+          "tag": "niedliches Weihnachtsmotiv",
+          "characters": 26,
+          "words": 2
+        },
+        {
+          "tag": "lustiges Festtagsmotiv",
+          "characters": 22,
+          "words": 2
+        },
+        {
+          "tag": "festlicher Cartoon",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "06_elf_wrapped_himself",
+      "language": "Français",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "lutin de Noël coincé dans du papier cadeau",
+          "characters": 42,
+          "words": 8
+        },
+        {
+          "tag": "lutin dans un rouleau de papier cadeau",
+          "characters": 38,
+          "words": 7
+        },
+        {
+          "tag": "papier rouge et étoiles dorées",
+          "characters": 30,
+          "words": 5
+        },
+        {
+          "tag": "assistant de Noël embarrassé",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "bonnet vert et clochette dorée",
+          "characters": 30,
+          "words": 5
+        },
+        {
+          "tag": "collants rayés et chaussures courbes",
+          "characters": 36,
+          "words": 5
+        },
+        {
+          "tag": "main levée pour demander de l’aide",
+          "characters": 34,
+          "words": 6
+        },
+        {
+          "tag": "lutin emballé par accident",
+          "characters": 26,
+          "words": 4
+        },
+        {
+          "tag": "erreur amusante d’emballage cadeau",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "petit morceau de papier déroulé",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "Noël",
+          "characters": 4,
+          "words": 1
+        },
+        {
+          "tag": "illustration de Noël mignonne",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "dessin de fêtes amusant",
+          "characters": 23,
+          "words": 4
+        },
+        {
+          "tag": "personnage festif",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "06_elf_wrapped_himself",
+      "language": "Español",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "elfo navideño atrapado en papel de regalo",
+          "characters": 41,
+          "words": 7
+        },
+        {
+          "tag": "elfo dentro de un rollo de papel",
+          "characters": 32,
+          "words": 7
+        },
+        {
+          "tag": "papel rojo con estrellas doradas",
+          "characters": 32,
+          "words": 5
+        },
+        {
+          "tag": "ayudante navideño avergonzado",
+          "characters": 29,
+          "words": 3
+        },
+        {
+          "tag": "gorro verde y campana dorada",
+          "characters": 28,
+          "words": 5
+        },
+        {
+          "tag": "medias rayadas y zapatos curvos",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "mano levantada pidiendo ayuda",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "elfo envuelto por accidente",
+          "characters": 27,
+          "words": 4
+        },
+        {
+          "tag": "error divertido al envolver regalos",
+          "characters": 35,
+          "words": 5
+        },
+        {
+          "tag": "pequeño trozo de papel desenrollado",
+          "characters": 35,
+          "words": 5
+        },
+        {
+          "tag": "Navidad",
+          "characters": 7,
+          "words": 1
+        },
+        {
+          "tag": "ilustración navideña adorable",
+          "characters": 29,
+          "words": 3
+        },
+        {
+          "tag": "diseño festivo divertido",
+          "characters": 24,
+          "words": 3
+        },
+        {
+          "tag": "personaje navideño",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "07_cat_cookie_tin",
+      "language": "English",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Christmas cat in cookie tin",
+          "characters": 27,
+          "words": 5
+        },
+        {
+          "tag": "sleeping orange tabby cat",
+          "characters": 25,
+          "words": 4
+        },
+        {
+          "tag": "cat curled inside a cookie tin",
+          "characters": 30,
+          "words": 6
+        },
+        {
+          "tag": "round red Christmas biscuit tin",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "green ribbon and gold stars",
+          "characters": 27,
+          "words": 5
+        },
+        {
+          "tag": "cozy cat nap at Christmas",
+          "characters": 25,
+          "words": 5
+        },
+        {
+          "tag": "cat took the space for cookies",
+          "characters": 30,
+          "words": 6
+        },
+        {
+          "tag": "fluffy striped tail outside tin",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "gingerbread star cookie on lid",
+          "characters": 30,
+          "words": 5
+        },
+        {
+          "tag": "funny festive cat illustration",
+          "characters": 30,
+          "words": 4
+        },
+        {
+          "tag": "Christmas",
+          "characters": 9,
+          "words": 1
+        },
+        {
+          "tag": "cute Christmas art",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "funny holiday design",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "festive cartoon",
+          "characters": 15,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "07_cat_cookie_tin",
+      "language": "Deutsch",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Weihnachtskatze schläft in einer Keksdose",
+          "characters": 41,
+          "words": 5
+        },
+        {
+          "tag": "schlafende orangefarbene Tigerkatze",
+          "characters": 35,
+          "words": 3
+        },
+        {
+          "tag": "Katze eingerollt in der Keksdose",
+          "characters": 32,
+          "words": 5
+        },
+        {
+          "tag": "runde rote Weihnachtskeksdose",
+          "characters": 29,
+          "words": 3
+        },
+        {
+          "tag": "grünes Band und goldene Sterne",
+          "characters": 30,
+          "words": 5
+        },
+        {
+          "tag": "gemütlicher Katzenschlaf zu Weihnachten",
+          "characters": 39,
+          "words": 4
+        },
+        {
+          "tag": "Katze besetzt den Platz der Kekse",
+          "characters": 33,
+          "words": 6
+        },
+        {
+          "tag": "flauschiger Ringelschwanz neben der Dose",
+          "characters": 40,
+          "words": 5
+        },
+        {
+          "tag": "Lebkuchenstern auf dem Dosendeckel",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "lustige festliche Katzenillustration",
+          "characters": 36,
+          "words": 3
+        },
+        {
+          "tag": "Weihnachten",
+          "characters": 11,
+          "words": 1
+        },
+        {
+          "tag": "niedliches Weihnachtsmotiv",
+          "characters": 26,
+          "words": 2
+        },
+        {
+          "tag": "lustiges Festtagsmotiv",
+          "characters": 22,
+          "words": 2
+        },
+        {
+          "tag": "festlicher Cartoon",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "07_cat_cookie_tin",
+      "language": "Français",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "chat de Noël dans une boîte à biscuits",
+          "characters": 38,
+          "words": 8
+        },
+        {
+          "tag": "chat tigré orange endormi",
+          "characters": 25,
+          "words": 4
+        },
+        {
+          "tag": "chat roulé dans une boîte à biscuits",
+          "characters": 36,
+          "words": 7
+        },
+        {
+          "tag": "boîte ronde rouge de Noël",
+          "characters": 25,
+          "words": 5
+        },
+        {
+          "tag": "ruban vert et étoiles dorées",
+          "characters": 28,
+          "words": 5
+        },
+        {
+          "tag": "sieste féline douillette à Noël",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "chat installé à la place des biscuits",
+          "characters": 37,
+          "words": 7
+        },
+        {
+          "tag": "queue rayée hors de la boîte",
+          "characters": 28,
+          "words": 6
+        },
+        {
+          "tag": "biscuit étoilé sur le couvercle",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "illustration festive de chat amusant",
+          "characters": 36,
+          "words": 5
+        },
+        {
+          "tag": "Noël",
+          "characters": 4,
+          "words": 1
+        },
+        {
+          "tag": "illustration de Noël mignonne",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "dessin de fêtes amusant",
+          "characters": 23,
+          "words": 4
+        },
+        {
+          "tag": "personnage festif",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "07_cat_cookie_tin",
+      "language": "Español",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "gato navideño dentro de una lata de galletas",
+          "characters": 44,
+          "words": 8
+        },
+        {
+          "tag": "gato atigrado naranja dormido",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "gato acurrucado en lata de galletas",
+          "characters": 35,
+          "words": 6
+        },
+        {
+          "tag": "lata redonda roja de Navidad",
+          "characters": 28,
+          "words": 5
+        },
+        {
+          "tag": "cinta verde y estrellas doradas",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "siesta felina acogedora en Navidad",
+          "characters": 34,
+          "words": 5
+        },
+        {
+          "tag": "gato en el lugar de las galletas",
+          "characters": 32,
+          "words": 7
+        },
+        {
+          "tag": "cola rayada fuera de la lata",
+          "characters": 28,
+          "words": 6
+        },
+        {
+          "tag": "galleta estrella sobre la tapa",
+          "characters": 30,
+          "words": 5
+        },
+        {
+          "tag": "ilustración festiva de gato divertido",
+          "characters": 37,
+          "words": 5
+        },
+        {
+          "tag": "Navidad",
+          "characters": 7,
+          "words": 1
+        },
+        {
+          "tag": "ilustración navideña adorable",
+          "characters": 29,
+          "words": 3
+        },
+        {
+          "tag": "diseño festivo divertido",
+          "characters": 24,
+          "words": 3
+        },
+        {
+          "tag": "personaje navideño",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "08_corgi_cookie_courier",
+      "language": "English",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "corgi Christmas cookie delivery",
+          "characters": 31,
+          "words": 4
+        },
+        {
+          "tag": "corgi pulling a tiny red sleigh",
+          "characters": 31,
+          "words": 6
+        },
+        {
+          "tag": "Christmas cookie courier dog",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "bitten cookie held in mouth",
+          "characters": 27,
+          "words": 5
+        },
+        {
+          "tag": "three cookies tied with a bow",
+          "characters": 29,
+          "words": 6
+        },
+        {
+          "tag": "Santa hat and green scarf",
+          "characters": 25,
+          "words": 5
+        },
+        {
+          "tag": "guilty sideways corgi expression",
+          "characters": 32,
+          "words": 4
+        },
+        {
+          "tag": "short paws and fluffy curled tail",
+          "characters": 33,
+          "words": 6
+        },
+        {
+          "tag": "quality control snack joke",
+          "characters": 26,
+          "words": 4
+        },
+        {
+          "tag": "festive dog delivering biscuits",
+          "characters": 31,
+          "words": 4
+        },
+        {
+          "tag": "Christmas",
+          "characters": 9,
+          "words": 1
+        },
+        {
+          "tag": "cute Christmas art",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "funny holiday design",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "festive cartoon",
+          "characters": 15,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "08_corgi_cookie_courier",
+      "language": "Deutsch",
+      "title_words": 6,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Corgi liefert Weihnachtskekse mit Kostprobe",
+          "characters": 43,
+          "words": 5
+        },
+        {
+          "tag": "Corgi zieht einen kleinen roten Schlitten",
+          "characters": 41,
+          "words": 6
+        },
+        {
+          "tag": "Weihnachtshund als Keksbote",
+          "characters": 27,
+          "words": 3
+        },
+        {
+          "tag": "angebissener Keks im Maul",
+          "characters": 25,
+          "words": 4
+        },
+        {
+          "tag": "drei Kekse mit Schleife verschnürt",
+          "characters": 34,
+          "words": 5
+        },
+        {
+          "tag": "Weihnachtsmütze und grüner Schal",
+          "characters": 32,
+          "words": 4
+        },
+        {
+          "tag": "schuldbewusster Seitenblick des Corgis",
+          "characters": 38,
+          "words": 4
+        },
+        {
+          "tag": "kurze Pfoten und flauschiger Ringelschwanz",
+          "characters": 42,
+          "words": 5
+        },
+        {
+          "tag": "Scherz über essbare Qualitätskontrolle",
+          "characters": 38,
+          "words": 4
+        },
+        {
+          "tag": "festlicher Hund beim Keksausliefern",
+          "characters": 35,
+          "words": 4
+        },
+        {
+          "tag": "Weihnachten",
+          "characters": 11,
+          "words": 1
+        },
+        {
+          "tag": "niedliches Weihnachtsmotiv",
+          "characters": 26,
+          "words": 2
+        },
+        {
+          "tag": "lustiges Festtagsmotiv",
+          "characters": 22,
+          "words": 2
+        },
+        {
+          "tag": "festlicher Cartoon",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "08_corgi_cookie_courier",
+      "language": "Français",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "corgi livreur de biscuits de Noël",
+          "characters": 33,
+          "words": 6
+        },
+        {
+          "tag": "corgi tirant un petit traîneau rouge",
+          "characters": 36,
+          "words": 6
+        },
+        {
+          "tag": "chien coursier de biscuits de Noël",
+          "characters": 34,
+          "words": 6
+        },
+        {
+          "tag": "biscuit croqué tenu dans la gueule",
+          "characters": 34,
+          "words": 6
+        },
+        {
+          "tag": "trois biscuits attachés avec un nœud",
+          "characters": 36,
+          "words": 6
+        },
+        {
+          "tag": "bonnet de Noël et écharpe verte",
+          "characters": 31,
+          "words": 6
+        },
+        {
+          "tag": "regard de côté coupable du corgi",
+          "characters": 32,
+          "words": 6
+        },
+        {
+          "tag": "petites pattes et queue bouclée",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "blague sur le contrôle qualité gourmand",
+          "characters": 39,
+          "words": 6
+        },
+        {
+          "tag": "chien festif livrant des biscuits",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "Noël",
+          "characters": 4,
+          "words": 1
+        },
+        {
+          "tag": "illustration de Noël mignonne",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "dessin de fêtes amusant",
+          "characters": 23,
+          "words": 4
+        },
+        {
+          "tag": "personnage festif",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "08_corgi_cookie_courier",
+      "language": "Español",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "corgi repartidor de galletas navideñas",
+          "characters": 38,
+          "words": 5
+        },
+        {
+          "tag": "corgi tirando de un trineo rojo pequeño",
+          "characters": 39,
+          "words": 7
+        },
+        {
+          "tag": "perro mensajero de galletas de Navidad",
+          "characters": 38,
+          "words": 6
+        },
+        {
+          "tag": "galleta mordida en la boca",
+          "characters": 26,
+          "words": 5
+        },
+        {
+          "tag": "tres galletas atadas con un lazo",
+          "characters": 32,
+          "words": 6
+        },
+        {
+          "tag": "gorro navideño y bufanda verde",
+          "characters": 30,
+          "words": 5
+        },
+        {
+          "tag": "mirada culpable de reojo del corgi",
+          "characters": 34,
+          "words": 6
+        },
+        {
+          "tag": "patas cortas y cola rizada esponjosa",
+          "characters": 36,
+          "words": 6
+        },
+        {
+          "tag": "broma de control de calidad comestible",
+          "characters": 38,
+          "words": 6
+        },
+        {
+          "tag": "perro festivo repartiendo galletas",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "Navidad",
+          "characters": 7,
+          "words": 1
+        },
+        {
+          "tag": "ilustración navideña adorable",
+          "characters": 29,
+          "words": 3
+        },
+        {
+          "tag": "diseño festivo divertido",
+          "characters": 24,
+          "words": 3
+        },
+        {
+          "tag": "personaje navideño",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "09_polar_bear_tiny_tree",
+      "language": "English",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "polar bear decorating tiny Christmas tree",
+          "characters": 41,
+          "words": 6
+        },
+        {
+          "tag": "large polar bear and tiny potted tree",
+          "characters": 37,
+          "words": 7
+        },
+        {
+          "tag": "delicate gold bauble in a giant paw",
+          "characters": 35,
+          "words": 7
+        },
+        {
+          "tag": "careful Christmas decorating expression",
+          "characters": 39,
+          "words": 4
+        },
+        {
+          "tag": "red scarf and green earmuffs",
+          "characters": 28,
+          "words": 5
+        },
+        {
+          "tag": "pale blue cuddly bear character",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "tiny tree in a terracotta pot",
+          "characters": 29,
+          "words": 6
+        },
+        {
+          "tag": "funny size contrast holiday art",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "festive animal with gentle manners",
+          "characters": 34,
+          "words": 5
+        },
+        {
+          "tag": "small Christmas tree with golden star",
+          "characters": 37,
+          "words": 6
+        },
+        {
+          "tag": "Christmas",
+          "characters": 9,
+          "words": 1
+        },
+        {
+          "tag": "cute Christmas art",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "funny holiday design",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "festive cartoon",
+          "characters": 15,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "09_polar_bear_tiny_tree",
+      "language": "Deutsch",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Eisbär schmückt einen winzigen Weihnachtsbaum",
+          "characters": 45,
+          "words": 5
+        },
+        {
+          "tag": "großer Eisbär und kleiner Topfbaum",
+          "characters": 34,
+          "words": 5
+        },
+        {
+          "tag": "zarte goldene Kugel in großer Tatze",
+          "characters": 35,
+          "words": 6
+        },
+        {
+          "tag": "konzentrierter Blick beim Weihnachtsschmuck",
+          "characters": 43,
+          "words": 4
+        },
+        {
+          "tag": "roter Schal und grüne Ohrenschützer",
+          "characters": 35,
+          "words": 5
+        },
+        {
+          "tag": "hellblaue kuschelige Bärenfigur",
+          "characters": 31,
+          "words": 3
+        },
+        {
+          "tag": "kleiner Baum im Terrakottatopf",
+          "characters": 30,
+          "words": 4
+        },
+        {
+          "tag": "lustiger Größenunterschied zum Fest",
+          "characters": 35,
+          "words": 4
+        },
+        {
+          "tag": "sanftes Tier beim Dekorieren",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "winziger Weihnachtsbaum mit goldenem Stern",
+          "characters": 42,
+          "words": 5
+        },
+        {
+          "tag": "Weihnachten",
+          "characters": 11,
+          "words": 1
+        },
+        {
+          "tag": "niedliches Weihnachtsmotiv",
+          "characters": 26,
+          "words": 2
+        },
+        {
+          "tag": "lustiges Festtagsmotiv",
+          "characters": 22,
+          "words": 2
+        },
+        {
+          "tag": "festlicher Cartoon",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "09_polar_bear_tiny_tree",
+      "language": "Français",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "ours polaire décorant un petit sapin de Noël",
+          "characters": 44,
+          "words": 8
+        },
+        {
+          "tag": "grand ours polaire et minuscule sapin",
+          "characters": 37,
+          "words": 6
+        },
+        {
+          "tag": "petite boule dorée dans une grande patte",
+          "characters": 40,
+          "words": 7
+        },
+        {
+          "tag": "décoration de Noël très soigneuse",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "écharpe rouge et cache-oreilles verts",
+          "characters": 37,
+          "words": 5
+        },
+        {
+          "tag": "personnage d’ours câlin bleu pâle",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "petit sapin en pot de terre cuite",
+          "characters": 33,
+          "words": 7
+        },
+        {
+          "tag": "drôle de contraste de taille festif",
+          "characters": 35,
+          "words": 6
+        },
+        {
+          "tag": "animal doux préparant les fêtes",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "minuscule sapin avec étoile dorée",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "Noël",
+          "characters": 4,
+          "words": 1
+        },
+        {
+          "tag": "illustration de Noël mignonne",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "dessin de fêtes amusant",
+          "characters": 23,
+          "words": 4
+        },
+        {
+          "tag": "personnage festif",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "09_polar_bear_tiny_tree",
+      "language": "Español",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "oso polar decorando un árbol navideño pequeño",
+          "characters": 45,
+          "words": 7
+        },
+        {
+          "tag": "oso polar grande y arbolito en maceta",
+          "characters": 37,
+          "words": 7
+        },
+        {
+          "tag": "adorno dorado en una pata enorme",
+          "characters": 32,
+          "words": 6
+        },
+        {
+          "tag": "expresión cuidadosa al decorar Navidad",
+          "characters": 38,
+          "words": 5
+        },
+        {
+          "tag": "bufanda roja y orejeras verdes",
+          "characters": 30,
+          "words": 5
+        },
+        {
+          "tag": "personaje de oso mimoso azul pálido",
+          "characters": 35,
+          "words": 6
+        },
+        {
+          "tag": "árbol pequeño en maceta de terracota",
+          "characters": 36,
+          "words": 6
+        },
+        {
+          "tag": "divertido contraste de tamaños festivo",
+          "characters": 38,
+          "words": 5
+        },
+        {
+          "tag": "animal delicado preparando las fiestas",
+          "characters": 38,
+          "words": 5
+        },
+        {
+          "tag": "arbolito navideño con estrella dorada",
+          "characters": 37,
+          "words": 5
+        },
+        {
+          "tag": "Navidad",
+          "characters": 7,
+          "words": 1
+        },
+        {
+          "tag": "ilustración navideña adorable",
+          "characters": 29,
+          "words": 3
+        },
+        {
+          "tag": "diseño festivo divertido",
+          "characters": 24,
+          "words": 3
+        },
+        {
+          "tag": "personaje navideño",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "10_tree_shedding_problem",
+      "language": "English",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Christmas tree sweeping fallen needles",
+          "characters": 38,
+          "words": 5
+        },
+        {
+          "tag": "Christmas tree with broom and dustpan",
+          "characters": 37,
+          "words": 6
+        },
+        {
+          "tag": "embarrassed evergreen character",
+          "characters": 31,
+          "words": 3
+        },
+        {
+          "tag": "fallen pine needles on the floor",
+          "characters": 32,
+          "words": 6
+        },
+        {
+          "tag": "red slippers and gold star topper",
+          "characters": 33,
+          "words": 6
+        },
+        {
+          "tag": "red baubles on green branches",
+          "characters": 29,
+          "words": 5
+        },
+        {
+          "tag": "tree cleaning up its own needles",
+          "characters": 32,
+          "words": 6
+        },
+        {
+          "tag": "funny Christmas housekeeping joke",
+          "characters": 33,
+          "words": 4
+        },
+        {
+          "tag": "cute animated holiday tree",
+          "characters": 26,
+          "words": 4
+        },
+        {
+          "tag": "festive chores with a little smile",
+          "characters": 34,
+          "words": 6
+        },
+        {
+          "tag": "Christmas",
+          "characters": 9,
+          "words": 1
+        },
+        {
+          "tag": "cute Christmas art",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "funny holiday design",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "festive cartoon",
+          "characters": 15,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "10_tree_shedding_problem",
+      "language": "Deutsch",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Weihnachtsbaum fegt seine eigenen Nadeln auf",
+          "characters": 44,
+          "words": 6
+        },
+        {
+          "tag": "Weihnachtsbaum mit Besen und Kehrschaufel",
+          "characters": 41,
+          "words": 5
+        },
+        {
+          "tag": "verlegene immergrüne Figur",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "heruntergefallene Tannennadeln",
+          "characters": 30,
+          "words": 2
+        },
+        {
+          "tag": "rote Hausschuhe und goldene Spitze",
+          "characters": 34,
+          "words": 5
+        },
+        {
+          "tag": "rote Kugeln an grünen Zweigen",
+          "characters": 29,
+          "words": 5
+        },
+        {
+          "tag": "Baum räumt seine eigenen Nadeln weg",
+          "characters": 35,
+          "words": 6
+        },
+        {
+          "tag": "lustiger weihnachtlicher Haushaltsscherz",
+          "characters": 40,
+          "words": 3
+        },
+        {
+          "tag": "niedlicher lebendiger Weihnachtsbaum",
+          "characters": 36,
+          "words": 3
+        },
+        {
+          "tag": "festliche Hausarbeit mit einem Lächeln",
+          "characters": 38,
+          "words": 5
+        },
+        {
+          "tag": "Weihnachten",
+          "characters": 11,
+          "words": 1
+        },
+        {
+          "tag": "niedliches Weihnachtsmotiv",
+          "characters": 26,
+          "words": 2
+        },
+        {
+          "tag": "lustiges Festtagsmotiv",
+          "characters": 22,
+          "words": 2
+        },
+        {
+          "tag": "festlicher Cartoon",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "10_tree_shedding_problem",
+      "language": "Français",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "sapin de Noël balayant ses propres aiguilles",
+          "characters": 44,
+          "words": 7
+        },
+        {
+          "tag": "sapin avec balai et pelle à poussière",
+          "characters": 37,
+          "words": 7
+        },
+        {
+          "tag": "personnage de sapin embarrassé",
+          "characters": 30,
+          "words": 4
+        },
+        {
+          "tag": "aiguilles de pin tombées au sol",
+          "characters": 31,
+          "words": 6
+        },
+        {
+          "tag": "chaussons rouges et étoile dorée",
+          "characters": 32,
+          "words": 5
+        },
+        {
+          "tag": "boules rouges sur branches vertes",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "sapin nettoyant ses propres aiguilles",
+          "characters": 37,
+          "words": 5
+        },
+        {
+          "tag": "humour du ménage de Noël",
+          "characters": 24,
+          "words": 5
+        },
+        {
+          "tag": "petit sapin de fête animé",
+          "characters": 25,
+          "words": 5
+        },
+        {
+          "tag": "corvées festives avec le sourire",
+          "characters": 32,
+          "words": 5
+        },
+        {
+          "tag": "Noël",
+          "characters": 4,
+          "words": 1
+        },
+        {
+          "tag": "illustration de Noël mignonne",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "dessin de fêtes amusant",
+          "characters": 23,
+          "words": 4
+        },
+        {
+          "tag": "personnage festif",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "10_tree_shedding_problem",
+      "language": "Español",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "árbol navideño barriendo sus propias agujas",
+          "characters": 43,
+          "words": 6
+        },
+        {
+          "tag": "árbol con escoba y recogedor",
+          "characters": 28,
+          "words": 5
+        },
+        {
+          "tag": "personaje de abeto avergonzado",
+          "characters": 30,
+          "words": 4
+        },
+        {
+          "tag": "agujas de pino caídas en el suelo",
+          "characters": 33,
+          "words": 7
+        },
+        {
+          "tag": "zapatillas rojas y estrella dorada",
+          "characters": 34,
+          "words": 5
+        },
+        {
+          "tag": "bolas rojas sobre ramas verdes",
+          "characters": 30,
+          "words": 5
+        },
+        {
+          "tag": "árbol limpiando sus propias agujas",
+          "characters": 34,
+          "words": 5
+        },
+        {
+          "tag": "humor de limpieza navideña",
+          "characters": 26,
+          "words": 4
+        },
+        {
+          "tag": "pequeño árbol festivo animado",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "tareas festivas con una sonrisa",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "Navidad",
+          "characters": 7,
+          "words": 1
+        },
+        {
+          "tag": "ilustración navideña adorable",
+          "characters": 29,
+          "words": 3
+        },
+        {
+          "tag": "diseño festivo divertido",
+          "characters": 24,
+          "words": 3
+        },
+        {
+          "tag": "personaje navideño",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+[
+  {
+    "file": "01_santa_wish_list_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      519,
+      253,
+      6481,
+      6747
+    ],
+    "transparent_pixels": 28129003,
+    "partial_alpha_pixels": 854084,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "02_reindeer_sock_rack_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      642,
+      253,
+      6357,
+      6747
+    ],
+    "transparent_pixels": 28212244,
+    "partial_alpha_pixels": 1040446,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "03_snowman_carrot_choice_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      345,
+      253,
+      6654,
+      6747
+    ],
+    "transparent_pixels": 23000825,
+    "partial_alpha_pixels": 1115361,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "04_penguin_oversized_sweater_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      253,
+      253,
+      6747,
+      6747
+    ],
+    "transparent_pixels": 28741943,
+    "partial_alpha_pixels": 583309,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "05_gingerbread_candy_workout_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      253,
+      520,
+      6747,
+      6479
+    ],
+    "transparent_pixels": 29665436,
+    "partial_alpha_pixels": 769636,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "06_elf_wrapped_himself_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      939,
+      253,
+      6061,
+      6747
+    ],
+    "transparent_pixels": 31302661,
+    "partial_alpha_pixels": 697751,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "07_cat_cookie_tin_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      253,
+      787,
+      6747,
+      6213
+    ],
+    "transparent_pixels": 23267593,
+    "partial_alpha_pixels": 487820,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "08_corgi_cookie_courier_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      253,
+      754,
+      6747,
+      6246
+    ],
+    "transparent_pixels": 27754942,
+    "partial_alpha_pixels": 1204137,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "09_polar_bear_tiny_tree_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      264,
+      253,
+      6736,
+      6747
+    ],
+    "transparent_pixels": 19421475,
+    "partial_alpha_pixels": 680717,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "10_tree_shedding_problem_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      1020,
+      253,
+      5980,
+      6747
+    ],
+    "transparent_pixels": 32179703,
+    "partial_alpha_pixels": 670105,
+    "corner_alpha_zero": true
+  }
+]
