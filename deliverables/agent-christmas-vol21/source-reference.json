@@ -1,0 +1,139 @@
+{
+  "rights": "Unofficial Riot fan art; no commercial authorization guaranteed",
+  "illustrations": [
+    {
+      "design": "01_jett_flying_decorations",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "6faa9a1518de1c047305eecd647e2638a3060b633da9093a412738db5374ac13",
+      "native": "sources/native/01_jett_flying_decorations.png",
+      "clean-artwork": "sources/clean-artwork/01_jett_flying_decorations.png",
+      "clean-artwork_sha256": "f0b741fd3911603c4934ed6944e5fcfdfd5a591e9e14b99d510cb932c8828e8a",
+      "composition": "sources/composition/01_jett_flying_decorations.png",
+      "composition_sha256": "b977b3ecce979415b6a0f17e7e28ab45dbc40b36ce05d6fabeae6535c454719a"
+    },
+    {
+      "design": "02_sage_cookie_rescue",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "28d17758fb7c8556eebcb7240e25cf179f3fe497f0f2552f959db0c63f8cb4b0",
+      "native": "sources/native/02_sage_cookie_rescue.png",
+      "clean-artwork": "sources/clean-artwork/02_sage_cookie_rescue.png",
+      "clean-artwork_sha256": "3f45d19e305b973ae0eb1337b3891d956955a1ff5ffb0db55e9aed6b9c7854ec",
+      "composition": "sources/composition/02_sage_cookie_rescue.png",
+      "composition_sha256": "9cd1b412d4f170ac03a9930ea797add31f30c55d3aa7d85baa81a7aec8639d35"
+    },
+    {
+      "design": "03_omen_endless_stocking",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "ec054e6a0dd948219346de8d1f68837d30a68e79a3b681fe54aedae6b024efb5",
+      "native": "sources/native/03_omen_endless_stocking.png",
+      "clean-artwork": "sources/clean-artwork/03_omen_endless_stocking.png",
+      "clean-artwork_sha256": "2422aae13b156734cc14d6c975b8d5e733d2e649ccb1d6661b0b071b684405ae",
+      "composition": "sources/composition/03_omen_endless_stocking.png",
+      "composition_sha256": "a9b326e90964d676b98d8547bc392f8ced881991967333c3751284b27f1628cc"
+    },
+    {
+      "design": "04_raze_killjoy_toy_button",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "59f2f0663bd466b289fb9d40cde316e8ecd4b1461fe3775bb54d4688ed8073e9",
+      "native": "sources/native/04_raze_killjoy_toy_button.png",
+      "clean-artwork": "sources/clean-artwork/04_raze_killjoy_toy_button.png",
+      "clean-artwork_sha256": "40c2fdb3823547667c6e5419645093d9a28b2703ec9ac95841e41389cecac888",
+      "composition": "sources/composition/04_raze_killjoy_toy_button.png",
+      "composition_sha256": "63fbb62a7a2865511bec7151208fb90bebaa6c12d0038314522861b8ce2b5f80"
+    },
+    {
+      "design": "05_brimstone_chimney_problem",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "74e8d59d74cf788071e5fbbfd600e3f9ed75ae925bcc86074e6ae2d0a1527bb6",
+      "native": "sources/native/05_brimstone_chimney_problem.png",
+      "clean-artwork": "sources/clean-artwork/05_brimstone_chimney_problem.png",
+      "clean-artwork_sha256": "4df4d1e97aa0ab2ee562515d7b3994ae41481f112234af57d1122346259045fa",
+      "composition": "sources/composition/05_brimstone_chimney_problem.png",
+      "composition_sha256": "3492deb864afa564e5bab2aa4b77868ea0e507eae6f5daecaa2d78d002b388ae"
+    },
+    {
+      "design": "06_neon_wrapped_in_speed",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "441ecc8312e921c558b0064005b5daca9cbb673a15e670e6b53b45e739e92b2e",
+      "native": "sources/native/06_neon_wrapped_in_speed.png",
+      "clean-artwork": "sources/clean-artwork/06_neon_wrapped_in_speed.png",
+      "clean-artwork_sha256": "4f0e4c255032e96ce7e8caba524e5a5203b8c4474c8f29acf8607929670e3ec7",
+      "composition": "sources/composition/06_neon_wrapped_in_speed.png",
+      "composition_sha256": "da8c55aed0fec8a0e490b0760188e1af5882bb4b8be8faf071a46b2c0e7780e6"
+    },
+    {
+      "design": "07_cypher_cookie_stakeout",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "0960ef54b61ec351987738d79e26493baf0a90fd9501d3b61e2e3d3b902bf875",
+      "native": "sources/native/07_cypher_cookie_stakeout.png",
+      "clean-artwork": "sources/clean-artwork/07_cypher_cookie_stakeout.png",
+      "clean-artwork_sha256": "e163c43a2819db8ae1f7b65ae6c810fdbbe5bd3fa21381ddeb17ddfa8f7edc6e",
+      "composition": "sources/composition/07_cypher_cookie_stakeout.png",
+      "composition_sha256": "075c18c7e9b5c32fcf851916a6e887175346f2a61ceab49cb01f85352d9ade2e"
+    },
+    {
+      "design": "08_gekko_wingman_star",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "777950fdd248e0841594baf7a641e0590468e07b737c0c39af2bcd76bea61867",
+      "native": "sources/native/08_gekko_wingman_star.png",
+      "clean-artwork": "sources/clean-artwork/08_gekko_wingman_star.png",
+      "clean-artwork_sha256": "6692aeb746b7a26ef36e9e160c0128e0bcbbed4e068b9500a5408b649494dfc2",
+      "composition": "sources/composition/08_gekko_wingman_star.png",
+      "composition_sha256": "3965bdf077b0f5dfdbcbb2c372b0b497bb41b2fc16ca17b2d444e5fd0dbecdf7"
+    },
+    {
+      "design": "09_chamber_christmas_dishes",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "cb10fc759dc90b47707dd28291601f7350e9a5c5d67a0ea0247276ebf7011b1a",
+      "native": "sources/native/09_chamber_christmas_dishes.png",
+      "clean-artwork": "sources/clean-artwork/09_chamber_christmas_dishes.png",
+      "clean-artwork_sha256": "b3da880c020b1b01e0475edfa72f77fcd88c56ce04b83e9c7a80629f64cd2f21",
+      "composition": "sources/composition/09_chamber_christmas_dishes.png",
+      "composition_sha256": "d16891918edba4d6af5b9b7381e6907e857c6aba8e9e64785de30d9c12671e8a"
+    },
+    {
+      "design": "10_sage_hush_floating_gifts",
+      "native_dimensions": [
+        1024,
+        1024
+      ],
+      "native_sha256": "f04d6ce338746d7ea2182c92490f337e06de47c56352bf2d0837c64f41a8778c",
+      "native": "sources/native/10_sage_hush_floating_gifts.png",
+      "clean-artwork": "sources/clean-artwork/10_sage_hush_floating_gifts.png",
+      "clean-artwork_sha256": "c1dbae8307026ae051d0fc03e785c8c7ae77b5a21c35bc9492811faccce50c93",
+      "composition": "sources/composition/10_sage_hush_floating_gifts.png",
+      "composition_sha256": "ad9d3130f17585700313e5fcf117afb756656f96c03b7ba4c631f1f2285b9069"
+    }
+  ],
+  "lettering": "none in final design PNGs",
+  "shop_tag": "elmestka",
+  "shop_name_printed_in_art": false,
+  "shop_tag_in_all_languages": true
+}

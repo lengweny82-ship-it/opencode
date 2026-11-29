@@ -1,0 +1,3411 @@
+{
+  "total_tags": 600,
+  "total_listing_sets": 40,
+  "word_limit": null,
+  "character_limit_exclusive": 50,
+  "brand": "elmestka",
+  "brand_occurrences": 40,
+  "maximum_words_observed": 8,
+  "validation": [
+    {
+      "design": "01_jett_flying_decorations",
+      "language": "English",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Jett Christmas decorations",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "Jett decorating a Christmas tree",
+          "characters": 32,
+          "words": 5
+        },
+        {
+          "tag": "flying red and gold baubles",
+          "characters": 27,
+          "words": 5
+        },
+        {
+          "tag": "accidental wind while decorating",
+          "characters": 32,
+          "words": 4
+        },
+        {
+          "tag": "white hair bun and cyan outfit",
+          "characters": 30,
+          "words": 6
+        },
+        {
+          "tag": "tiny decorated evergreen tree",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "red festive scarf",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "sheepish Jett expression",
+          "characters": 24,
+          "words": 3
+        },
+        {
+          "tag": "holiday decorating gone wrong",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "wind powered Christmas chaos",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "Valorant fan art",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "Christmas",
+          "characters": 9,
+          "words": 1
+        },
+        {
+          "tag": "chibi gaming humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "unofficial fan art",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "01_jett_flying_decorations",
+      "language": "Deutsch",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Jett schmückt den Weihnachtsbaum mit Wind",
+          "characters": 41,
+          "words": 6
+        },
+        {
+          "tag": "Jett beim Weihnachtsbaumschmücken",
+          "characters": 33,
+          "words": 3
+        },
+        {
+          "tag": "fliegende rote und goldene Kugeln",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "versehentlicher Wind beim Dekorieren",
+          "characters": 36,
+          "words": 4
+        },
+        {
+          "tag": "weißer Dutt und türkises Outfit",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "kleiner geschmückter Tannenbaum",
+          "characters": 31,
+          "words": 3
+        },
+        {
+          "tag": "roter festlicher Schal",
+          "characters": 22,
+          "words": 3
+        },
+        {
+          "tag": "verlegener Blick von Jett",
+          "characters": 25,
+          "words": 4
+        },
+        {
+          "tag": "Weihnachtsschmuck gerät außer Kontrolle",
+          "characters": 39,
+          "words": 4
+        },
+        {
+          "tag": "Weihnachtschaos mit Windkraft",
+          "characters": 29,
+          "words": 3
+        },
+        {
+          "tag": "Valorant Fankunst",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "Weihnachten",
+          "characters": 11,
+          "words": 1
+        },
+        {
+          "tag": "Chibi Gaming Humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "inoffizielle Fankunst",
+          "characters": 21,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "01_jett_flying_decorations",
+      "language": "Français",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Jett et les décorations de Noël envolées",
+          "characters": 40,
+          "words": 7
+        },
+        {
+          "tag": "Jett décore un sapin de Noël",
+          "characters": 28,
+          "words": 6
+        },
+        {
+          "tag": "boules rouges et dorées en vol",
+          "characters": 30,
+          "words": 6
+        },
+        {
+          "tag": "vent accidentel pendant la décoration",
+          "characters": 37,
+          "words": 5
+        },
+        {
+          "tag": "chignon blanc et tenue turquoise",
+          "characters": 32,
+          "words": 5
+        },
+        {
+          "tag": "petit sapin décoré",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "écharpe rouge festive",
+          "characters": 21,
+          "words": 3
+        },
+        {
+          "tag": "expression gênée de Jett",
+          "characters": 24,
+          "words": 4
+        },
+        {
+          "tag": "décoration de Noël qui tourne mal",
+          "characters": 33,
+          "words": 6
+        },
+        {
+          "tag": "chaos de Noël porté par le vent",
+          "characters": 31,
+          "words": 7
+        },
+        {
+          "tag": "fan art Valorant",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "Noël",
+          "characters": 4,
+          "words": 1
+        },
+        {
+          "tag": "humour gaming chibi",
+          "characters": 19,
+          "words": 3
+        },
+        {
+          "tag": "fan art non officiel",
+          "characters": 20,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "01_jett_flying_decorations",
+      "language": "Español",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Jett y los adornos navideños voladores",
+          "characters": 38,
+          "words": 6
+        },
+        {
+          "tag": "Jett decorando un árbol de Navidad",
+          "characters": 34,
+          "words": 6
+        },
+        {
+          "tag": "bolas rojas y doradas volando",
+          "characters": 29,
+          "words": 5
+        },
+        {
+          "tag": "viento accidental al decorar",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "moño blanco y ropa turquesa",
+          "characters": 27,
+          "words": 5
+        },
+        {
+          "tag": "pequeño abeto decorado",
+          "characters": 22,
+          "words": 3
+        },
+        {
+          "tag": "bufanda roja festiva",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "expresión avergonzada de Jett",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "decoración navideña fuera de control",
+          "characters": 36,
+          "words": 5
+        },
+        {
+          "tag": "caos navideño impulsado por viento",
+          "characters": 34,
+          "words": 5
+        },
+        {
+          "tag": "fan art de Valorant",
+          "characters": 19,
+          "words": 4
+        },
+        {
+          "tag": "Navidad",
+          "characters": 7,
+          "words": 1
+        },
+        {
+          "tag": "humor gamer chibi",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "fan art no oficial",
+          "characters": 18,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "02_sage_cookie_rescue",
+      "language": "English",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Sage Christmas cookie rescue",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "Sage healing a broken gingerbread cookie",
+          "characters": 40,
+          "words": 6
+        },
+        {
+          "tag": "serious healer over a tiny biscuit",
+          "characters": 34,
+          "words": 6
+        },
+        {
+          "tag": "floating gingerbread cookie head",
+          "characters": 32,
+          "words": 4
+        },
+        {
+          "tag": "glowing teal healing orb",
+          "characters": 24,
+          "words": 4
+        },
+        {
+          "tag": "white and teal tactical robe",
+          "characters": 28,
+          "words": 5
+        },
+        {
+          "tag": "black ponytail with red ribbon",
+          "characters": 30,
+          "words": 5
+        },
+        {
+          "tag": "tiny plate with cookie crumbs",
+          "characters": 29,
+          "words": 5
+        },
+        {
+          "tag": "Christmas baking emergency joke",
+          "characters": 31,
+          "words": 4
+        },
+        {
+          "tag": "adorable gaming holiday mishap",
+          "characters": 30,
+          "words": 4
+        },
+        {
+          "tag": "Valorant fan art",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "Christmas",
+          "characters": 9,
+          "words": 1
+        },
+        {
+          "tag": "chibi gaming humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "unofficial fan art",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "02_sage_cookie_rescue",
+      "language": "Deutsch",
+      "title_words": 6,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Sage rettet einen zerbrochenen Weihnachtskeks",
+          "characters": 45,
+          "words": 5
+        },
+        {
+          "tag": "Sage heilt einen zerbrochenen Lebkuchen",
+          "characters": 39,
+          "words": 5
+        },
+        {
+          "tag": "ernste Heilerin vor kleinem Keks",
+          "characters": 32,
+          "words": 5
+        },
+        {
+          "tag": "schwebender Lebkuchenkopf",
+          "characters": 25,
+          "words": 2
+        },
+        {
+          "tag": "leuchtende türkise Heilkugel",
+          "characters": 28,
+          "words": 3
+        },
+        {
+          "tag": "weißes und türkises Gewand",
+          "characters": 26,
+          "words": 4
+        },
+        {
+          "tag": "schwarzer Pferdeschwanz mit rotem Band",
+          "characters": 38,
+          "words": 5
+        },
+        {
+          "tag": "kleiner Teller mit Kekskrümeln",
+          "characters": 30,
+          "words": 4
+        },
+        {
+          "tag": "weihnachtlicher Backnotfall",
+          "characters": 27,
+          "words": 2
+        },
+        {
+          "tag": "niedliche Gaming Festpanne",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "Valorant Fankunst",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "Weihnachten",
+          "characters": 11,
+          "words": 1
+        },
+        {
+          "tag": "Chibi Gaming Humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "inoffizielle Fankunst",
+          "characters": 21,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "02_sage_cookie_rescue",
+      "language": "Français",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Sage soigne un biscuit de Noël cassé",
+          "characters": 36,
+          "words": 7
+        },
+        {
+          "tag": "Sage répare un biscuit en pain d’épices",
+          "characters": 39,
+          "words": 7
+        },
+        {
+          "tag": "guérisseuse sérieuse devant un petit biscuit",
+          "characters": 44,
+          "words": 6
+        },
+        {
+          "tag": "tête de biscuit flottante",
+          "characters": 25,
+          "words": 4
+        },
+        {
+          "tag": "orbe guérisseur turquoise lumineux",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "tenue tactique blanche et turquoise",
+          "characters": 35,
+          "words": 5
+        },
+        {
+          "tag": "cheveux noirs et ruban rouge",
+          "characters": 28,
+          "words": 5
+        },
+        {
+          "tag": "petite assiette de miettes",
+          "characters": 26,
+          "words": 4
+        },
+        {
+          "tag": "urgence de pâtisserie de Noël",
+          "characters": 29,
+          "words": 5
+        },
+        {
+          "tag": "adorable incident festif de gaming",
+          "characters": 34,
+          "words": 5
+        },
+        {
+          "tag": "fan art Valorant",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "Noël",
+          "characters": 4,
+          "words": 1
+        },
+        {
+          "tag": "humour gaming chibi",
+          "characters": 19,
+          "words": 3
+        },
+        {
+          "tag": "fan art non officiel",
+          "characters": 20,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "02_sage_cookie_rescue",
+      "language": "Español",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Sage rescata una galleta navideña rota",
+          "characters": 38,
+          "words": 6
+        },
+        {
+          "tag": "Sage curando una galleta de jengibre rota",
+          "characters": 41,
+          "words": 7
+        },
+        {
+          "tag": "sanadora seria ante una galleta diminuta",
+          "characters": 40,
+          "words": 6
+        },
+        {
+          "tag": "cabeza de galleta flotante",
+          "characters": 26,
+          "words": 4
+        },
+        {
+          "tag": "orbe curativo turquesa brillante",
+          "characters": 32,
+          "words": 4
+        },
+        {
+          "tag": "túnica táctica blanca y turquesa",
+          "characters": 32,
+          "words": 5
+        },
+        {
+          "tag": "coleta negra con cinta roja",
+          "characters": 27,
+          "words": 5
+        },
+        {
+          "tag": "platito con migas de galleta",
+          "characters": 28,
+          "words": 5
+        },
+        {
+          "tag": "emergencia de repostería navideña",
+          "characters": 33,
+          "words": 4
+        },
+        {
+          "tag": "adorable percance festivo gamer",
+          "characters": 31,
+          "words": 4
+        },
+        {
+          "tag": "fan art de Valorant",
+          "characters": 19,
+          "words": 4
+        },
+        {
+          "tag": "Navidad",
+          "characters": 7,
+          "words": 1
+        },
+        {
+          "tag": "humor gamer chibi",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "fan art no oficial",
+          "characters": 18,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "03_omen_endless_stocking",
+      "language": "English",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Omen knitting Christmas stocking",
+          "characters": 32,
+          "words": 4
+        },
+        {
+          "tag": "Omen knitting an endless stocking",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "long red and green Christmas stocking",
+          "characters": 37,
+          "words": 6
+        },
+        {
+          "tag": "three glowing cyan face slits",
+          "characters": 29,
+          "words": 5
+        },
+        {
+          "tag": "hooded purple and navy character",
+          "characters": 32,
+          "words": 5
+        },
+        {
+          "tag": "knitting needles in both hands",
+          "characters": 30,
+          "words": 5
+        },
+        {
+          "tag": "small red yarn ball and loose coil",
+          "characters": 34,
+          "words": 7
+        },
+        {
+          "tag": "quiet holiday crafting humor",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "mysterious gamer with cozy hobby",
+          "characters": 32,
+          "words": 5
+        },
+        {
+          "tag": "handmade style festive scene",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "Valorant fan art",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "Christmas",
+          "characters": 9,
+          "words": 1
+        },
+        {
+          "tag": "chibi gaming humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "unofficial fan art",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "03_omen_endless_stocking",
+      "language": "Deutsch",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Omen strickt einen endlosen Weihnachtsstrumpf",
+          "characters": 45,
+          "words": 5
+        },
+        {
+          "tag": "Omen beim Stricken ohne Ende",
+          "characters": 28,
+          "words": 5
+        },
+        {
+          "tag": "langer rotgrüner Weihnachtsstrumpf",
+          "characters": 34,
+          "words": 3
+        },
+        {
+          "tag": "drei leuchtende cyanfarbene Gesichtsschlitze",
+          "characters": 44,
+          "words": 4
+        },
+        {
+          "tag": "Kapuzenfigur in Lila und Marineblau",
+          "characters": 35,
+          "words": 5
+        },
+        {
+          "tag": "Stricknadeln in beiden Händen",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "rotes Wollknäuel und lose Garnspirale",
+          "characters": 37,
+          "words": 5
+        },
+        {
+          "tag": "stiller Humor beim Weihnachtsbasteln",
+          "characters": 36,
+          "words": 4
+        },
+        {
+          "tag": "geheimnisvoller Gamer mit gemütlichem Hobby",
+          "characters": 43,
+          "words": 5
+        },
+        {
+          "tag": "festliche Szene mit Strickmotiv",
+          "characters": 31,
+          "words": 4
+        },
+        {
+          "tag": "Valorant Fankunst",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "Weihnachten",
+          "characters": 11,
+          "words": 1
+        },
+        {
+          "tag": "Chibi Gaming Humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "inoffizielle Fankunst",
+          "characters": 21,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "03_omen_endless_stocking",
+      "language": "Français",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Omen tricote une chaussette de Noël sans fin",
+          "characters": 44,
+          "words": 8
+        },
+        {
+          "tag": "Omen tricote sans fin",
+          "characters": 21,
+          "words": 4
+        },
+        {
+          "tag": "longue chaussette rouge et verte de Noël",
+          "characters": 40,
+          "words": 7
+        },
+        {
+          "tag": "trois fentes cyan lumineuses sur le visage",
+          "characters": 42,
+          "words": 7
+        },
+        {
+          "tag": "personnage encapuchonné violet et marine",
+          "characters": 40,
+          "words": 5
+        },
+        {
+          "tag": "aiguilles à tricoter dans les deux mains",
+          "characters": 40,
+          "words": 7
+        },
+        {
+          "tag": "pelote rouge et spirale de fil",
+          "characters": 30,
+          "words": 6
+        },
+        {
+          "tag": "humour tranquille des loisirs de Noël",
+          "characters": 37,
+          "words": 6
+        },
+        {
+          "tag": "gamer mystérieux au passe-temps douillet",
+          "characters": 40,
+          "words": 5
+        },
+        {
+          "tag": "scène festive autour du tricot",
+          "characters": 30,
+          "words": 5
+        },
+        {
+          "tag": "fan art Valorant",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "Noël",
+          "characters": 4,
+          "words": 1
+        },
+        {
+          "tag": "humour gaming chibi",
+          "characters": 19,
+          "words": 3
+        },
+        {
+          "tag": "fan art non officiel",
+          "characters": 20,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "03_omen_endless_stocking",
+      "language": "Español",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Omen tejiendo un calcetín navideño interminable",
+          "characters": 47,
+          "words": 6
+        },
+        {
+          "tag": "Omen tejiendo sin final",
+          "characters": 23,
+          "words": 4
+        },
+        {
+          "tag": "calcetín rojo y verde de Navidad muy largo",
+          "characters": 42,
+          "words": 8
+        },
+        {
+          "tag": "tres ranuras cian brillantes en el rostro",
+          "characters": 41,
+          "words": 7
+        },
+        {
+          "tag": "personaje encapuchado violeta y marino",
+          "characters": 38,
+          "words": 5
+        },
+        {
+          "tag": "agujas de tejer en ambas manos",
+          "characters": 30,
+          "words": 6
+        },
+        {
+          "tag": "ovillo rojo y espiral de hilo",
+          "characters": 29,
+          "words": 6
+        },
+        {
+          "tag": "humor tranquilo de manualidades navideñas",
+          "characters": 41,
+          "words": 5
+        },
+        {
+          "tag": "gamer misterioso con pasatiempo acogedor",
+          "characters": 40,
+          "words": 5
+        },
+        {
+          "tag": "escena festiva dedicada al tejido",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "fan art de Valorant",
+          "characters": 19,
+          "words": 4
+        },
+        {
+          "tag": "Navidad",
+          "characters": 7,
+          "words": 1
+        },
+        {
+          "tag": "humor gamer chibi",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "fan art no oficial",
+          "characters": 18,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "04_raze_killjoy_toy_button",
+      "language": "English",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Raze Killjoy Christmas toy repair",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "Killjoy repairing a tiny toy robot",
+          "characters": 34,
+          "words": 6
+        },
+        {
+          "tag": "Raze reaching for the big red button",
+          "characters": 36,
+          "words": 7
+        },
+        {
+          "tag": "Christmas gaming duo comedy",
+          "characters": 27,
+          "words": 4
+        },
+        {
+          "tag": "yellow jacket and green beanie",
+          "characters": 30,
+          "words": 5
+        },
+        {
+          "tag": "orange headphones and festive scarf",
+          "characters": 35,
+          "words": 5
+        },
+        {
+          "tag": "screwdriver and teal toy robot",
+          "characters": 30,
+          "words": 5
+        },
+        {
+          "tag": "impatient helper at Christmas",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "skeptical Killjoy sideways look",
+          "characters": 31,
+          "words": 4
+        },
+        {
+          "tag": "holiday toy repair gone wrong",
+          "characters": 29,
+          "words": 5
+        },
+        {
+          "tag": "Valorant fan art",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "Christmas",
+          "characters": 9,
+          "words": 1
+        },
+        {
+          "tag": "chibi gaming humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "unofficial fan art",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "04_raze_killjoy_toy_button",
+      "language": "Deutsch",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Raze und Killjoy reparieren Weihnachtsspielzeug",
+          "characters": 47,
+          "words": 5
+        },
+        {
+          "tag": "Killjoy repariert einen kleinen Roboter",
+          "characters": 39,
+          "words": 5
+        },
+        {
+          "tag": "Raze greift nach dem roten Knopf",
+          "characters": 32,
+          "words": 6
+        },
+        {
+          "tag": "weihnachtlicher Gaming Duo Humor",
+          "characters": 32,
+          "words": 4
+        },
+        {
+          "tag": "gelbe Jacke und grüne Mütze",
+          "characters": 27,
+          "words": 5
+        },
+        {
+          "tag": "orange Kopfhörer und festlicher Schal",
+          "characters": 37,
+          "words": 5
+        },
+        {
+          "tag": "Schraubendreher und türkiser Spielroboter",
+          "characters": 41,
+          "words": 4
+        },
+        {
+          "tag": "ungeduldige Hilfe zu Weihnachten",
+          "characters": 32,
+          "words": 4
+        },
+        {
+          "tag": "skeptischer Seitenblick von Killjoy",
+          "characters": 35,
+          "words": 4
+        },
+        {
+          "tag": "Panne beim Reparieren von Geschenken",
+          "characters": 36,
+          "words": 5
+        },
+        {
+          "tag": "Valorant Fankunst",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "Weihnachten",
+          "characters": 11,
+          "words": 1
+        },
+        {
+          "tag": "Chibi Gaming Humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "inoffizielle Fankunst",
+          "characters": 21,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "04_raze_killjoy_toy_button",
+      "language": "Français",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Raze et Killjoy réparent un jouet de Noël",
+          "characters": 41,
+          "words": 8
+        },
+        {
+          "tag": "Killjoy répare un petit robot jouet",
+          "characters": 35,
+          "words": 6
+        },
+        {
+          "tag": "Raze vise le grand bouton rouge",
+          "characters": 31,
+          "words": 6
+        },
+        {
+          "tag": "humour de duo gaming à Noël",
+          "characters": 27,
+          "words": 6
+        },
+        {
+          "tag": "veste jaune et bonnet vert",
+          "characters": 26,
+          "words": 5
+        },
+        {
+          "tag": "casque orange et écharpe festive",
+          "characters": 32,
+          "words": 5
+        },
+        {
+          "tag": "tournevis et robot jouet turquoise",
+          "characters": 34,
+          "words": 5
+        },
+        {
+          "tag": "aide impatiente pendant les fêtes",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "regard sceptique de Killjoy",
+          "characters": 27,
+          "words": 4
+        },
+        {
+          "tag": "réparation de cadeaux qui tourne mal",
+          "characters": 36,
+          "words": 6
+        },
+        {
+          "tag": "fan art Valorant",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "Noël",
+          "characters": 4,
+          "words": 1
+        },
+        {
+          "tag": "humour gaming chibi",
+          "characters": 19,
+          "words": 3
+        },
+        {
+          "tag": "fan art non officiel",
+          "characters": 20,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "04_raze_killjoy_toy_button",
+      "language": "Español",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Raze y Killjoy reparando un juguete navideño",
+          "characters": 44,
+          "words": 7
+        },
+        {
+          "tag": "Killjoy repara un pequeño robot de juguete",
+          "characters": 42,
+          "words": 7
+        },
+        {
+          "tag": "Raze busca el gran botón rojo",
+          "characters": 29,
+          "words": 6
+        },
+        {
+          "tag": "humor de dúo gamer en Navidad",
+          "characters": 29,
+          "words": 6
+        },
+        {
+          "tag": "chaqueta amarilla y gorro verde",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "auriculares naranja y bufanda festiva",
+          "characters": 37,
+          "words": 5
+        },
+        {
+          "tag": "destornillador y robot turquesa",
+          "characters": 31,
+          "words": 4
+        },
+        {
+          "tag": "ayudante impaciente en Navidad",
+          "characters": 30,
+          "words": 4
+        },
+        {
+          "tag": "mirada escéptica de Killjoy",
+          "characters": 27,
+          "words": 4
+        },
+        {
+          "tag": "reparación de regalos fuera de control",
+          "characters": 38,
+          "words": 6
+        },
+        {
+          "tag": "fan art de Valorant",
+          "characters": 19,
+          "words": 4
+        },
+        {
+          "tag": "Navidad",
+          "characters": 7,
+          "words": 1
+        },
+        {
+          "tag": "humor gamer chibi",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "fan art no oficial",
+          "characters": 18,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "05_brimstone_chimney_problem",
+      "language": "English",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Brimstone Santa chimney problem",
+          "characters": 31,
+          "words": 4
+        },
+        {
+          "tag": "Brimstone dressed as a tactical Santa",
+          "characters": 37,
+          "words": 6
+        },
+        {
+          "tag": "oversized green sack of Christmas gifts",
+          "characters": 39,
+          "words": 6
+        },
+        {
+          "tag": "tiny red brick chimney opening",
+          "characters": 30,
+          "words": 5
+        },
+        {
+          "tag": "orange beret and gray beard",
+          "characters": 27,
+          "words": 5
+        },
+        {
+          "tag": "red Santa coat over navy armor",
+          "characters": 30,
+          "words": 6
+        },
+        {
+          "tag": "determined holiday delivery attempt",
+          "characters": 35,
+          "words": 4
+        },
+        {
+          "tag": "gifts too large for the chimney",
+          "characters": 31,
+          "words": 6
+        },
+        {
+          "tag": "funny Christmas logistics problem",
+          "characters": 33,
+          "words": 4
+        },
+        {
+          "tag": "stubborn festive gaming character",
+          "characters": 33,
+          "words": 4
+        },
+        {
+          "tag": "Valorant fan art",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "Christmas",
+          "characters": 9,
+          "words": 1
+        },
+        {
+          "tag": "chibi gaming humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "unofficial fan art",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "05_brimstone_chimney_problem",
+      "language": "Deutsch",
+      "title_words": 6,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Brimstone als Santa mit kleinem Schornstein",
+          "characters": 43,
+          "words": 6
+        },
+        {
+          "tag": "Brimstone als taktischer Weihnachtsmann",
+          "characters": 39,
+          "words": 4
+        },
+        {
+          "tag": "riesiger grüner Weihnachtssack",
+          "characters": 30,
+          "words": 3
+        },
+        {
+          "tag": "kleine Öffnung im roten Backsteinkamin",
+          "characters": 38,
+          "words": 5
+        },
+        {
+          "tag": "orangefarbenes Barett und grauer Bart",
+          "characters": 37,
+          "words": 5
+        },
+        {
+          "tag": "roter Mantel über marineblauer Rüstung",
+          "characters": 38,
+          "words": 5
+        },
+        {
+          "tag": "entschlossener Versuch der Festtagslieferung",
+          "characters": 44,
+          "words": 4
+        },
+        {
+          "tag": "Geschenke zu groß für den Kamin",
+          "characters": 31,
+          "words": 6
+        },
+        {
+          "tag": "lustiges Problem der Weihnachtslogistik",
+          "characters": 39,
+          "words": 4
+        },
+        {
+          "tag": "sture festliche Gaming Figur",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "Valorant Fankunst",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "Weihnachten",
+          "characters": 11,
+          "words": 1
+        },
+        {
+          "tag": "Chibi Gaming Humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "inoffizielle Fankunst",
+          "characters": 21,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "05_brimstone_chimney_problem",
+      "language": "Français",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Brimstone en Santa face à une petite cheminée",
+          "characters": 45,
+          "words": 8
+        },
+        {
+          "tag": "Brimstone en père Noël tactique",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "énorme sac vert de cadeaux de Noël",
+          "characters": 34,
+          "words": 7
+        },
+        {
+          "tag": "petite ouverture de cheminée rouge",
+          "characters": 34,
+          "words": 5
+        },
+        {
+          "tag": "béret orange et barbe grise",
+          "characters": 27,
+          "words": 5
+        },
+        {
+          "tag": "manteau rouge sur armure marine",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "livraison festive très déterminée",
+          "characters": 33,
+          "words": 4
+        },
+        {
+          "tag": "cadeaux trop grands pour la cheminée",
+          "characters": 36,
+          "words": 6
+        },
+        {
+          "tag": "problème amusant de logistique de Noël",
+          "characters": 38,
+          "words": 6
+        },
+        {
+          "tag": "personnage gaming festif et têtu",
+          "characters": 32,
+          "words": 5
+        },
+        {
+          "tag": "fan art Valorant",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "Noël",
+          "characters": 4,
+          "words": 1
+        },
+        {
+          "tag": "humour gaming chibi",
+          "characters": 19,
+          "words": 3
+        },
+        {
+          "tag": "fan art non officiel",
+          "characters": 20,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "05_brimstone_chimney_problem",
+      "language": "Español",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Brimstone como Santa ante una chimenea pequeña",
+          "characters": 46,
+          "words": 7
+        },
+        {
+          "tag": "Brimstone vestido de Santa táctico",
+          "characters": 34,
+          "words": 5
+        },
+        {
+          "tag": "enorme saco verde de regalos navideños",
+          "characters": 38,
+          "words": 6
+        },
+        {
+          "tag": "abertura pequeña de chimenea roja",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "boina naranja y barba gris",
+          "characters": 26,
+          "words": 5
+        },
+        {
+          "tag": "abrigo rojo sobre armadura azul marino",
+          "characters": 38,
+          "words": 6
+        },
+        {
+          "tag": "reparto festivo muy decidido",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "regalos demasiado grandes para la chimenea",
+          "characters": 42,
+          "words": 6
+        },
+        {
+          "tag": "problema divertido de logística navideña",
+          "characters": 40,
+          "words": 5
+        },
+        {
+          "tag": "personaje gamer festivo y testarudo",
+          "characters": 35,
+          "words": 5
+        },
+        {
+          "tag": "fan art de Valorant",
+          "characters": 19,
+          "words": 4
+        },
+        {
+          "tag": "Navidad",
+          "characters": 7,
+          "words": 1
+        },
+        {
+          "tag": "humor gamer chibi",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "fan art no oficial",
+          "characters": 18,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "06_neon_wrapped_in_speed",
+      "language": "English",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Neon Christmas ribbon mishap",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "Neon tangled in Christmas wrapping ribbon",
+          "characters": 41,
+          "words": 6
+        },
+        {
+          "tag": "blue pigtails with yellow hair streaks",
+          "characters": 38,
+          "words": 6
+        },
+        {
+          "tag": "red bow on blue athletic outfit",
+          "characters": 31,
+          "words": 6
+        },
+        {
+          "tag": "small green gift at the hip",
+          "characters": 27,
+          "words": 6
+        },
+        {
+          "tag": "hands raised in confused surrender",
+          "characters": 34,
+          "words": 5
+        },
+        {
+          "tag": "electric sparks near sneakers",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "fast gift wrapping gone wrong",
+          "characters": 29,
+          "words": 5
+        },
+        {
+          "tag": "accidentally wrapped the wrapper",
+          "characters": 32,
+          "words": 4
+        },
+        {
+          "tag": "festive speedster gaming humor",
+          "characters": 30,
+          "words": 4
+        },
+        {
+          "tag": "Valorant fan art",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "Christmas",
+          "characters": 9,
+          "words": 1
+        },
+        {
+          "tag": "chibi gaming humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "unofficial fan art",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "06_neon_wrapped_in_speed",
+      "language": "Deutsch",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Neon verfängt sich im Weihnachtsgeschenkband",
+          "characters": 44,
+          "words": 5
+        },
+        {
+          "tag": "Neon verheddert sich im Geschenkband",
+          "characters": 36,
+          "words": 5
+        },
+        {
+          "tag": "blaue Zöpfe mit gelben Haarsträhnen",
+          "characters": 35,
+          "words": 5
+        },
+        {
+          "tag": "rote Schleife am blauen Sportoutfit",
+          "characters": 35,
+          "words": 5
+        },
+        {
+          "tag": "kleines grünes Geschenk an der Hüfte",
+          "characters": 36,
+          "words": 6
+        },
+        {
+          "tag": "Hände in verwirrter Kapitulation erhoben",
+          "characters": 40,
+          "words": 5
+        },
+        {
+          "tag": "elektrische Funken neben den Sneakern",
+          "characters": 37,
+          "words": 5
+        },
+        {
+          "tag": "schnelles Geschenkeverpacken geht schief",
+          "characters": 40,
+          "words": 4
+        },
+        {
+          "tag": "versehentlich die Verpackerin eingepackt",
+          "characters": 40,
+          "words": 4
+        },
+        {
+          "tag": "festlicher Gaming Humor mit Tempo",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "Valorant Fankunst",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "Weihnachten",
+          "characters": 11,
+          "words": 1
+        },
+        {
+          "tag": "Chibi Gaming Humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "inoffizielle Fankunst",
+          "characters": 21,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "06_neon_wrapped_in_speed",
+      "language": "Français",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Neon emmêlée dans des rubans de Noël",
+          "characters": 36,
+          "words": 7
+        },
+        {
+          "tag": "Neon prise dans un ruban cadeau de Noël",
+          "characters": 39,
+          "words": 8
+        },
+        {
+          "tag": "couettes bleues et mèches jaunes",
+          "characters": 32,
+          "words": 5
+        },
+        {
+          "tag": "nœud rouge sur tenue sportive bleue",
+          "characters": 35,
+          "words": 6
+        },
+        {
+          "tag": "petit cadeau vert sur la hanche",
+          "characters": 31,
+          "words": 6
+        },
+        {
+          "tag": "mains levées dans un geste perplexe",
+          "characters": 35,
+          "words": 6
+        },
+        {
+          "tag": "étincelles près des baskets",
+          "characters": 27,
+          "words": 4
+        },
+        {
+          "tag": "emballage express qui tourne mal",
+          "characters": 32,
+          "words": 5
+        },
+        {
+          "tag": "emballer aussi la personne qui emballe",
+          "characters": 38,
+          "words": 6
+        },
+        {
+          "tag": "humour gaming festif et rapide",
+          "characters": 30,
+          "words": 5
+        },
+        {
+          "tag": "fan art Valorant",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "Noël",
+          "characters": 4,
+          "words": 1
+        },
+        {
+          "tag": "humour gaming chibi",
+          "characters": 19,
+          "words": 3
+        },
+        {
+          "tag": "fan art non officiel",
+          "characters": 20,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "06_neon_wrapped_in_speed",
+      "language": "Español",
+      "title_words": 6,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Neon enredada en cintas de regalos navideños",
+          "characters": 44,
+          "words": 7
+        },
+        {
+          "tag": "Neon atrapada en cinta de regalo de Navidad",
+          "characters": 43,
+          "words": 8
+        },
+        {
+          "tag": "coletas azules con mechones amarillos",
+          "characters": 37,
+          "words": 5
+        },
+        {
+          "tag": "lazo rojo sobre ropa deportiva azul",
+          "characters": 35,
+          "words": 6
+        },
+        {
+          "tag": "regalo verde pequeño en la cadera",
+          "characters": 33,
+          "words": 6
+        },
+        {
+          "tag": "manos levantadas con confusión",
+          "characters": 30,
+          "words": 4
+        },
+        {
+          "tag": "chispas junto a las zapatillas",
+          "characters": 30,
+          "words": 5
+        },
+        {
+          "tag": "envolver regalos rápido sale mal",
+          "characters": 32,
+          "words": 5
+        },
+        {
+          "tag": "envolver también a quien hace el paquete",
+          "characters": 40,
+          "words": 7
+        },
+        {
+          "tag": "humor gamer festivo a toda velocidad",
+          "characters": 36,
+          "words": 6
+        },
+        {
+          "tag": "fan art de Valorant",
+          "characters": 19,
+          "words": 4
+        },
+        {
+          "tag": "Navidad",
+          "characters": 7,
+          "words": 1
+        },
+        {
+          "tag": "humor gamer chibi",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "fan art no oficial",
+          "characters": 18,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "07_cypher_cookie_stakeout",
+      "language": "English",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Cypher Santa cookie surveillance",
+          "characters": 32,
+          "words": 4
+        },
+        {
+          "tag": "Cypher watching the Christmas cookies",
+          "characters": 37,
+          "words": 5
+        },
+        {
+          "tag": "tiny surveillance camera and controller",
+          "characters": 39,
+          "words": 5
+        },
+        {
+          "tag": "gingerbread cookies on a cream plate",
+          "characters": 36,
+          "words": 6
+        },
+        {
+          "tag": "small wooden cookie stool",
+          "characters": 25,
+          "words": 4
+        },
+        {
+          "tag": "cream spy hat with holly sprig",
+          "characters": 30,
+          "words": 6
+        },
+        {
+          "tag": "glowing blue goggles and red scarf",
+          "characters": 34,
+          "words": 6
+        },
+        {
+          "tag": "catching the holiday biscuit thief",
+          "characters": 34,
+          "words": 5
+        },
+        {
+          "tag": "elaborate Christmas snack security",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "masked gaming detective on duty",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "Valorant fan art",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "Christmas",
+          "characters": 9,
+          "words": 1
+        },
+        {
+          "tag": "chibi gaming humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "unofficial fan art",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "07_cypher_cookie_stakeout",
+      "language": "Deutsch",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Cypher überwacht die Kekse des Weihnachtsmanns",
+          "characters": 46,
+          "words": 6
+        },
+        {
+          "tag": "Cypher bewacht die Weihnachtskekse",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "kleine Kamera und Überwachungscontroller",
+          "characters": 40,
+          "words": 4
+        },
+        {
+          "tag": "Lebkuchen auf cremefarbenem Teller",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "kleiner Holzhocker für die Kekse",
+          "characters": 32,
+          "words": 5
+        },
+        {
+          "tag": "cremefarbener Spionhut mit Stechpalme",
+          "characters": 37,
+          "words": 4
+        },
+        {
+          "tag": "blaue Leuchtbrille und roter Schal",
+          "characters": 34,
+          "words": 5
+        },
+        {
+          "tag": "dem festlichen Keksdieb auf der Spur",
+          "characters": 36,
+          "words": 6
+        },
+        {
+          "tag": "aufwendige Sicherheit für Weihnachtssnacks",
+          "characters": 42,
+          "words": 4
+        },
+        {
+          "tag": "maskierter Gaming Detektiv im Einsatz",
+          "characters": 37,
+          "words": 5
+        },
+        {
+          "tag": "Valorant Fankunst",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "Weihnachten",
+          "characters": 11,
+          "words": 1
+        },
+        {
+          "tag": "Chibi Gaming Humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "inoffizielle Fankunst",
+          "characters": 21,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "07_cypher_cookie_stakeout",
+      "language": "Français",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Cypher surveille les biscuits du père Noël",
+          "characters": 42,
+          "words": 7
+        },
+        {
+          "tag": "Cypher monte la garde près des biscuits",
+          "characters": 39,
+          "words": 7
+        },
+        {
+          "tag": "petite caméra et contrôleur de surveillance",
+          "characters": 43,
+          "words": 6
+        },
+        {
+          "tag": "biscuits sur une assiette crème",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "petit tabouret en bois pour les biscuits",
+          "characters": 40,
+          "words": 7
+        },
+        {
+          "tag": "chapeau de détective avec houx",
+          "characters": 30,
+          "words": 5
+        },
+        {
+          "tag": "lunettes bleues et écharpe rouge",
+          "characters": 32,
+          "words": 5
+        },
+        {
+          "tag": "retrouver le voleur de biscuits des fêtes",
+          "characters": 41,
+          "words": 7
+        },
+        {
+          "tag": "sécurité élaborée pour goûter de Noël",
+          "characters": 37,
+          "words": 6
+        },
+        {
+          "tag": "détective gaming masqué en service",
+          "characters": 34,
+          "words": 5
+        },
+        {
+          "tag": "fan art Valorant",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "Noël",
+          "characters": 4,
+          "words": 1
+        },
+        {
+          "tag": "humour gaming chibi",
+          "characters": 19,
+          "words": 3
+        },
+        {
+          "tag": "fan art non officiel",
+          "characters": 20,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "07_cypher_cookie_stakeout",
+      "language": "Español",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Cypher vigilando las galletas de Papá Noel",
+          "characters": 42,
+          "words": 7
+        },
+        {
+          "tag": "Cypher monta guardia junto a las galletas",
+          "characters": 41,
+          "words": 7
+        },
+        {
+          "tag": "cámara pequeña y mando de vigilancia",
+          "characters": 36,
+          "words": 6
+        },
+        {
+          "tag": "galletas sobre un plato color crema",
+          "characters": 35,
+          "words": 6
+        },
+        {
+          "tag": "taburete de madera para las galletas",
+          "characters": 36,
+          "words": 6
+        },
+        {
+          "tag": "sombrero de espía con acebo",
+          "characters": 27,
+          "words": 5
+        },
+        {
+          "tag": "gafas azules y bufanda roja",
+          "characters": 27,
+          "words": 5
+        },
+        {
+          "tag": "atrapar al ladrón de galletas festivas",
+          "characters": 38,
+          "words": 6
+        },
+        {
+          "tag": "seguridad elaborada para merienda navideña",
+          "characters": 42,
+          "words": 5
+        },
+        {
+          "tag": "detective gamer enmascarado de servicio",
+          "characters": 39,
+          "words": 5
+        },
+        {
+          "tag": "fan art de Valorant",
+          "characters": 19,
+          "words": 4
+        },
+        {
+          "tag": "Navidad",
+          "characters": 7,
+          "words": 1
+        },
+        {
+          "tag": "humor gamer chibi",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "fan art no oficial",
+          "characters": 18,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "08_gekko_wingman_star",
+      "language": "English",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Gekko Wingman Christmas star",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "Wingman holding a large gold star",
+          "characters": 33,
+          "words": 6
+        },
+        {
+          "tag": "Gekko supervising Christmas decorating",
+          "characters": 38,
+          "words": 4
+        },
+        {
+          "tag": "yellow creature with purple face",
+          "characters": 32,
+          "words": 5
+        },
+        {
+          "tag": "green hair and purple tactical vest",
+          "characters": 35,
+          "words": 6
+        },
+        {
+          "tag": "red scarf and small decorated tree",
+          "characters": 34,
+          "words": 6
+        },
+        {
+          "tag": "Christmas tree waiting for its star",
+          "characters": 35,
+          "words": 6
+        },
+        {
+          "tag": "proud helper with a Christmas star",
+          "characters": 34,
+          "words": 6
+        },
+        {
+          "tag": "adorable gaming teamwork mistake",
+          "characters": 32,
+          "words": 4
+        },
+        {
+          "tag": "festive Gekko and Wingman duo",
+          "characters": 29,
+          "words": 5
+        },
+        {
+          "tag": "Valorant fan art",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "Christmas",
+          "characters": 9,
+          "words": 1
+        },
+        {
+          "tag": "chibi gaming humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "unofficial fan art",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "08_gekko_wingman_star",
+      "language": "Deutsch",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Gekko und Wingman mit großem Weihnachtsstern",
+          "characters": 44,
+          "words": 6
+        },
+        {
+          "tag": "Wingman hält einen großen goldenen Stern",
+          "characters": 40,
+          "words": 6
+        },
+        {
+          "tag": "Gekko beaufsichtigt den Weihnachtsschmuck",
+          "characters": 41,
+          "words": 4
+        },
+        {
+          "tag": "gelbes Wesen mit violettem Gesicht",
+          "characters": 34,
+          "words": 5
+        },
+        {
+          "tag": "grünes Haar und lila taktische Weste",
+          "characters": 36,
+          "words": 6
+        },
+        {
+          "tag": "roter Schal und kleiner geschmückter Baum",
+          "characters": 41,
+          "words": 6
+        },
+        {
+          "tag": "Weihnachtsbaum wartet auf seinen Stern",
+          "characters": 38,
+          "words": 5
+        },
+        {
+          "tag": "stolze Hilfe mit einem Weihnachtsstern",
+          "characters": 38,
+          "words": 5
+        },
+        {
+          "tag": "niedlicher Fehler bei der Gaming Teamarbeit",
+          "characters": 43,
+          "words": 6
+        },
+        {
+          "tag": "festliches Duo Gekko und Wingman",
+          "characters": 32,
+          "words": 5
+        },
+        {
+          "tag": "Valorant Fankunst",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "Weihnachten",
+          "characters": 11,
+          "words": 1
+        },
+        {
+          "tag": "Chibi Gaming Humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "inoffizielle Fankunst",
+          "characters": 21,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "08_gekko_wingman_star",
+      "language": "Français",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Gekko et Wingman avec grande étoile de Noël",
+          "characters": 43,
+          "words": 8
+        },
+        {
+          "tag": "Wingman tient une grande étoile dorée",
+          "characters": 37,
+          "words": 6
+        },
+        {
+          "tag": "Gekko supervise les décorations de Noël",
+          "characters": 39,
+          "words": 6
+        },
+        {
+          "tag": "créature jaune au visage violet",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "cheveux verts et gilet tactique violet",
+          "characters": 38,
+          "words": 6
+        },
+        {
+          "tag": "écharpe rouge et petit sapin décoré",
+          "characters": 35,
+          "words": 6
+        },
+        {
+          "tag": "sapin attendant son étoile",
+          "characters": 26,
+          "words": 4
+        },
+        {
+          "tag": "aide très fière avec son étoile de Noël",
+          "characters": 39,
+          "words": 8
+        },
+        {
+          "tag": "adorable erreur de travail en équipe gaming",
+          "characters": 43,
+          "words": 7
+        },
+        {
+          "tag": "duo festif Gekko et Wingman",
+          "characters": 27,
+          "words": 5
+        },
+        {
+          "tag": "fan art Valorant",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "Noël",
+          "characters": 4,
+          "words": 1
+        },
+        {
+          "tag": "humour gaming chibi",
+          "characters": 19,
+          "words": 3
+        },
+        {
+          "tag": "fan art non officiel",
+          "characters": 20,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "08_gekko_wingman_star",
+      "language": "Español",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Gekko y Wingman con gran estrella navideña",
+          "characters": 42,
+          "words": 7
+        },
+        {
+          "tag": "Wingman sostiene una gran estrella dorada",
+          "characters": 41,
+          "words": 6
+        },
+        {
+          "tag": "Gekko supervisa la decoración navideña",
+          "characters": 38,
+          "words": 5
+        },
+        {
+          "tag": "criatura amarilla con cara violeta",
+          "characters": 34,
+          "words": 5
+        },
+        {
+          "tag": "pelo verde y chaleco táctico violeta",
+          "characters": 36,
+          "words": 6
+        },
+        {
+          "tag": "bufanda roja y pequeño árbol decorado",
+          "characters": 37,
+          "words": 6
+        },
+        {
+          "tag": "árbol esperando su estrella",
+          "characters": 27,
+          "words": 4
+        },
+        {
+          "tag": "ayudante orgulloso con estrella navideña",
+          "characters": 40,
+          "words": 5
+        },
+        {
+          "tag": "adorable error de trabajo en equipo gamer",
+          "characters": 41,
+          "words": 7
+        },
+        {
+          "tag": "dúo festivo Gekko y Wingman",
+          "characters": 27,
+          "words": 5
+        },
+        {
+          "tag": "fan art de Valorant",
+          "characters": 19,
+          "words": 4
+        },
+        {
+          "tag": "Navidad",
+          "characters": 7,
+          "words": 1
+        },
+        {
+          "tag": "humor gamer chibi",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "fan art no oficial",
+          "characters": 18,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "09_chamber_christmas_dishes",
+      "language": "English",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Chamber Christmas dinner dishes",
+          "characters": 31,
+          "words": 4
+        },
+        {
+          "tag": "Chamber washing Christmas dinner plates",
+          "characters": 39,
+          "words": 5
+        },
+        {
+          "tag": "green festive apron over navy waistcoat",
+          "characters": 39,
+          "words": 6
+        },
+        {
+          "tag": "pink rubber gloves and yellow sponge",
+          "characters": 36,
+          "words": 6
+        },
+        {
+          "tag": "cream plate with holly berry pattern",
+          "characters": 36,
+          "words": 6
+        },
+        {
+          "tag": "tiny Santa hat and black glasses",
+          "characters": 32,
+          "words": 6
+        },
+        {
+          "tag": "offended elegant gamer expression",
+          "characters": 33,
+          "words": 4
+        },
+        {
+          "tag": "soap bubbles after Christmas dinner",
+          "characters": 35,
+          "words": 5
+        },
+        {
+          "tag": "formal outfit meets washing up",
+          "characters": 30,
+          "words": 5
+        },
+        {
+          "tag": "holiday dinner cleanup humor",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "Valorant fan art",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "Christmas",
+          "characters": 9,
+          "words": 1
+        },
+        {
+          "tag": "chibi gaming humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "unofficial fan art",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "09_chamber_christmas_dishes",
+      "language": "Deutsch",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Chamber beim Abwasch nach dem Weihnachtsessen",
+          "characters": 45,
+          "words": 6
+        },
+        {
+          "tag": "Chamber spült die Weihnachtsteller",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "grüne Festschürze über marineblauer Weste",
+          "characters": 41,
+          "words": 5
+        },
+        {
+          "tag": "rosa Gummihandschuhe und gelber Schwamm",
+          "characters": 39,
+          "words": 5
+        },
+        {
+          "tag": "cremefarbener Teller mit Stechpalmenmuster",
+          "characters": 42,
+          "words": 4
+        },
+        {
+          "tag": "kleine Weihnachtsmütze und schwarze Brille",
+          "characters": 42,
+          "words": 5
+        },
+        {
+          "tag": "empörter eleganter Gaming Charakter",
+          "characters": 35,
+          "words": 4
+        },
+        {
+          "tag": "Seifenblasen nach dem Weihnachtsessen",
+          "characters": 37,
+          "words": 4
+        },
+        {
+          "tag": "festliches Outfit trifft auf den Abwasch",
+          "characters": 40,
+          "words": 6
+        },
+        {
+          "tag": "Humor beim Aufräumen nach dem Festessen",
+          "characters": 39,
+          "words": 6
+        },
+        {
+          "tag": "Valorant Fankunst",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "Weihnachten",
+          "characters": 11,
+          "words": 1
+        },
+        {
+          "tag": "Chibi Gaming Humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "inoffizielle Fankunst",
+          "characters": 21,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "09_chamber_christmas_dishes",
+      "language": "Français",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Chamber fait la vaisselle du repas de Noël",
+          "characters": 42,
+          "words": 8
+        },
+        {
+          "tag": "Chamber lave les assiettes de Noël",
+          "characters": 34,
+          "words": 6
+        },
+        {
+          "tag": "tablier vert sur un gilet bleu marine",
+          "characters": 37,
+          "words": 7
+        },
+        {
+          "tag": "gants roses et éponge jaune",
+          "characters": 27,
+          "words": 5
+        },
+        {
+          "tag": "assiette crème au motif de houx",
+          "characters": 31,
+          "words": 6
+        },
+        {
+          "tag": "petit bonnet de Noël et lunettes noires",
+          "characters": 39,
+          "words": 7
+        },
+        {
+          "tag": "gamer élégant à l’air profondément outré",
+          "characters": 40,
+          "words": 6
+        },
+        {
+          "tag": "bulles de savon après le dîner de Noël",
+          "characters": 38,
+          "words": 8
+        },
+        {
+          "tag": "tenue de fête face à la vaisselle",
+          "characters": 33,
+          "words": 7
+        },
+        {
+          "tag": "humour du nettoyage du repas festif",
+          "characters": 35,
+          "words": 6
+        },
+        {
+          "tag": "fan art Valorant",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "Noël",
+          "characters": 4,
+          "words": 1
+        },
+        {
+          "tag": "humour gaming chibi",
+          "characters": 19,
+          "words": 3
+        },
+        {
+          "tag": "fan art non officiel",
+          "characters": 20,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "09_chamber_christmas_dishes",
+      "language": "Español",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Chamber fregando los platos de la cena navideña",
+          "characters": 47,
+          "words": 8
+        },
+        {
+          "tag": "Chamber lava los platos de Navidad",
+          "characters": 34,
+          "words": 6
+        },
+        {
+          "tag": "delantal verde sobre chaleco azul marino",
+          "characters": 40,
+          "words": 6
+        },
+        {
+          "tag": "guantes rosas y esponja amarilla",
+          "characters": 32,
+          "words": 5
+        },
+        {
+          "tag": "plato crema con dibujo de acebo",
+          "characters": 31,
+          "words": 6
+        },
+        {
+          "tag": "gorrito navideño y gafas negras",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "gamer elegante con expresión ofendida",
+          "characters": 37,
+          "words": 5
+        },
+        {
+          "tag": "burbujas de jabón tras la cena de Navidad",
+          "characters": 41,
+          "words": 8
+        },
+        {
+          "tag": "traje elegante frente a los platos sucios",
+          "characters": 41,
+          "words": 7
+        },
+        {
+          "tag": "humor de limpieza de la cena festiva",
+          "characters": 36,
+          "words": 7
+        },
+        {
+          "tag": "fan art de Valorant",
+          "characters": 19,
+          "words": 4
+        },
+        {
+          "tag": "Navidad",
+          "characters": 7,
+          "words": 1
+        },
+        {
+          "tag": "humor gamer chibi",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "fan art no oficial",
+          "characters": 18,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "10_sage_hush_floating_gifts",
+      "language": "English",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Sage Hush floating Christmas gifts",
+          "characters": 34,
+          "words": 5
+        },
+        {
+          "tag": "Sage arranging wrapped Christmas presents",
+          "characters": 41,
+          "words": 5
+        },
+        {
+          "tag": "Hush levitating three gifts in pink magic",
+          "characters": 41,
+          "words": 7
+        },
+        {
+          "tag": "patient healer and indecisive helper",
+          "characters": 36,
+          "words": 5
+        },
+        {
+          "tag": "black ponytail and red festive ribbon",
+          "characters": 37,
+          "words": 6
+        },
+        {
+          "tag": "pastel lavender hair with blunt bangs",
+          "characters": 37,
+          "words": 6
+        },
+        {
+          "tag": "dark cropped jacket and ghost belt charm",
+          "characters": 40,
+          "words": 7
+        },
+        {
+          "tag": "red green gold and teal gift boxes",
+          "characters": 34,
+          "words": 7
+        },
+        {
+          "tag": "Christmas gift organization gone sideways",
+          "characters": 41,
+          "words": 5
+        },
+        {
+          "tag": "cute festive Valorant duo scene",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "Valorant fan art",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "Christmas",
+          "characters": 9,
+          "words": 1
+        },
+        {
+          "tag": "chibi gaming humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "unofficial fan art",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "10_sage_hush_floating_gifts",
+      "language": "Deutsch",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Sage Hush und schwebende Weihnachtsgeschenke",
+          "characters": 44,
+          "words": 5
+        },
+        {
+          "tag": "Sage ordnet eingepackte Weihnachtsgeschenke",
+          "characters": 43,
+          "words": 4
+        },
+        {
+          "tag": "Hush lässt drei Geschenke rosa schweben",
+          "characters": 39,
+          "words": 6
+        },
+        {
+          "tag": "geduldige Heilerin und unentschlossene Hilfe",
+          "characters": 44,
+          "words": 5
+        },
+        {
+          "tag": "schwarzer Pferdeschwanz mit rotem Festband",
+          "characters": 42,
+          "words": 5
+        },
+        {
+          "tag": "pastellfarbenes Lavendelhaar mit geradem Pony",
+          "characters": 45,
+          "words": 5
+        },
+        {
+          "tag": "kurze dunkle Jacke und Geisteranhänger",
+          "characters": 38,
+          "words": 5
+        },
+        {
+          "tag": "rote grüne goldene und türkise Pakete",
+          "characters": 37,
+          "words": 6
+        },
+        {
+          "tag": "weihnachtliches Geschenkchaos im Team",
+          "characters": 37,
+          "words": 4
+        },
+        {
+          "tag": "niedliche festliche Valorant Duo Szene",
+          "characters": 38,
+          "words": 5
+        },
+        {
+          "tag": "Valorant Fankunst",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "Weihnachten",
+          "characters": 11,
+          "words": 1
+        },
+        {
+          "tag": "Chibi Gaming Humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "inoffizielle Fankunst",
+          "characters": 21,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "10_sage_hush_floating_gifts",
+      "language": "Français",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Sage et Hush avec cadeaux de Noël flottants",
+          "characters": 43,
+          "words": 8
+        },
+        {
+          "tag": "Sage range les cadeaux de Noël emballés",
+          "characters": 39,
+          "words": 7
+        },
+        {
+          "tag": "Hush fait flotter trois cadeaux en rose",
+          "characters": 39,
+          "words": 7
+        },
+        {
+          "tag": "guérisseuse patiente et aide indécise",
+          "characters": 37,
+          "words": 5
+        },
+        {
+          "tag": "cheveux noirs attachés et ruban rouge",
+          "characters": 37,
+          "words": 6
+        },
+        {
+          "tag": "cheveux lavande pastel et frange droite",
+          "characters": 39,
+          "words": 6
+        },
+        {
+          "tag": "veste courte sombre et breloque fantôme",
+          "characters": 39,
+          "words": 6
+        },
+        {
+          "tag": "cadeaux rouges verts dorés et turquoise",
+          "characters": 39,
+          "words": 6
+        },
+        {
+          "tag": "organisation des cadeaux qui prend son envol",
+          "characters": 44,
+          "words": 7
+        },
+        {
+          "tag": "scène de duo Valorant festive et mignonne",
+          "characters": 41,
+          "words": 7
+        },
+        {
+          "tag": "fan art Valorant",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "Noël",
+          "characters": 4,
+          "words": 1
+        },
+        {
+          "tag": "humour gaming chibi",
+          "characters": 19,
+          "words": 3
+        },
+        {
+          "tag": "fan art non officiel",
+          "characters": 20,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "10_sage_hush_floating_gifts",
+      "language": "Español",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Sage y Hush con regalos navideños flotantes",
+          "characters": 43,
+          "words": 7
+        },
+        {
+          "tag": "Sage organiza los regalos navideños envueltos",
+          "characters": 45,
+          "words": 6
+        },
+        {
+          "tag": "Hush hace flotar tres regalos con magia rosa",
+          "characters": 44,
+          "words": 8
+        },
+        {
+          "tag": "sanadora paciente y ayudante indecisa",
+          "characters": 37,
+          "words": 5
+        },
+        {
+          "tag": "coleta negra con cinta roja festiva",
+          "characters": 35,
+          "words": 6
+        },
+        {
+          "tag": "pelo lavanda pastel con flequillo recto",
+          "characters": 39,
+          "words": 6
+        },
+        {
+          "tag": "chaqueta corta oscura y adorno fantasma",
+          "characters": 39,
+          "words": 6
+        },
+        {
+          "tag": "regalos rojos verdes dorados y turquesa",
+          "characters": 39,
+          "words": 6
+        },
+        {
+          "tag": "organización de regalos que sale volando",
+          "characters": 40,
+          "words": 6
+        },
+        {
+          "tag": "escena festiva de dúo Valorant adorable",
+          "characters": 39,
+          "words": 6
+        },
+        {
+          "tag": "fan art de Valorant",
+          "characters": 19,
+          "words": 4
+        },
+        {
+          "tag": "Navidad",
+          "characters": 7,
+          "words": 1
+        },
+        {
+          "tag": "humor gamer chibi",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "fan art no oficial",
+          "characters": 18,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    }
+  ]
+}
