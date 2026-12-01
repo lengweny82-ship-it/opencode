@@ -1,0 +1,3411 @@
+{
+  "total_tags": 600,
+  "total_listing_sets": 40,
+  "word_limit": null,
+  "character_limit_exclusive": 50,
+  "brand": "elmestka",
+  "brand_occurrences": 40,
+  "maximum_words_observed": 8,
+  "validation": [
+    {
+      "design": "01_viper_social_battery",
+      "language": "English",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Viper Christmas social battery",
+          "characters": 30,
+          "words": 4
+        },
+        {
+          "tag": "Viper in festive lights",
+          "characters": 23,
+          "words": 4
+        },
+        {
+          "tag": "nearly empty red battery icon",
+          "characters": 29,
+          "words": 5
+        },
+        {
+          "tag": "exhausted gamer at Christmas",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "black bob and green tactical suit",
+          "characters": 33,
+          "words": 6
+        },
+        {
+          "tag": "Christmas",
+          "characters": 9,
+          "words": 1
+        },
+        {
+          "tag": "cute holiday humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "chibi illustration",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "festive character art",
+          "characters": 21,
+          "words": 3
+        },
+        {
+          "tag": "cozy winter mood",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "colorful cartoon",
+          "characters": 16,
+          "words": 2
+        },
+        {
+          "tag": "playful Christmas scene",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "holiday gift idea",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "whimsical holiday artwork",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "01_viper_social_battery",
+      "language": "Deutsch",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Viper und der leere soziale Akku",
+          "characters": 32,
+          "words": 6
+        },
+        {
+          "tag": "Viper mit bunter Lichterkette",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "fast leeres rotes Batteriesymbol",
+          "characters": 32,
+          "words": 4
+        },
+        {
+          "tag": "erschöpfte Gamerin zu Weihnachten",
+          "characters": 33,
+          "words": 4
+        },
+        {
+          "tag": "schwarzer Bob und grüner Taktikanzug",
+          "characters": 36,
+          "words": 5
+        },
+        {
+          "tag": "Weihnachten",
+          "characters": 11,
+          "words": 1
+        },
+        {
+          "tag": "niedlicher Festtagshumor",
+          "characters": 24,
+          "words": 2
+        },
+        {
+          "tag": "Chibi Illustration",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "festliche Figurenkunst",
+          "characters": 22,
+          "words": 2
+        },
+        {
+          "tag": "gemütliche Winterstimmung",
+          "characters": 25,
+          "words": 2
+        },
+        {
+          "tag": "bunter Cartoon",
+          "characters": 14,
+          "words": 2
+        },
+        {
+          "tag": "verspielte Weihnachtsszene",
+          "characters": 26,
+          "words": 2
+        },
+        {
+          "tag": "weihnachtliche Geschenkidee",
+          "characters": 27,
+          "words": 2
+        },
+        {
+          "tag": "fantasievolle Weihnachtskunst",
+          "characters": 29,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "01_viper_social_battery",
+      "language": "Français",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Viper et sa batterie sociale de Noël",
+          "characters": 36,
+          "words": 7
+        },
+        {
+          "tag": "Viper dans une guirlande lumineuse",
+          "characters": 34,
+          "words": 5
+        },
+        {
+          "tag": "icône de batterie rouge presque vide",
+          "characters": 36,
+          "words": 6
+        },
+        {
+          "tag": "joueuse épuisée à Noël",
+          "characters": 22,
+          "words": 4
+        },
+        {
+          "tag": "carré noir et tenue tactique verte",
+          "characters": 34,
+          "words": 6
+        },
+        {
+          "tag": "Noël",
+          "characters": 4,
+          "words": 1
+        },
+        {
+          "tag": "humour festif adorable",
+          "characters": 22,
+          "words": 3
+        },
+        {
+          "tag": "illustration chibi",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "personnage de fête",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "ambiance hivernale douillette",
+          "characters": 29,
+          "words": 3
+        },
+        {
+          "tag": "dessin coloré",
+          "characters": 13,
+          "words": 2
+        },
+        {
+          "tag": "scène de Noël amusante",
+          "characters": 22,
+          "words": 4
+        },
+        {
+          "tag": "idée cadeau de Noël",
+          "characters": 19,
+          "words": 4
+        },
+        {
+          "tag": "illustration festive fantaisiste",
+          "characters": 32,
+          "words": 3
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "01_viper_social_battery",
+      "language": "Español",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Viper y su batería social navideña",
+          "characters": 34,
+          "words": 6
+        },
+        {
+          "tag": "Viper entre luces festivas",
+          "characters": 26,
+          "words": 4
+        },
+        {
+          "tag": "icono de batería roja casi vacía",
+          "characters": 32,
+          "words": 6
+        },
+        {
+          "tag": "gamer agotada en Navidad",
+          "characters": 24,
+          "words": 4
+        },
+        {
+          "tag": "melena negra y traje táctico verde",
+          "characters": 34,
+          "words": 6
+        },
+        {
+          "tag": "Navidad",
+          "characters": 7,
+          "words": 1
+        },
+        {
+          "tag": "humor festivo adorable",
+          "characters": 22,
+          "words": 3
+        },
+        {
+          "tag": "ilustración chibi",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "personaje festivo",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "ambiente invernal acogedor",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "dibujo colorido",
+          "characters": 15,
+          "words": 2
+        },
+        {
+          "tag": "escena navideña divertida",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "idea de regalo navideño",
+          "characters": 23,
+          "words": 4
+        },
+        {
+          "tag": "ilustración festiva de fantasía",
+          "characters": 31,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "02_phoenix_burnt_toast",
+      "language": "English",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Phoenix burnt Christmas cookie",
+          "characters": 30,
+          "words": 4
+        },
+        {
+          "tag": "Phoenix holding a charred gingerbread cookie",
+          "characters": 44,
+          "words": 6
+        },
+        {
+          "tag": "tiny flame in one hand",
+          "characters": 22,
+          "words": 5
+        },
+        {
+          "tag": "festive apron and white jacket",
+          "characters": 30,
+          "words": 5
+        },
+        {
+          "tag": "overconfident holiday baker",
+          "characters": 27,
+          "words": 3
+        },
+        {
+          "tag": "Christmas",
+          "characters": 9,
+          "words": 1
+        },
+        {
+          "tag": "cute holiday humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "chibi illustration",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "festive character art",
+          "characters": 21,
+          "words": 3
+        },
+        {
+          "tag": "cozy winter mood",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "colorful cartoon",
+          "characters": 16,
+          "words": 2
+        },
+        {
+          "tag": "playful Christmas scene",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "holiday gift idea",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "whimsical holiday artwork",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "02_phoenix_burnt_toast",
+      "language": "Deutsch",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Phoenix und der verbrannte Weihnachtskeks",
+          "characters": 41,
+          "words": 5
+        },
+        {
+          "tag": "Phoenix hält verbrannten Lebkuchen",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "kleine Flamme in einer Hand",
+          "characters": 27,
+          "words": 5
+        },
+        {
+          "tag": "Festschürze und weiße Jacke",
+          "characters": 27,
+          "words": 4
+        },
+        {
+          "tag": "übermütiger Weihnachtsbäcker",
+          "characters": 28,
+          "words": 2
+        },
+        {
+          "tag": "Weihnachten",
+          "characters": 11,
+          "words": 1
+        },
+        {
+          "tag": "niedlicher Festtagshumor",
+          "characters": 24,
+          "words": 2
+        },
+        {
+          "tag": "Chibi Illustration",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "festliche Figurenkunst",
+          "characters": 22,
+          "words": 2
+        },
+        {
+          "tag": "gemütliche Winterstimmung",
+          "characters": 25,
+          "words": 2
+        },
+        {
+          "tag": "bunter Cartoon",
+          "characters": 14,
+          "words": 2
+        },
+        {
+          "tag": "verspielte Weihnachtsszene",
+          "characters": 26,
+          "words": 2
+        },
+        {
+          "tag": "weihnachtliche Geschenkidee",
+          "characters": 27,
+          "words": 2
+        },
+        {
+          "tag": "fantasievolle Weihnachtskunst",
+          "characters": 29,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "02_phoenix_burnt_toast",
+      "language": "Français",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Phoenix et le biscuit de Noël brûlé",
+          "characters": 35,
+          "words": 7
+        },
+        {
+          "tag": "Phoenix tient un biscuit carbonisé",
+          "characters": 34,
+          "words": 5
+        },
+        {
+          "tag": "petite flamme dans une main",
+          "characters": 27,
+          "words": 5
+        },
+        {
+          "tag": "tablier festif et veste blanche",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "pâtissier de Noël trop confiant",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "Noël",
+          "characters": 4,
+          "words": 1
+        },
+        {
+          "tag": "humour festif adorable",
+          "characters": 22,
+          "words": 3
+        },
+        {
+          "tag": "illustration chibi",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "personnage de fête",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "ambiance hivernale douillette",
+          "characters": 29,
+          "words": 3
+        },
+        {
+          "tag": "dessin coloré",
+          "characters": 13,
+          "words": 2
+        },
+        {
+          "tag": "scène de Noël amusante",
+          "characters": 22,
+          "words": 4
+        },
+        {
+          "tag": "idée cadeau de Noël",
+          "characters": 19,
+          "words": 4
+        },
+        {
+          "tag": "illustration festive fantaisiste",
+          "characters": 32,
+          "words": 3
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "02_phoenix_burnt_toast",
+      "language": "Español",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Phoenix y la galleta navideña quemada",
+          "characters": 37,
+          "words": 6
+        },
+        {
+          "tag": "Phoenix sostiene una galleta carbonizada",
+          "characters": 40,
+          "words": 5
+        },
+        {
+          "tag": "pequeña llama en una mano",
+          "characters": 25,
+          "words": 5
+        },
+        {
+          "tag": "delantal festivo y chaqueta blanca",
+          "characters": 34,
+          "words": 5
+        },
+        {
+          "tag": "repostero navideño demasiado confiado",
+          "characters": 37,
+          "words": 4
+        },
+        {
+          "tag": "Navidad",
+          "characters": 7,
+          "words": 1
+        },
+        {
+          "tag": "humor festivo adorable",
+          "characters": 22,
+          "words": 3
+        },
+        {
+          "tag": "ilustración chibi",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "personaje festivo",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "ambiente invernal acogedor",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "dibujo colorido",
+          "characters": 15,
+          "words": 2
+        },
+        {
+          "tag": "escena navideña divertida",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "idea de regalo navideño",
+          "characters": 23,
+          "words": 4
+        },
+        {
+          "tag": "ilustración festiva de fantasía",
+          "characters": 31,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "03_sova_gift_scan",
+      "language": "English",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Sova scanning a Christmas gift",
+          "characters": 30,
+          "words": 5
+        },
+        {
+          "tag": "Sova investigating a wrapped present",
+          "characters": 36,
+          "words": 5
+        },
+        {
+          "tag": "owl drone and cyan scan beam",
+          "characters": 28,
+          "words": 6
+        },
+        {
+          "tag": "blond braid and blue fur collar",
+          "characters": 31,
+          "words": 6
+        },
+        {
+          "tag": "suspicious gamer Christmas detective",
+          "characters": 36,
+          "words": 4
+        },
+        {
+          "tag": "Christmas",
+          "characters": 9,
+          "words": 1
+        },
+        {
+          "tag": "cute holiday humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "chibi illustration",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "festive character art",
+          "characters": 21,
+          "words": 3
+        },
+        {
+          "tag": "cozy winter mood",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "colorful cartoon",
+          "characters": 16,
+          "words": 2
+        },
+        {
+          "tag": "playful Christmas scene",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "holiday gift idea",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "whimsical holiday artwork",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "03_sova_gift_scan",
+      "language": "Deutsch",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Sova untersucht ein verpacktes Weihnachtsgeschenk",
+          "characters": 49,
+          "words": 5
+        },
+        {
+          "tag": "Sova ermittelt bei einem Geschenk",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "Eulendrohne mit cyanfarbenem Scanstrahl",
+          "characters": 39,
+          "words": 4
+        },
+        {
+          "tag": "blonder Zopf und blauer Fellkragen",
+          "characters": 34,
+          "words": 5
+        },
+        {
+          "tag": "misstrauischer Gaming Weihnachtsdetektiv",
+          "characters": 40,
+          "words": 3
+        },
+        {
+          "tag": "Weihnachten",
+          "characters": 11,
+          "words": 1
+        },
+        {
+          "tag": "niedlicher Festtagshumor",
+          "characters": 24,
+          "words": 2
+        },
+        {
+          "tag": "Chibi Illustration",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "festliche Figurenkunst",
+          "characters": 22,
+          "words": 2
+        },
+        {
+          "tag": "gemütliche Winterstimmung",
+          "characters": 25,
+          "words": 2
+        },
+        {
+          "tag": "bunter Cartoon",
+          "characters": 14,
+          "words": 2
+        },
+        {
+          "tag": "verspielte Weihnachtsszene",
+          "characters": 26,
+          "words": 2
+        },
+        {
+          "tag": "weihnachtliche Geschenkidee",
+          "characters": 27,
+          "words": 2
+        },
+        {
+          "tag": "fantasievolle Weihnachtskunst",
+          "characters": 29,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "03_sova_gift_scan",
+      "language": "Français",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Sova examine un cadeau de Noël fermé",
+          "characters": 36,
+          "words": 7
+        },
+        {
+          "tag": "Sova enquête sur un paquet emballé",
+          "characters": 34,
+          "words": 6
+        },
+        {
+          "tag": "drone hibou et faisceau cyan",
+          "characters": 28,
+          "words": 5
+        },
+        {
+          "tag": "tresse blonde et col de fourrure bleu",
+          "characters": 37,
+          "words": 7
+        },
+        {
+          "tag": "détective gaming de Noël méfiant",
+          "characters": 32,
+          "words": 5
+        },
+        {
+          "tag": "Noël",
+          "characters": 4,
+          "words": 1
+        },
+        {
+          "tag": "humour festif adorable",
+          "characters": 22,
+          "words": 3
+        },
+        {
+          "tag": "illustration chibi",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "personnage de fête",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "ambiance hivernale douillette",
+          "characters": 29,
+          "words": 3
+        },
+        {
+          "tag": "dessin coloré",
+          "characters": 13,
+          "words": 2
+        },
+        {
+          "tag": "scène de Noël amusante",
+          "characters": 22,
+          "words": 4
+        },
+        {
+          "tag": "idée cadeau de Noël",
+          "characters": 19,
+          "words": 4
+        },
+        {
+          "tag": "illustration festive fantaisiste",
+          "characters": 32,
+          "words": 3
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "03_sova_gift_scan",
+      "language": "Español",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Sova escanea un regalo navideño cerrado",
+          "characters": 39,
+          "words": 6
+        },
+        {
+          "tag": "Sova investiga un paquete envuelto",
+          "characters": 34,
+          "words": 5
+        },
+        {
+          "tag": "dron búho con haz de luz cian",
+          "characters": 29,
+          "words": 7
+        },
+        {
+          "tag": "trenza rubia y cuello de pelo azul",
+          "characters": 34,
+          "words": 7
+        },
+        {
+          "tag": "detective gamer navideño desconfiado",
+          "characters": 36,
+          "words": 4
+        },
+        {
+          "tag": "Navidad",
+          "characters": 7,
+          "words": 1
+        },
+        {
+          "tag": "humor festivo adorable",
+          "characters": 22,
+          "words": 3
+        },
+        {
+          "tag": "ilustración chibi",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "personaje festivo",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "ambiente invernal acogedor",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "dibujo colorido",
+          "characters": 15,
+          "words": 2
+        },
+        {
+          "tag": "escena navideña divertida",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "idea de regalo navideño",
+          "characters": 23,
+          "words": 4
+        },
+        {
+          "tag": "ilustración festiva de fantasía",
+          "characters": 31,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "04_reyna_last_cookie",
+      "language": "English",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Reyna guarding the last Christmas cookie",
+          "characters": 40,
+          "words": 6
+        },
+        {
+          "tag": "Reyna with one star shaped biscuit",
+          "characters": 34,
+          "words": 6
+        },
+        {
+          "tag": "protective hand over the cookie plate",
+          "characters": 37,
+          "words": 6
+        },
+        {
+          "tag": "purple hair and festive cape",
+          "characters": 28,
+          "words": 5
+        },
+        {
+          "tag": "fierce holiday snack boundaries",
+          "characters": 31,
+          "words": 4
+        },
+        {
+          "tag": "Christmas",
+          "characters": 9,
+          "words": 1
+        },
+        {
+          "tag": "cute holiday humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "chibi illustration",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "festive character art",
+          "characters": 21,
+          "words": 3
+        },
+        {
+          "tag": "cozy winter mood",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "colorful cartoon",
+          "characters": 16,
+          "words": 2
+        },
+        {
+          "tag": "playful Christmas scene",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "holiday gift idea",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "whimsical holiday artwork",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "04_reyna_last_cookie",
+      "language": "Deutsch",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Reyna bewacht den letzten Weihnachtskeks",
+          "characters": 40,
+          "words": 5
+        },
+        {
+          "tag": "Reyna mit einem sternförmigen Keks",
+          "characters": 34,
+          "words": 5
+        },
+        {
+          "tag": "schützende Hand über dem Keksteller",
+          "characters": 35,
+          "words": 5
+        },
+        {
+          "tag": "lila Haare und festliches Cape",
+          "characters": 30,
+          "words": 5
+        },
+        {
+          "tag": "klare Grenzen bei Weihnachtssnacks",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "Weihnachten",
+          "characters": 11,
+          "words": 1
+        },
+        {
+          "tag": "niedlicher Festtagshumor",
+          "characters": 24,
+          "words": 2
+        },
+        {
+          "tag": "Chibi Illustration",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "festliche Figurenkunst",
+          "characters": 22,
+          "words": 2
+        },
+        {
+          "tag": "gemütliche Winterstimmung",
+          "characters": 25,
+          "words": 2
+        },
+        {
+          "tag": "bunter Cartoon",
+          "characters": 14,
+          "words": 2
+        },
+        {
+          "tag": "verspielte Weihnachtsszene",
+          "characters": 26,
+          "words": 2
+        },
+        {
+          "tag": "weihnachtliche Geschenkidee",
+          "characters": 27,
+          "words": 2
+        },
+        {
+          "tag": "fantasievolle Weihnachtskunst",
+          "characters": 29,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "04_reyna_last_cookie",
+      "language": "Français",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Reyna protège le dernier biscuit de Noël",
+          "characters": 40,
+          "words": 7
+        },
+        {
+          "tag": "Reyna et un biscuit en forme d’étoile",
+          "characters": 37,
+          "words": 7
+        },
+        {
+          "tag": "main protectrice sur l’assiette de biscuit",
+          "characters": 42,
+          "words": 6
+        },
+        {
+          "tag": "cheveux violets et cape de fête",
+          "characters": 31,
+          "words": 6
+        },
+        {
+          "tag": "limites strictes sur les biscuits festifs",
+          "characters": 41,
+          "words": 6
+        },
+        {
+          "tag": "Noël",
+          "characters": 4,
+          "words": 1
+        },
+        {
+          "tag": "humour festif adorable",
+          "characters": 22,
+          "words": 3
+        },
+        {
+          "tag": "illustration chibi",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "personnage de fête",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "ambiance hivernale douillette",
+          "characters": 29,
+          "words": 3
+        },
+        {
+          "tag": "dessin coloré",
+          "characters": 13,
+          "words": 2
+        },
+        {
+          "tag": "scène de Noël amusante",
+          "characters": 22,
+          "words": 4
+        },
+        {
+          "tag": "idée cadeau de Noël",
+          "characters": 19,
+          "words": 4
+        },
+        {
+          "tag": "illustration festive fantaisiste",
+          "characters": 32,
+          "words": 3
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "04_reyna_last_cookie",
+      "language": "Español",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Reyna protege la última galleta de Navidad",
+          "characters": 42,
+          "words": 7
+        },
+        {
+          "tag": "Reyna con una galleta en forma de estrella",
+          "characters": 42,
+          "words": 8
+        },
+        {
+          "tag": "mano protectora sobre el plato",
+          "characters": 30,
+          "words": 5
+        },
+        {
+          "tag": "pelo violeta y capa festiva",
+          "characters": 27,
+          "words": 5
+        },
+        {
+          "tag": "límites claros con los dulces navideños",
+          "characters": 39,
+          "words": 6
+        },
+        {
+          "tag": "Navidad",
+          "characters": 7,
+          "words": 1
+        },
+        {
+          "tag": "humor festivo adorable",
+          "characters": 22,
+          "words": 3
+        },
+        {
+          "tag": "ilustración chibi",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "personaje festivo",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "ambiente invernal acogedor",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "dibujo colorido",
+          "characters": 15,
+          "words": 2
+        },
+        {
+          "tag": "escena navideña divertida",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "idea de regalo navideño",
+          "characters": 23,
+          "words": 4
+        },
+        {
+          "tag": "ilustración festiva de fantasía",
+          "characters": 31,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "05_breach_tiny_bow",
+      "language": "English",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Breach tying a tiny Christmas bow",
+          "characters": 33,
+          "words": 6
+        },
+        {
+          "tag": "huge mechanical hands and a tiny present",
+          "characters": 40,
+          "words": 7
+        },
+        {
+          "tag": "Breach concentrating on gift ribbon",
+          "characters": 35,
+          "words": 5
+        },
+        {
+          "tag": "ginger beard and green tactical vest",
+          "characters": 36,
+          "words": 6
+        },
+        {
+          "tag": "delicate festive task with oversized arms",
+          "characters": 41,
+          "words": 6
+        },
+        {
+          "tag": "Christmas",
+          "characters": 9,
+          "words": 1
+        },
+        {
+          "tag": "cute holiday humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "chibi illustration",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "festive character art",
+          "characters": 21,
+          "words": 3
+        },
+        {
+          "tag": "cozy winter mood",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "colorful cartoon",
+          "characters": 16,
+          "words": 2
+        },
+        {
+          "tag": "playful Christmas scene",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "holiday gift idea",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "whimsical holiday artwork",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "05_breach_tiny_bow",
+      "language": "Deutsch",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Breach bindet eine winzige Weihnachtsschleife",
+          "characters": 45,
+          "words": 5
+        },
+        {
+          "tag": "riesige Roboterhände und winziges Geschenk",
+          "characters": 42,
+          "words": 5
+        },
+        {
+          "tag": "Breach konzentriert sich aufs Geschenkband",
+          "characters": 42,
+          "words": 5
+        },
+        {
+          "tag": "roter Bart und grüne Taktikweste",
+          "characters": 32,
+          "words": 5
+        },
+        {
+          "tag": "filigrane Festaufgabe mit riesigen Armen",
+          "characters": 40,
+          "words": 5
+        },
+        {
+          "tag": "Weihnachten",
+          "characters": 11,
+          "words": 1
+        },
+        {
+          "tag": "niedlicher Festtagshumor",
+          "characters": 24,
+          "words": 2
+        },
+        {
+          "tag": "Chibi Illustration",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "festliche Figurenkunst",
+          "characters": 22,
+          "words": 2
+        },
+        {
+          "tag": "gemütliche Winterstimmung",
+          "characters": 25,
+          "words": 2
+        },
+        {
+          "tag": "bunter Cartoon",
+          "characters": 14,
+          "words": 2
+        },
+        {
+          "tag": "verspielte Weihnachtsszene",
+          "characters": 26,
+          "words": 2
+        },
+        {
+          "tag": "weihnachtliche Geschenkidee",
+          "characters": 27,
+          "words": 2
+        },
+        {
+          "tag": "fantasievolle Weihnachtskunst",
+          "characters": 29,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "05_breach_tiny_bow",
+      "language": "Français",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Breach noue un minuscule ruban de Noël",
+          "characters": 38,
+          "words": 7
+        },
+        {
+          "tag": "mains mécaniques géantes et petit cadeau",
+          "characters": 40,
+          "words": 6
+        },
+        {
+          "tag": "Breach concentré sur un ruban cadeau",
+          "characters": 36,
+          "words": 6
+        },
+        {
+          "tag": "barbe rousse et gilet tactique vert",
+          "characters": 35,
+          "words": 6
+        },
+        {
+          "tag": "tâche délicate avec des bras énormes",
+          "characters": 36,
+          "words": 6
+        },
+        {
+          "tag": "Noël",
+          "characters": 4,
+          "words": 1
+        },
+        {
+          "tag": "humour festif adorable",
+          "characters": 22,
+          "words": 3
+        },
+        {
+          "tag": "illustration chibi",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "personnage de fête",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "ambiance hivernale douillette",
+          "characters": 29,
+          "words": 3
+        },
+        {
+          "tag": "dessin coloré",
+          "characters": 13,
+          "words": 2
+        },
+        {
+          "tag": "scène de Noël amusante",
+          "characters": 22,
+          "words": 4
+        },
+        {
+          "tag": "idée cadeau de Noël",
+          "characters": 19,
+          "words": 4
+        },
+        {
+          "tag": "illustration festive fantaisiste",
+          "characters": 32,
+          "words": 3
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "05_breach_tiny_bow",
+      "language": "Español",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Breach ata un diminuto lazo de Navidad",
+          "characters": 38,
+          "words": 7
+        },
+        {
+          "tag": "manos mecánicas enormes y regalo diminuto",
+          "characters": 41,
+          "words": 6
+        },
+        {
+          "tag": "Breach concentrado en la cinta de regalo",
+          "characters": 40,
+          "words": 7
+        },
+        {
+          "tag": "barba pelirroja y chaleco táctico verde",
+          "characters": 39,
+          "words": 6
+        },
+        {
+          "tag": "tarea delicada con brazos gigantes",
+          "characters": 34,
+          "words": 5
+        },
+        {
+          "tag": "Navidad",
+          "characters": 7,
+          "words": 1
+        },
+        {
+          "tag": "humor festivo adorable",
+          "characters": 22,
+          "words": 3
+        },
+        {
+          "tag": "ilustración chibi",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "personaje festivo",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "ambiente invernal acogedor",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "dibujo colorido",
+          "characters": 15,
+          "words": 2
+        },
+        {
+          "tag": "escena navideña divertida",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "idea de regalo navideño",
+          "characters": 23,
+          "words": 4
+        },
+        {
+          "tag": "ilustración festiva de fantasía",
+          "characters": 31,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "06_goose_ribbon_security",
+      "language": "English",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Christmas goose guarding the presents",
+          "characters": 37,
+          "words": 5
+        },
+        {
+          "tag": "white goose with gold ribbon in its beak",
+          "characters": 40,
+          "words": 8
+        },
+        {
+          "tag": "goose standing on wrapped gift boxes",
+          "characters": 36,
+          "words": 6
+        },
+        {
+          "tag": "green knitted hat and red scarf",
+          "characters": 31,
+          "words": 6
+        },
+        {
+          "tag": "bossy bird holiday security",
+          "characters": 27,
+          "words": 4
+        },
+        {
+          "tag": "Christmas",
+          "characters": 9,
+          "words": 1
+        },
+        {
+          "tag": "cute holiday humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "chibi illustration",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "festive character art",
+          "characters": 21,
+          "words": 3
+        },
+        {
+          "tag": "cozy winter mood",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "colorful cartoon",
+          "characters": 16,
+          "words": 2
+        },
+        {
+          "tag": "playful Christmas scene",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "holiday gift idea",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "whimsical holiday artwork",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "06_goose_ribbon_security",
+      "language": "Deutsch",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Weihnachtsgans bewacht die Geschenke",
+          "characters": 36,
+          "words": 4
+        },
+        {
+          "tag": "weiße Gans mit Goldband im Schnabel",
+          "characters": 35,
+          "words": 6
+        },
+        {
+          "tag": "Gans steht auf eingepackten Geschenken",
+          "characters": 38,
+          "words": 5
+        },
+        {
+          "tag": "grüne Strickmütze und roter Schal",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "herrischer Vogel im Weihnachtswachdienst",
+          "characters": 40,
+          "words": 4
+        },
+        {
+          "tag": "Weihnachten",
+          "characters": 11,
+          "words": 1
+        },
+        {
+          "tag": "niedlicher Festtagshumor",
+          "characters": 24,
+          "words": 2
+        },
+        {
+          "tag": "Chibi Illustration",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "festliche Figurenkunst",
+          "characters": 22,
+          "words": 2
+        },
+        {
+          "tag": "gemütliche Winterstimmung",
+          "characters": 25,
+          "words": 2
+        },
+        {
+          "tag": "bunter Cartoon",
+          "characters": 14,
+          "words": 2
+        },
+        {
+          "tag": "verspielte Weihnachtsszene",
+          "characters": 26,
+          "words": 2
+        },
+        {
+          "tag": "weihnachtliche Geschenkidee",
+          "characters": 27,
+          "words": 2
+        },
+        {
+          "tag": "fantasievolle Weihnachtskunst",
+          "characters": 29,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "06_goose_ribbon_security",
+      "language": "Français",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "oie de Noël qui protège les cadeaux",
+          "characters": 35,
+          "words": 7
+        },
+        {
+          "tag": "oie blanche avec ruban doré dans le bec",
+          "characters": 39,
+          "words": 8
+        },
+        {
+          "tag": "oie debout sur des paquets cadeaux",
+          "characters": 34,
+          "words": 6
+        },
+        {
+          "tag": "bonnet vert et écharpe rouge",
+          "characters": 28,
+          "words": 5
+        },
+        {
+          "tag": "oiseau autoritaire de la sécurité festive",
+          "characters": 41,
+          "words": 6
+        },
+        {
+          "tag": "Noël",
+          "characters": 4,
+          "words": 1
+        },
+        {
+          "tag": "humour festif adorable",
+          "characters": 22,
+          "words": 3
+        },
+        {
+          "tag": "illustration chibi",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "personnage de fête",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "ambiance hivernale douillette",
+          "characters": 29,
+          "words": 3
+        },
+        {
+          "tag": "dessin coloré",
+          "characters": 13,
+          "words": 2
+        },
+        {
+          "tag": "scène de Noël amusante",
+          "characters": 22,
+          "words": 4
+        },
+        {
+          "tag": "idée cadeau de Noël",
+          "characters": 19,
+          "words": 4
+        },
+        {
+          "tag": "illustration festive fantaisiste",
+          "characters": 32,
+          "words": 3
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "06_goose_ribbon_security",
+      "language": "Español",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "oca navideña que vigila los regalos",
+          "characters": 35,
+          "words": 6
+        },
+        {
+          "tag": "oca blanca con cinta dorada en el pico",
+          "characters": 38,
+          "words": 8
+        },
+        {
+          "tag": "oca sobre cajas de regalo envueltas",
+          "characters": 35,
+          "words": 6
+        },
+        {
+          "tag": "gorro verde y bufanda roja",
+          "characters": 26,
+          "words": 5
+        },
+        {
+          "tag": "ave mandona de seguridad navideña",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "Navidad",
+          "characters": 7,
+          "words": 1
+        },
+        {
+          "tag": "humor festivo adorable",
+          "characters": 22,
+          "words": 3
+        },
+        {
+          "tag": "ilustración chibi",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "personaje festivo",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "ambiente invernal acogedor",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "dibujo colorido",
+          "characters": 15,
+          "words": 2
+        },
+        {
+          "tag": "escena navideña divertida",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "idea de regalo navideño",
+          "characters": 23,
+          "words": 4
+        },
+        {
+          "tag": "ilustración festiva de fantasía",
+          "characters": 31,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "07_cat_ornament_inspector",
+      "language": "English",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Christmas cat inspecting a red ornament",
+          "characters": 39,
+          "words": 6
+        },
+        {
+          "tag": "orange tabby cat in a tiny cardboard box",
+          "characters": 40,
+          "words": 8
+        },
+        {
+          "tag": "mischievous kitten holding a red bauble",
+          "characters": 39,
+          "words": 6
+        },
+        {
+          "tag": "green scarf and gold ornaments",
+          "characters": 30,
+          "words": 5
+        },
+        {
+          "tag": "holiday decoration quality control joke",
+          "characters": 39,
+          "words": 5
+        },
+        {
+          "tag": "Christmas",
+          "characters": 9,
+          "words": 1
+        },
+        {
+          "tag": "cute holiday humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "chibi illustration",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "festive character art",
+          "characters": 21,
+          "words": 3
+        },
+        {
+          "tag": "cozy winter mood",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "colorful cartoon",
+          "characters": 16,
+          "words": 2
+        },
+        {
+          "tag": "playful Christmas scene",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "holiday gift idea",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "whimsical holiday artwork",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "07_cat_ornament_inspector",
+      "language": "Deutsch",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Weihnachtskatze prüft eine rote Christbaumkugel",
+          "characters": 47,
+          "words": 5
+        },
+        {
+          "tag": "orange Tigerkatze im winzigen Pappkarton",
+          "characters": 40,
+          "words": 5
+        },
+        {
+          "tag": "freches Kätzchen hält eine rote Kugel",
+          "characters": 37,
+          "words": 6
+        },
+        {
+          "tag": "grüner Schal und goldene Christbaumkugeln",
+          "characters": 41,
+          "words": 5
+        },
+        {
+          "tag": "Qualitätskontrolle für den Weihnachtsschmuck",
+          "characters": 44,
+          "words": 4
+        },
+        {
+          "tag": "Weihnachten",
+          "characters": 11,
+          "words": 1
+        },
+        {
+          "tag": "niedlicher Festtagshumor",
+          "characters": 24,
+          "words": 2
+        },
+        {
+          "tag": "Chibi Illustration",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "festliche Figurenkunst",
+          "characters": 22,
+          "words": 2
+        },
+        {
+          "tag": "gemütliche Winterstimmung",
+          "characters": 25,
+          "words": 2
+        },
+        {
+          "tag": "bunter Cartoon",
+          "characters": 14,
+          "words": 2
+        },
+        {
+          "tag": "verspielte Weihnachtsszene",
+          "characters": 26,
+          "words": 2
+        },
+        {
+          "tag": "weihnachtliche Geschenkidee",
+          "characters": 27,
+          "words": 2
+        },
+        {
+          "tag": "fantasievolle Weihnachtskunst",
+          "characters": 29,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "07_cat_ornament_inspector",
+      "language": "Français",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "chat de Noël inspectant une boule rouge",
+          "characters": 39,
+          "words": 7
+        },
+        {
+          "tag": "chat tigré orange dans un petit carton",
+          "characters": 38,
+          "words": 7
+        },
+        {
+          "tag": "chaton espiègle tenant une boule rouge",
+          "characters": 38,
+          "words": 6
+        },
+        {
+          "tag": "écharpe verte et boules dorées",
+          "characters": 30,
+          "words": 5
+        },
+        {
+          "tag": "contrôle qualité des décorations de Noël",
+          "characters": 40,
+          "words": 6
+        },
+        {
+          "tag": "Noël",
+          "characters": 4,
+          "words": 1
+        },
+        {
+          "tag": "humour festif adorable",
+          "characters": 22,
+          "words": 3
+        },
+        {
+          "tag": "illustration chibi",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "personnage de fête",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "ambiance hivernale douillette",
+          "characters": 29,
+          "words": 3
+        },
+        {
+          "tag": "dessin coloré",
+          "characters": 13,
+          "words": 2
+        },
+        {
+          "tag": "scène de Noël amusante",
+          "characters": 22,
+          "words": 4
+        },
+        {
+          "tag": "idée cadeau de Noël",
+          "characters": 19,
+          "words": 4
+        },
+        {
+          "tag": "illustration festive fantaisiste",
+          "characters": 32,
+          "words": 3
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "07_cat_ornament_inspector",
+      "language": "Español",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "gato navideño inspeccionando una bola roja",
+          "characters": 42,
+          "words": 6
+        },
+        {
+          "tag": "gato naranja atigrado en caja diminuta",
+          "characters": 38,
+          "words": 6
+        },
+        {
+          "tag": "gatito travieso sostiene una bola roja",
+          "characters": 38,
+          "words": 6
+        },
+        {
+          "tag": "bufanda verde y adornos dorados",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "control de calidad de adornos navideños",
+          "characters": 39,
+          "words": 6
+        },
+        {
+          "tag": "Navidad",
+          "characters": 7,
+          "words": 1
+        },
+        {
+          "tag": "humor festivo adorable",
+          "characters": 22,
+          "words": 3
+        },
+        {
+          "tag": "ilustración chibi",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "personaje festivo",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "ambiente invernal acogedor",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "dibujo colorido",
+          "characters": 15,
+          "words": 2
+        },
+        {
+          "tag": "escena navideña divertida",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "idea de regalo navideño",
+          "characters": 23,
+          "words": 4
+        },
+        {
+          "tag": "ilustración festiva de fantasía",
+          "characters": 31,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "08_santa_loading_coffee",
+      "language": "English",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Santa recharging with a giant coffee",
+          "characters": 36,
+          "words": 6
+        },
+        {
+          "tag": "sleepy Santa holding an enormous mug",
+          "characters": 36,
+          "words": 6
+        },
+        {
+          "tag": "half full coffee colored battery icon",
+          "characters": 37,
+          "words": 6
+        },
+        {
+          "tag": "red gift sack used as a seat",
+          "characters": 28,
+          "words": 7
+        },
+        {
+          "tag": "Christmas caffeine before the night shift",
+          "characters": 41,
+          "words": 6
+        },
+        {
+          "tag": "Christmas",
+          "characters": 9,
+          "words": 1
+        },
+        {
+          "tag": "cute holiday humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "chibi illustration",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "festive character art",
+          "characters": 21,
+          "words": 3
+        },
+        {
+          "tag": "cozy winter mood",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "colorful cartoon",
+          "characters": 16,
+          "words": 2
+        },
+        {
+          "tag": "playful Christmas scene",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "holiday gift idea",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "whimsical holiday artwork",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "08_santa_loading_coffee",
+      "language": "Deutsch",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Santa lädt mit riesigem Kaffee auf",
+          "characters": 34,
+          "words": 6
+        },
+        {
+          "tag": "müder Weihnachtsmann mit riesigem Becher",
+          "characters": 40,
+          "words": 5
+        },
+        {
+          "tag": "halbvolles kaffeefarbenes Batteriesymbol",
+          "characters": 40,
+          "words": 3
+        },
+        {
+          "tag": "roter Geschenkesack dient als Sitz",
+          "characters": 34,
+          "words": 5
+        },
+        {
+          "tag": "Weihnachtskaffee vor der Nachtschicht",
+          "characters": 37,
+          "words": 4
+        },
+        {
+          "tag": "Weihnachten",
+          "characters": 11,
+          "words": 1
+        },
+        {
+          "tag": "niedlicher Festtagshumor",
+          "characters": 24,
+          "words": 2
+        },
+        {
+          "tag": "Chibi Illustration",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "festliche Figurenkunst",
+          "characters": 22,
+          "words": 2
+        },
+        {
+          "tag": "gemütliche Winterstimmung",
+          "characters": 25,
+          "words": 2
+        },
+        {
+          "tag": "bunter Cartoon",
+          "characters": 14,
+          "words": 2
+        },
+        {
+          "tag": "verspielte Weihnachtsszene",
+          "characters": 26,
+          "words": 2
+        },
+        {
+          "tag": "weihnachtliche Geschenkidee",
+          "characters": 27,
+          "words": 2
+        },
+        {
+          "tag": "fantasievolle Weihnachtskunst",
+          "characters": 29,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "08_santa_loading_coffee",
+      "language": "Français",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "père Noël rechargeant avec un grand café",
+          "characters": 40,
+          "words": 7
+        },
+        {
+          "tag": "père Noël endormi avec une énorme tasse",
+          "characters": 39,
+          "words": 7
+        },
+        {
+          "tag": "batterie couleur café à moitié remplie",
+          "characters": 38,
+          "words": 6
+        },
+        {
+          "tag": "sac rouge de cadeaux utilisé comme siège",
+          "characters": 40,
+          "words": 7
+        },
+        {
+          "tag": "café de Noël avant le service de nuit",
+          "characters": 37,
+          "words": 8
+        },
+        {
+          "tag": "Noël",
+          "characters": 4,
+          "words": 1
+        },
+        {
+          "tag": "humour festif adorable",
+          "characters": 22,
+          "words": 3
+        },
+        {
+          "tag": "illustration chibi",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "personnage de fête",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "ambiance hivernale douillette",
+          "characters": 29,
+          "words": 3
+        },
+        {
+          "tag": "dessin coloré",
+          "characters": 13,
+          "words": 2
+        },
+        {
+          "tag": "scène de Noël amusante",
+          "characters": 22,
+          "words": 4
+        },
+        {
+          "tag": "idée cadeau de Noël",
+          "characters": 19,
+          "words": 4
+        },
+        {
+          "tag": "illustration festive fantaisiste",
+          "characters": 32,
+          "words": 3
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "08_santa_loading_coffee",
+      "language": "Español",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Papá Noel recargando con un café enorme",
+          "characters": 39,
+          "words": 7
+        },
+        {
+          "tag": "Papá Noel somnoliento con una taza enorme",
+          "characters": 41,
+          "words": 7
+        },
+        {
+          "tag": "batería color café a medio llenar",
+          "characters": 33,
+          "words": 6
+        },
+        {
+          "tag": "saco rojo de regalos usado como asiento",
+          "characters": 39,
+          "words": 7
+        },
+        {
+          "tag": "café navideño antes del turno nocturno",
+          "characters": 38,
+          "words": 6
+        },
+        {
+          "tag": "Navidad",
+          "characters": 7,
+          "words": 1
+        },
+        {
+          "tag": "humor festivo adorable",
+          "characters": 22,
+          "words": 3
+        },
+        {
+          "tag": "ilustración chibi",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "personaje festivo",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "ambiente invernal acogedor",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "dibujo colorido",
+          "characters": 15,
+          "words": 2
+        },
+        {
+          "tag": "escena navideña divertida",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "idea de regalo navideño",
+          "characters": 23,
+          "words": 4
+        },
+        {
+          "tag": "ilustración festiva de fantasía",
+          "characters": 31,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "09_gingerbread_selfcare",
+      "language": "English",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "gingerbread cookie relaxing in hot cocoa",
+          "characters": 40,
+          "words": 6
+        },
+        {
+          "tag": "gingerbread spa day with cucumber eyes",
+          "characters": 38,
+          "words": 6
+        },
+        {
+          "tag": "red snowflake cup with hot chocolate",
+          "characters": 36,
+          "words": 6
+        },
+        {
+          "tag": "floating marshmallows and candy cane",
+          "characters": 36,
+          "words": 5
+        },
+        {
+          "tag": "cozy Christmas self care break",
+          "characters": 30,
+          "words": 5
+        },
+        {
+          "tag": "Christmas",
+          "characters": 9,
+          "words": 1
+        },
+        {
+          "tag": "cute holiday humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "chibi illustration",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "festive character art",
+          "characters": 21,
+          "words": 3
+        },
+        {
+          "tag": "cozy winter mood",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "colorful cartoon",
+          "characters": 16,
+          "words": 2
+        },
+        {
+          "tag": "playful Christmas scene",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "holiday gift idea",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "whimsical holiday artwork",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "09_gingerbread_selfcare",
+      "language": "Deutsch",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Lebkuchen entspannt in heißem Kakao",
+          "characters": 35,
+          "words": 5
+        },
+        {
+          "tag": "Lebkuchen Wellnesstag mit Gurkenscheiben",
+          "characters": 40,
+          "words": 4
+        },
+        {
+          "tag": "rote Schneeflockentasse mit Schokolade",
+          "characters": 38,
+          "words": 4
+        },
+        {
+          "tag": "schwimmende Marshmallows und Zuckerstange",
+          "characters": 41,
+          "words": 4
+        },
+        {
+          "tag": "gemütliche Weihnachtspause für sich selbst",
+          "characters": 42,
+          "words": 5
+        },
+        {
+          "tag": "Weihnachten",
+          "characters": 11,
+          "words": 1
+        },
+        {
+          "tag": "niedlicher Festtagshumor",
+          "characters": 24,
+          "words": 2
+        },
+        {
+          "tag": "Chibi Illustration",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "festliche Figurenkunst",
+          "characters": 22,
+          "words": 2
+        },
+        {
+          "tag": "gemütliche Winterstimmung",
+          "characters": 25,
+          "words": 2
+        },
+        {
+          "tag": "bunter Cartoon",
+          "characters": 14,
+          "words": 2
+        },
+        {
+          "tag": "verspielte Weihnachtsszene",
+          "characters": 26,
+          "words": 2
+        },
+        {
+          "tag": "weihnachtliche Geschenkidee",
+          "characters": 27,
+          "words": 2
+        },
+        {
+          "tag": "fantasievolle Weihnachtskunst",
+          "characters": 29,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "09_gingerbread_selfcare",
+      "language": "Français",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "biscuit en pain d’épices dans du cacao",
+          "characters": 38,
+          "words": 7
+        },
+        {
+          "tag": "biscuit au spa avec concombres sur les yeux",
+          "characters": 43,
+          "words": 8
+        },
+        {
+          "tag": "tasse rouge à flocons de chocolat chaud",
+          "characters": 39,
+          "words": 7
+        },
+        {
+          "tag": "guimauves flottantes et sucre d’orge",
+          "characters": 36,
+          "words": 5
+        },
+        {
+          "tag": "pause bien être douillette de Noël",
+          "characters": 34,
+          "words": 6
+        },
+        {
+          "tag": "Noël",
+          "characters": 4,
+          "words": 1
+        },
+        {
+          "tag": "humour festif adorable",
+          "characters": 22,
+          "words": 3
+        },
+        {
+          "tag": "illustration chibi",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "personnage de fête",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "ambiance hivernale douillette",
+          "characters": 29,
+          "words": 3
+        },
+        {
+          "tag": "dessin coloré",
+          "characters": 13,
+          "words": 2
+        },
+        {
+          "tag": "scène de Noël amusante",
+          "characters": 22,
+          "words": 4
+        },
+        {
+          "tag": "idée cadeau de Noël",
+          "characters": 19,
+          "words": 4
+        },
+        {
+          "tag": "illustration festive fantaisiste",
+          "characters": 32,
+          "words": 3
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "09_gingerbread_selfcare",
+      "language": "Español",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "galleta de jengibre relajada en cacao",
+          "characters": 37,
+          "words": 6
+        },
+        {
+          "tag": "galleta en spa con pepinos en los ojos",
+          "characters": 38,
+          "words": 8
+        },
+        {
+          "tag": "taza roja con copos y chocolate caliente",
+          "characters": 40,
+          "words": 7
+        },
+        {
+          "tag": "malvaviscos flotantes y bastón de caramelo",
+          "characters": 42,
+          "words": 6
+        },
+        {
+          "tag": "pausa navideña acogedora de autocuidado",
+          "characters": 39,
+          "words": 5
+        },
+        {
+          "tag": "Navidad",
+          "characters": 7,
+          "words": 1
+        },
+        {
+          "tag": "humor festivo adorable",
+          "characters": 22,
+          "words": 3
+        },
+        {
+          "tag": "ilustración chibi",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "personaje festivo",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "ambiente invernal acogedor",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "dibujo colorido",
+          "characters": 15,
+          "words": 2
+        },
+        {
+          "tag": "escena navideña divertida",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "idea de regalo navideño",
+          "characters": 23,
+          "words": 4
+        },
+        {
+          "tag": "ilustración festiva de fantasía",
+          "characters": 31,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "10_reindeer_light_tangle",
+      "language": "English",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "reindeer tangled in Christmas fairy lights",
+          "characters": 42,
+          "words": 6
+        },
+        {
+          "tag": "round reindeer with lights in its antlers",
+          "characters": 41,
+          "words": 7
+        },
+        {
+          "tag": "unplugged cord held between small hooves",
+          "characters": 40,
+          "words": 6
+        },
+        {
+          "tag": "red knitted snowflake sweater",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "festive decorating project gone wrong",
+          "characters": 37,
+          "words": 5
+        },
+        {
+          "tag": "Christmas",
+          "characters": 9,
+          "words": 1
+        },
+        {
+          "tag": "cute holiday humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "chibi illustration",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "festive character art",
+          "characters": 21,
+          "words": 3
+        },
+        {
+          "tag": "cozy winter mood",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "colorful cartoon",
+          "characters": 16,
+          "words": 2
+        },
+        {
+          "tag": "playful Christmas scene",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "holiday gift idea",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "whimsical holiday artwork",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "10_reindeer_light_tangle",
+      "language": "Deutsch",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Rentier verheddert sich in der Lichterkette",
+          "characters": 43,
+          "words": 6
+        },
+        {
+          "tag": "rundes Rentier mit Lichtern im Geweih",
+          "characters": 37,
+          "words": 6
+        },
+        {
+          "tag": "loser Stecker zwischen kleinen Hufen",
+          "characters": 36,
+          "words": 5
+        },
+        {
+          "tag": "roter Strickpullover mit Schneeflocke",
+          "characters": 37,
+          "words": 4
+        },
+        {
+          "tag": "weihnachtliches Dekoprojekt geht schief",
+          "characters": 39,
+          "words": 4
+        },
+        {
+          "tag": "Weihnachten",
+          "characters": 11,
+          "words": 1
+        },
+        {
+          "tag": "niedlicher Festtagshumor",
+          "characters": 24,
+          "words": 2
+        },
+        {
+          "tag": "Chibi Illustration",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "festliche Figurenkunst",
+          "characters": 22,
+          "words": 2
+        },
+        {
+          "tag": "gemütliche Winterstimmung",
+          "characters": 25,
+          "words": 2
+        },
+        {
+          "tag": "bunter Cartoon",
+          "characters": 14,
+          "words": 2
+        },
+        {
+          "tag": "verspielte Weihnachtsszene",
+          "characters": 26,
+          "words": 2
+        },
+        {
+          "tag": "weihnachtliche Geschenkidee",
+          "characters": 27,
+          "words": 2
+        },
+        {
+          "tag": "fantasievolle Weihnachtskunst",
+          "characters": 29,
+          "words": 2
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "10_reindeer_light_tangle",
+      "language": "Français",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "renne emmêlé dans une guirlande de Noël",
+          "characters": 39,
+          "words": 7
+        },
+        {
+          "tag": "renne rond avec lumières dans les bois",
+          "characters": 38,
+          "words": 7
+        },
+        {
+          "tag": "prise débranchée entre de petits sabots",
+          "characters": 39,
+          "words": 6
+        },
+        {
+          "tag": "pull rouge tricoté avec flocon",
+          "characters": 30,
+          "words": 5
+        },
+        {
+          "tag": "projet de décoration de Noël raté",
+          "characters": 33,
+          "words": 6
+        },
+        {
+          "tag": "Noël",
+          "characters": 4,
+          "words": 1
+        },
+        {
+          "tag": "humour festif adorable",
+          "characters": 22,
+          "words": 3
+        },
+        {
+          "tag": "illustration chibi",
+          "characters": 18,
+          "words": 2
+        },
+        {
+          "tag": "personnage de fête",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "ambiance hivernale douillette",
+          "characters": 29,
+          "words": 3
+        },
+        {
+          "tag": "dessin coloré",
+          "characters": 13,
+          "words": 2
+        },
+        {
+          "tag": "scène de Noël amusante",
+          "characters": 22,
+          "words": 4
+        },
+        {
+          "tag": "idée cadeau de Noël",
+          "characters": 19,
+          "words": 4
+        },
+        {
+          "tag": "illustration festive fantaisiste",
+          "characters": 32,
+          "words": 3
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "10_reindeer_light_tangle",
+      "language": "Español",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "reno enredado en luces de Navidad",
+          "characters": 33,
+          "words": 6
+        },
+        {
+          "tag": "reno redondo con luces en las astas",
+          "characters": 35,
+          "words": 7
+        },
+        {
+          "tag": "enchufe suelto entre pezuñas pequeñas",
+          "characters": 37,
+          "words": 5
+        },
+        {
+          "tag": "jersey rojo tejido con copo de nieve",
+          "characters": 36,
+          "words": 7
+        },
+        {
+          "tag": "proyecto de decoración navideña fallido",
+          "characters": 39,
+          "words": 5
+        },
+        {
+          "tag": "Navidad",
+          "characters": 7,
+          "words": 1
+        },
+        {
+          "tag": "humor festivo adorable",
+          "characters": 22,
+          "words": 3
+        },
+        {
+          "tag": "ilustración chibi",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "personaje festivo",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "ambiente invernal acogedor",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "dibujo colorido",
+          "characters": 15,
+          "words": 2
+        },
+        {
+          "tag": "escena navideña divertida",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "idea de regalo navideño",
+          "characters": 23,
+          "words": 4
+        },
+        {
+          "tag": "ilustración festiva de fantasía",
+          "characters": 31,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    }
+  ]
+}

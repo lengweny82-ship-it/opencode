@@ -1,0 +1,159 @@
+{
+  "rights": "01-05 unofficial Valorant fan art, no commercial authorization guaranteed; 06-10 original generic characters, not legal clearance",
+  "illustrations": [
+    {
+      "design": "01_viper_social_battery",
+      "native_dimensions": [
+        1408,
+        768
+      ],
+      "native_sha256": "683df44a7da1cb3d19ebb85752b7c0f54ba529f27ca074c0f7d9964316b5c11b",
+      "native": "sources/native/01_viper_social_battery.png",
+      "selected-input": "sources/selected-input/01_viper_social_battery.png",
+      "selected-input_sha256": "8a83894bec66871a365f68f3399563ee41d2072671342ad589748796455424e5",
+      "clean-artwork": "sources/clean-artwork/01_viper_social_battery.png",
+      "clean-artwork_sha256": "74ffc452dd732d3d95d6d60f1417aefa2492c550538802ef9057305378f5461f",
+      "composition": "sources/composition/01_viper_social_battery.png",
+      "composition_sha256": "e2060e7584754f1fd80892e0f9bbe32499c644ba2a87bb6a235484c64c312130"
+    },
+    {
+      "design": "02_phoenix_burnt_toast",
+      "native_dimensions": [
+        1408,
+        768
+      ],
+      "native_sha256": "7108e4a8236287f0b1b008b38d73ca5e6d93973a095d3fb56f989dc78fd9e42f",
+      "native": "sources/native/02_phoenix_burnt_toast.png",
+      "selected-input": "sources/selected-input/02_phoenix_burnt_toast.png",
+      "selected-input_sha256": "e54ed2d32473548bbeccf1239ebdd83ff437a89438ef5ba9c21662137995a75d",
+      "clean-artwork": "sources/clean-artwork/02_phoenix_burnt_toast.png",
+      "clean-artwork_sha256": "28830cf1ec3181c4c0066f7eb389cccb1630824408da8f310ab13b85dd55930a",
+      "composition": "sources/composition/02_phoenix_burnt_toast.png",
+      "composition_sha256": "f449a77bb709a84892146abd1fba76f42e4ab9cc2843aa9f5649db8b7409fd33"
+    },
+    {
+      "design": "03_sova_gift_scan",
+      "native_dimensions": [
+        1408,
+        768
+      ],
+      "native_sha256": "fc114db4e814f5116b8bfe6c8bfee69d90d93d9e606ef4f3060d7db898544d12",
+      "native": "sources/native/03_sova_gift_scan.png",
+      "selected-input": "sources/selected-input/03_sova_gift_scan.png",
+      "selected-input_sha256": "dd2096de0203f095cc89f2c3368ecfd35885f8aa7fe1dcd5d4f4c934deba5e16",
+      "clean-artwork": "sources/clean-artwork/03_sova_gift_scan.png",
+      "clean-artwork_sha256": "3ac9775531041db14c6a546655975b0624e807831d6db713092d71cc2f726a27",
+      "composition": "sources/composition/03_sova_gift_scan.png",
+      "composition_sha256": "12d2e25da2178afeb115f29f8f0ea8a60fba1e8a1550bafcf39ef00fdd847e97"
+    },
+    {
+      "design": "04_reyna_last_cookie",
+      "native_dimensions": [
+        1408,
+        768
+      ],
+      "native_sha256": "e901ab85d9b5481c682042644e63910b77022b455a908735f0a9c9bb5b8c8c95",
+      "native": "sources/native/04_reyna_last_cookie.png",
+      "selected-input": "sources/selected-input/04_reyna_last_cookie.png",
+      "selected-input_sha256": "5b7ec1ec69feea27ac858d648e6af4f6474b54b64b4d5ee76663be3f1080d7e0",
+      "clean-artwork": "sources/clean-artwork/04_reyna_last_cookie.png",
+      "clean-artwork_sha256": "e0d154eaff6b0926262af4a388865ba7f04e8912045e2efbdeb5fff1e7366c16",
+      "composition": "sources/composition/04_reyna_last_cookie.png",
+      "composition_sha256": "399382232a7e523aca92d268522086f9b201b6035697f25691c6a0ddc10d72ee"
+    },
+    {
+      "design": "05_breach_tiny_bow",
+      "native_dimensions": [
+        1408,
+        768
+      ],
+      "native_sha256": "d8155c79538835ca41d3fee68a6d76233243e45ef8de039ff3d03e89f4d3abf6",
+      "native": "sources/native/05_breach_tiny_bow.png",
+      "selected-input": "sources/selected-input/05_breach_tiny_bow.png",
+      "selected-input_sha256": "b61be2e3fb0d2e7133e04c84c9861722cf78979f2b1834956ee88b7fc0da9361",
+      "clean-artwork": "sources/clean-artwork/05_breach_tiny_bow.png",
+      "clean-artwork_sha256": "f354c4fe61c37a9a30c1d5af65dc185990fdebd5d551f9791d9342fe6c2896e2",
+      "composition": "sources/composition/05_breach_tiny_bow.png",
+      "composition_sha256": "e3a462b97905bd86648f953362370aa515ead829d1aa7a202e6e68593e3bf572"
+    },
+    {
+      "design": "06_goose_ribbon_security",
+      "native_dimensions": [
+        1408,
+        768
+      ],
+      "native_sha256": "35f0b37a2737dce2c65733823b1590b864e189470c2db5ca1d9f200972ebc58d",
+      "native": "sources/native/06_goose_ribbon_security.png",
+      "selected-input": "sources/selected-input/06_goose_ribbon_security.png",
+      "selected-input_sha256": "e8c572785a419ae7f16840c02c163ad142321da2a5e50e8e0ac4ae23e4c2f84e",
+      "clean-artwork": "sources/clean-artwork/06_goose_ribbon_security.png",
+      "clean-artwork_sha256": "39f32e901f9846f17514b5834bd3bf6cab4279bbafc7494d3da37410ae9990ed",
+      "composition": "sources/composition/06_goose_ribbon_security.png",
+      "composition_sha256": "f722718ba773e6a8884483dc7c39f623e53b70d3bf36e5b4f4dc32a0462a9e69"
+    },
+    {
+      "design": "07_cat_ornament_inspector",
+      "native_dimensions": [
+        1408,
+        768
+      ],
+      "native_sha256": "23e31e3a71bc822c236417184eca8bb3ea0d30e686272c153738ef5db74e6bcf",
+      "native": "sources/native/07_cat_ornament_inspector.png",
+      "selected-input": "sources/selected-input/07_cat_ornament_inspector.png",
+      "selected-input_sha256": "8c1f816209868e6b9f581630b1ff5d5362b49ea6c98306f13a7981776451fb42",
+      "clean-artwork": "sources/clean-artwork/07_cat_ornament_inspector.png",
+      "clean-artwork_sha256": "5ee081e8c2c08ea217cfc6d7400bcd1c132bece8e3e4c242241a8e251e195aea",
+      "composition": "sources/composition/07_cat_ornament_inspector.png",
+      "composition_sha256": "dd1a2e43cbc7432e113f4f45fec4f7d63507699230e8b1463de5e95f88c3db09"
+    },
+    {
+      "design": "08_santa_loading_coffee",
+      "native_dimensions": [
+        1408,
+        768
+      ],
+      "native_sha256": "16c3bb4b3c893d70513330b08453f50dd094af317c51af153c25fdb3b6f03e96",
+      "native": "sources/native/08_santa_loading_coffee.png",
+      "selected-input": "sources/selected-input/08_santa_loading_coffee.png",
+      "selected-input_sha256": "614ee4de2e0d15854e3c4bea1493059d6b31d23808b00e64ac788ca47efe5036",
+      "clean-artwork": "sources/clean-artwork/08_santa_loading_coffee.png",
+      "clean-artwork_sha256": "b27df0b106efd122eb56450e428a478240289c7ad387f1460c035caa8c92e7f5",
+      "composition": "sources/composition/08_santa_loading_coffee.png",
+      "composition_sha256": "467cc74abf2f33d3333f8e7cd4919d94817947f47095258e91ff88ca3c7ad6ed"
+    },
+    {
+      "design": "09_gingerbread_selfcare",
+      "native_dimensions": [
+        1408,
+        768
+      ],
+      "native_sha256": "f2f5acbd52a76377a0ac78daee4b7c04c3a1e573c4eb5843659c338b06710336",
+      "native": "sources/native/09_gingerbread_selfcare.png",
+      "selected-input": "sources/selected-input/09_gingerbread_selfcare.png",
+      "selected-input_sha256": "1a41d7532dfa70accdfa39abee3169707053e014338a155c4782390566764975",
+      "clean-artwork": "sources/clean-artwork/09_gingerbread_selfcare.png",
+      "clean-artwork_sha256": "993a1d6ea067e622529f549d9c32f009f3defb82572f8136ec55084cbf1849d4",
+      "composition": "sources/composition/09_gingerbread_selfcare.png",
+      "composition_sha256": "11eb235d093ef044b94a83338d4c93af2baebd2c2be8c9f1d26e6d1cbc7163a4"
+    },
+    {
+      "design": "10_reindeer_light_tangle",
+      "native_dimensions": [
+        1408,
+        768
+      ],
+      "native_sha256": "b0b5a4662d12895cfa6a04d74842080fc5bcc3a48ee58f2ab7f5d78caccc8b03",
+      "native": "sources/native/10_reindeer_light_tangle.png",
+      "selected-input": "sources/selected-input/10_reindeer_light_tangle.png",
+      "selected-input_sha256": "4359b97ab961b5dce41b2db9a31b674f0a5bdcd6281ac86c751d9fde8b75236f",
+      "clean-artwork": "sources/clean-artwork/10_reindeer_light_tangle.png",
+      "clean-artwork_sha256": "30301414cad233fe291fcca0a58cb2a0847418b835ea7f321cc51f788f67e3cf",
+      "composition": "sources/composition/10_reindeer_light_tangle.png",
+      "composition_sha256": "df8ba598b9ad95f5a3a40e0c31bbaab2001529fc25dced36a0ab139d820e11bd"
+    }
+  ],
+  "lettering": "none in final design PNGs",
+  "shop_tag": "elmestka",
+  "shop_name_printed_in_art": false,
+  "shop_tag_in_all_languages": true
+}

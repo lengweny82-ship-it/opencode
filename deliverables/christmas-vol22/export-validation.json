@@ -1,0 +1,212 @@
+[
+  {
+    "file": "01_viper_social_battery_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      1088,
+      253,
+      5911,
+      6747
+    ],
+    "transparent_pixels": 29995722,
+    "partial_alpha_pixels": 858554,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "02_phoenix_burnt_toast_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      1045,
+      253,
+      5955,
+      6747
+    ],
+    "transparent_pixels": 34876214,
+    "partial_alpha_pixels": 956782,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "03_sova_gift_scan_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      253,
+      455,
+      6747,
+      6544
+    ],
+    "transparent_pixels": 26632107,
+    "partial_alpha_pixels": 983046,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "04_reyna_last_cookie_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      893,
+      253,
+      6106,
+      6747
+    ],
+    "transparent_pixels": 30163854,
+    "partial_alpha_pixels": 1097770,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "05_breach_tiny_bow_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      253,
+      1726,
+      6747,
+      5273
+    ],
+    "transparent_pixels": 35566215,
+    "partial_alpha_pixels": 279460,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "06_goose_ribbon_security_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      955,
+      253,
+      6045,
+      6747
+    ],
+    "transparent_pixels": 28694875,
+    "partial_alpha_pixels": 974731,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "07_cat_ornament_inspector_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      253,
+      1089,
+      6747,
+      5911
+    ],
+    "transparent_pixels": 33500236,
+    "partial_alpha_pixels": 629572,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "08_santa_loading_coffee_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      276,
+      253,
+      6724,
+      6747
+    ],
+    "transparent_pixels": 19594112,
+    "partial_alpha_pixels": 1063162,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "09_gingerbread_selfcare_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      253,
+      598,
+      6747,
+      6401
+    ],
+    "transparent_pixels": 24054341,
+    "partial_alpha_pixels": 690353,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "10_reindeer_light_tangle_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      903,
+      253,
+      6096,
+      6747
+    ],
+    "transparent_pixels": 26857267,
+    "partial_alpha_pixels": 1570068,
+    "corner_alpha_zero": true
+  }
+]

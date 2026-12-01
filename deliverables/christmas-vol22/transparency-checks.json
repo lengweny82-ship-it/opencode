@@ -1,0 +1,191 @@
+[
+  {
+    "file": "01_viper_social_battery.png",
+    "source_dimensions": [
+      704,
+      768
+    ],
+    "crop_box": [
+      171,
+      50,
+      679,
+      734
+    ],
+    "background_method": "edge-connected neutral white and gray, with selected enclosed gaps; intentional whites retained",
+    "background_components": [
+      44,
+      45
+    ],
+    "internal_pixels_removed": 1004,
+    "floor_tint_pixels_removed": 0
+  },
+  {
+    "file": "02_phoenix_burnt_toast.png",
+    "source_dimensions": [
+      1408,
+      768
+    ],
+    "crop_box": [
+      413,
+      35,
+      946,
+      740
+    ],
+    "background_method": "edge-connected neutral white and gray, with selected enclosed gaps; intentional whites retained",
+    "background_components": [],
+    "internal_pixels_removed": 0,
+    "floor_tint_pixels_removed": 0
+  },
+  {
+    "file": "03_sova_gift_scan.png",
+    "source_dimensions": [
+      1408,
+      768
+    ],
+    "crop_box": [
+      348,
+      50,
+      1069,
+      726
+    ],
+    "background_method": "edge-connected neutral white and gray, with selected enclosed gaps; intentional whites retained",
+    "background_components": [],
+    "internal_pixels_removed": 0,
+    "floor_tint_pixels_removed": 0
+  },
+  {
+    "file": "04_reyna_last_cookie.png",
+    "source_dimensions": [
+      1408,
+      768
+    ],
+    "crop_box": [
+      413,
+      25,
+      995,
+      750
+    ],
+    "background_method": "edge-connected neutral white and gray, with selected enclosed gaps; intentional whites retained",
+    "background_components": [
+      38
+    ],
+    "internal_pixels_removed": 995,
+    "floor_tint_pixels_removed": 0
+  },
+  {
+    "file": "05_breach_tiny_bow.png",
+    "source_dimensions": [
+      1408,
+      768
+    ],
+    "crop_box": [
+      61,
+      29,
+      1350,
+      733
+    ],
+    "background_method": "edge-connected neutral white and gray, with selected enclosed gaps; intentional whites retained",
+    "background_components": [],
+    "internal_pixels_removed": 0,
+    "floor_tint_pixels_removed": 0
+  },
+  {
+    "file": "06_goose_ribbon_security.png",
+    "source_dimensions": [
+      1408,
+      768
+    ],
+    "crop_box": [
+      434,
+      39,
+      974,
+      728
+    ],
+    "background_method": "edge-connected neutral white and gray, with selected enclosed gaps; intentional whites retained",
+    "background_components": [
+      479,
+      722
+    ],
+    "internal_pixels_removed": 6157,
+    "floor_tint_pixels_removed": 0
+  },
+  {
+    "file": "07_cat_ornament_inspector.png",
+    "source_dimensions": [
+      1408,
+      768
+    ],
+    "crop_box": [
+      286,
+      45,
+      1214,
+      734
+    ],
+    "background_method": "edge-connected neutral white and gray, with selected enclosed gaps; intentional whites retained",
+    "background_components": [],
+    "internal_pixels_removed": 0,
+    "floor_tint_pixels_removed": 0
+  },
+  {
+    "file": "08_santa_loading_coffee.png",
+    "source_dimensions": [
+      1408,
+      768
+    ],
+    "crop_box": [
+      358,
+      37,
+      1051,
+      735
+    ],
+    "background_method": "edge-connected neutral white and gray, with selected enclosed gaps; intentional whites retained",
+    "background_components": [
+      60
+    ],
+    "internal_pixels_removed": 407,
+    "floor_tint_pixels_removed": 0
+  },
+  {
+    "file": "09_gingerbread_selfcare.png",
+    "source_dimensions": [
+      1408,
+      768
+    ],
+    "crop_box": [
+      350,
+      62,
+      1092,
+      725
+    ],
+    "background_method": "edge-connected neutral white and gray, with selected enclosed gaps; intentional whites retained",
+    "background_components": [
+      19
+    ],
+    "internal_pixels_removed": 4900,
+    "floor_tint_pixels_removed": 0
+  },
+  {
+    "file": "10_reindeer_light_tangle.png",
+    "source_dimensions": [
+      1408,
+      768
+    ],
+    "crop_box": [
+      428,
+      41,
+      983,
+      735
+    ],
+    "background_method": "edge-connected neutral white and gray, with selected enclosed gaps; intentional whites retained",
+    "background_components": [
+      3,
+      7,
+      8,
+      11,
+      16,
+      24
+    ],
+    "internal_pixels_removed": 16787,
+    "floor_tint_pixels_removed": 0
+  }
+]
