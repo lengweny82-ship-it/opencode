@@ -1,0 +1,212 @@
+[
+  {
+    "file": "01_jett_wrapping_wind_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      674,
+      253,
+      6325,
+      6747
+    ],
+    "transparent_pixels": 27314472,
+    "partial_alpha_pixels": 1447374,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "02_sage_snow_angel_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      253,
+      1170,
+      6747,
+      5829
+    ],
+    "transparent_pixels": 25352571,
+    "partial_alpha_pixels": 403208,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "03_omen_wreath_hiding_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      526,
+      253,
+      6474,
+      6747
+    ],
+    "transparent_pixels": 20733099,
+    "partial_alpha_pixels": 1042612,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "04_killjoy_candy_train_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      253,
+      1798,
+      6747,
+      5202
+    ],
+    "transparent_pixels": 41565216,
+    "partial_alpha_pixels": 550480,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "05_raze_christmas_cracker_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      1219,
+      253,
+      5780,
+      6747
+    ],
+    "transparent_pixels": 35987014,
+    "partial_alpha_pixels": 1144622,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "06_brimstone_sled_instructions_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      253,
+      1727,
+      6747,
+      5272
+    ],
+    "transparent_pixels": 40191954,
+    "partial_alpha_pixels": 446198,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "07_neon_skating_penguin_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      253,
+      495,
+      6747,
+      6504
+    ],
+    "transparent_pixels": 30545774,
+    "partial_alpha_pixels": 791223,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "08_cypher_cookie_footprints_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      253,
+      715,
+      6747,
+      6285
+    ],
+    "transparent_pixels": 33553848,
+    "partial_alpha_pixels": 779504,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "09_chamber_perfect_baubles_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      253,
+      323,
+      6747,
+      6677
+    ],
+    "transparent_pixels": 27197822,
+    "partial_alpha_pixels": 1181100,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "10_gekko_wingman_gingerbread_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      253,
+      1421,
+      6747,
+      5578
+    ],
+    "transparent_pixels": 34087666,
+    "partial_alpha_pixels": 573659,
+    "corner_alpha_zero": true
+  }
+]

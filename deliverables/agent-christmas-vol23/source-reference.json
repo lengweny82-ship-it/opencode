@@ -1,0 +1,159 @@
+{
+  "rights": "Unofficial Valorant fan art; no commercial authorization guaranteed",
+  "illustrations": [
+    {
+      "design": "01_jett_wrapping_wind",
+      "native_dimensions": [
+        1408,
+        768
+      ],
+      "native_sha256": "95598bc41866e4590c7651bb71ceb45d14a5c65316c033373adeaaf21e47cb90",
+      "native": "sources/native/01_jett_wrapping_wind.png",
+      "selected-input": "sources/selected-input/01_jett_wrapping_wind.png",
+      "selected-input_sha256": "6faa5421c592612f6f21e81ec90cf41583b437eb0d10809e5eb3c3c693588073",
+      "clean-artwork": "sources/clean-artwork/01_jett_wrapping_wind.png",
+      "clean-artwork_sha256": "281950b0a04c461fb5048ad4b4656060a0ab3c7f210541c69f9669abf8f43a01",
+      "composition": "sources/composition/01_jett_wrapping_wind.png",
+      "composition_sha256": "b02fbd2f8cc1c01ed525b2bc739c7f96fa69008e920bf228c5b448bbbfa2dc27"
+    },
+    {
+      "design": "02_sage_snow_angel",
+      "native_dimensions": [
+        1408,
+        768
+      ],
+      "native_sha256": "fd8c82ad61634ade13bb70a085dd641ad59cd2e270e333d554a0eaaaf37f79ec",
+      "native": "sources/native/02_sage_snow_angel.png",
+      "selected-input": "sources/selected-input/02_sage_snow_angel.png",
+      "selected-input_sha256": "c99a378f64dee1fc0566c81254966dbceccc85f6fb9b44fb74373033842fa018",
+      "clean-artwork": "sources/clean-artwork/02_sage_snow_angel.png",
+      "clean-artwork_sha256": "3751dc4d727884311e9b5372a17d8b176217d9077b206f2a6d6442b7c5f564bb",
+      "composition": "sources/composition/02_sage_snow_angel.png",
+      "composition_sha256": "afa63dcf8076660fcc492bdc7ea67c6630051df8640e125dd35320b8c2045ba1"
+    },
+    {
+      "design": "03_omen_wreath_hiding",
+      "native_dimensions": [
+        1408,
+        768
+      ],
+      "native_sha256": "783b2cb497d28051a5292a54c49037cc99b35a8f54f4e471975382eff48328a0",
+      "native": "sources/native/03_omen_wreath_hiding.png",
+      "selected-input": "sources/selected-input/03_omen_wreath_hiding.png",
+      "selected-input_sha256": "d4bc70ddf3f17eb7384d266aed98cd713cd4eb5be82bb6162cb5b26adec1e5a0",
+      "clean-artwork": "sources/clean-artwork/03_omen_wreath_hiding.png",
+      "clean-artwork_sha256": "9599353ac6e0458caec4cc514aa666c5e4fe392de113aa4918bc85b42ece678f",
+      "composition": "sources/composition/03_omen_wreath_hiding.png",
+      "composition_sha256": "bf8bdde1893f00fe7f5405bce66b491909b89cadee080a173ca8c5c829fe6136"
+    },
+    {
+      "design": "04_killjoy_candy_train",
+      "native_dimensions": [
+        1408,
+        768
+      ],
+      "native_sha256": "af9d10b9e7f240346d7765461dfe3163018f9f85328440c99fbb0440483ee912",
+      "native": "sources/native/04_killjoy_candy_train.png",
+      "selected-input": "sources/selected-input/04_killjoy_candy_train.png",
+      "selected-input_sha256": "e952c2c2bc27e86188d0e1bc40093ef41bfb125f7a883cd56af35c9a2c2aef10",
+      "clean-artwork": "sources/clean-artwork/04_killjoy_candy_train.png",
+      "clean-artwork_sha256": "d26ea33b7dc6de6fee7ca0577810690818a2b4fa558e4f4029ef44e87c6fe95c",
+      "composition": "sources/composition/04_killjoy_candy_train.png",
+      "composition_sha256": "1d877e84011718978557ba97a23ec9bfa27a5fd606d68726907e6fdc02a2b463"
+    },
+    {
+      "design": "05_raze_christmas_cracker",
+      "native_dimensions": [
+        1408,
+        768
+      ],
+      "native_sha256": "904ceadc07cd8a1e0a1ba8cb1cbdf835e34a9a7e64afc2ccd1c6908f6809bb93",
+      "native": "sources/native/05_raze_christmas_cracker.png",
+      "selected-input": "sources/selected-input/05_raze_christmas_cracker.png",
+      "selected-input_sha256": "f8a0ef1cde87835ba038fa3914f955a4f342bcf7f9d957066ed656461bc620f7",
+      "clean-artwork": "sources/clean-artwork/05_raze_christmas_cracker.png",
+      "clean-artwork_sha256": "07f2a474971335427a68f1c4f5f5c8d528aa5a6104f3dbed03ad65f7ae76c0a9",
+      "composition": "sources/composition/05_raze_christmas_cracker.png",
+      "composition_sha256": "d0acad3f990c4dce2f1dde4d23bd33c75b6ebca963eaec6c7c1030a6ff8dd0d8"
+    },
+    {
+      "design": "06_brimstone_sled_instructions",
+      "native_dimensions": [
+        1408,
+        768
+      ],
+      "native_sha256": "7a627781e61466bffe177b32f84787c730d43f3dea9b0ad07c7440e0c8e860f3",
+      "native": "sources/native/06_brimstone_sled_instructions.png",
+      "selected-input": "sources/selected-input/06_brimstone_sled_instructions.png",
+      "selected-input_sha256": "054db18d65b47cdc5e1efe944930a8ffc53006dcf5a9c07cf85fe602a0d7e1f2",
+      "clean-artwork": "sources/clean-artwork/06_brimstone_sled_instructions.png",
+      "clean-artwork_sha256": "1e6140af069d6727cdcc4adb5a757c0b9e39326cada47bb486a2c82737cf315c",
+      "composition": "sources/composition/06_brimstone_sled_instructions.png",
+      "composition_sha256": "4c80fa1db8d47c3eeaca259cbe3defd9e2c5004a7c367ab42dd1e092638c357f"
+    },
+    {
+      "design": "07_neon_skating_penguin",
+      "native_dimensions": [
+        1408,
+        768
+      ],
+      "native_sha256": "fccab4a2c73277ddb8a89e3e5fa632b1b9b591c4a6f7c482677a9de1b66a65b0",
+      "native": "sources/native/07_neon_skating_penguin.png",
+      "selected-input": "sources/selected-input/07_neon_skating_penguin.png",
+      "selected-input_sha256": "2185c8eefa6e183f7448c7d12f4a3dced075ce5a863a0a29dc2c598781ba2818",
+      "clean-artwork": "sources/clean-artwork/07_neon_skating_penguin.png",
+      "clean-artwork_sha256": "54c3075c3829c61733ade110b14fcdcf3988a10ed71b57e511a05222f7eec5e7",
+      "composition": "sources/composition/07_neon_skating_penguin.png",
+      "composition_sha256": "8788e2cf6102c9fad429f82b95550b25e36a0ebdbf87b56db9550876ca83fd51"
+    },
+    {
+      "design": "08_cypher_cookie_footprints",
+      "native_dimensions": [
+        1408,
+        768
+      ],
+      "native_sha256": "4a138fc10c7de41c1c3d4d878de1edb5cd370bfb39e1fe0e478dc1cd3bd5a629",
+      "native": "sources/native/08_cypher_cookie_footprints.png",
+      "selected-input": "sources/selected-input/08_cypher_cookie_footprints.png",
+      "selected-input_sha256": "2d81d339a9baa0263914c200583f588e3544f0722b93584fa686a7f988905fb4",
+      "clean-artwork": "sources/clean-artwork/08_cypher_cookie_footprints.png",
+      "clean-artwork_sha256": "6da81a43c209de2f9c2501ce2e3e6ef4a8a98599c3eb696034ea0e96afdac7d7",
+      "composition": "sources/composition/08_cypher_cookie_footprints.png",
+      "composition_sha256": "1870ef21a96c2d1be1e064a494283faef8011bd18784cee4f519f19570340688"
+    },
+    {
+      "design": "09_chamber_perfect_baubles",
+      "native_dimensions": [
+        1408,
+        768
+      ],
+      "native_sha256": "b834c2e3189d98de9880ab36e7de27bac2290130c6c5b4326a48fa40fb11443c",
+      "native": "sources/native/09_chamber_perfect_baubles.png",
+      "selected-input": "sources/selected-input/09_chamber_perfect_baubles.png",
+      "selected-input_sha256": "3c75427fad02fa4c3e461f0adbb8055c0543ac88a14e2a458686b0837758a7a3",
+      "clean-artwork": "sources/clean-artwork/09_chamber_perfect_baubles.png",
+      "clean-artwork_sha256": "d9f7f4429d7863924f79c6ea327823de288b4187788486092b0d83a7d4583bdb",
+      "composition": "sources/composition/09_chamber_perfect_baubles.png",
+      "composition_sha256": "ca116e535b45d4b5157dd3ffc0194bfc9ecf2ed0efa87f4a3aab560d9bb2d9e3"
+    },
+    {
+      "design": "10_gekko_wingman_gingerbread",
+      "native_dimensions": [
+        1408,
+        768
+      ],
+      "native_sha256": "b84808ef66a8b3eb40f4f6382b5caa6cf7c139c506834a35909ff1ea697fdeaa",
+      "native": "sources/native/10_gekko_wingman_gingerbread.png",
+      "selected-input": "sources/selected-input/10_gekko_wingman_gingerbread.png",
+      "selected-input_sha256": "f104b0d05a45a8d154f62dffd4a5beec195ede871767ba95a8860c60f5cbde43",
+      "clean-artwork": "sources/clean-artwork/10_gekko_wingman_gingerbread.png",
+      "clean-artwork_sha256": "c9717c7a3cce1c05b3ff476502b4c53e7a55c52dee246ed1ce08d85c036a8924",
+      "composition": "sources/composition/10_gekko_wingman_gingerbread.png",
+      "composition_sha256": "235396a4a744dba6ef90591855a5e79b53c8cf5bd6aeca1bb5cdeb91e132e979"
+    }
+  ],
+  "lettering": "none in final design PNGs",
+  "shop_tag": "elmestka",
+  "shop_name_printed_in_art": false,
+  "shop_tag_in_all_languages": true
+}
