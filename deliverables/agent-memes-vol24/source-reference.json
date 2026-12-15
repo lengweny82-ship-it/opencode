@@ -1,0 +1,159 @@
+{
+  "rights": "Unofficial Valorant fan art; no commercial authorization guaranteed",
+  "illustrations": [
+    {
+      "design": "01_jett_noodle_wind",
+      "native_dimensions": [
+        1408,
+        768
+      ],
+      "native_sha256": "c486c5d66cfe9ab8e631e189b3b61e12b707ae6c53bd135f5c887736aabc8c34",
+      "native": "sources/native/01_jett_noodle_wind.png",
+      "selected-input": "sources/selected-input/01_jett_noodle_wind.png",
+      "selected-input_sha256": "9941e820750e879c400f4019094db4542f13b5ed4f6b1169037ca14e5c2ae5f1",
+      "clean-artwork": "sources/clean-artwork/01_jett_noodle_wind.png",
+      "clean-artwork_sha256": "768328a46701940c16d724c80731268ce091bdf401ffc42b6cde749b4b65abfa",
+      "composition": "sources/composition/01_jett_noodle_wind.png",
+      "composition_sha256": "4396a88a5e8eb86411951ea5fe8b5625f9a5535c19609aa44e6022fd0175783c"
+    },
+    {
+      "design": "02_omen_fitted_sheet",
+      "native_dimensions": [
+        1408,
+        768
+      ],
+      "native_sha256": "6bcff41e858c39df1923a24fe933c7be7a3f8359b752a300a75c7fe0fd6e51c5",
+      "native": "sources/native/02_omen_fitted_sheet.png",
+      "selected-input": "sources/selected-input/02_omen_fitted_sheet.png",
+      "selected-input_sha256": "484ef06baf7cc2051777b39df8cd4f8ca5a925d6aa0249dd57278bbae9bee53b",
+      "clean-artwork": "sources/clean-artwork/02_omen_fitted_sheet.png",
+      "clean-artwork_sha256": "8741772ccf07bfaa83803f9807c967e688b6a20b5f42343b6f28946eb766bff3",
+      "composition": "sources/composition/02_omen_fitted_sheet.png",
+      "composition_sha256": "022a85cddd1f6e53b53a57c795802ca67d2171db8bb528138f952a391c95b630"
+    },
+    {
+      "design": "03_sova_drone_selfie",
+      "native_dimensions": [
+        1408,
+        768
+      ],
+      "native_sha256": "a68bb720f222e4e0b7b0ee9963189e684059bbf5b04a0c3bbde0adbffdccf55d",
+      "native": "sources/native/03_sova_drone_selfie.png",
+      "selected-input": "sources/selected-input/03_sova_drone_selfie.png",
+      "selected-input_sha256": "22246ec41f18c0a6f8e40a5cd1b36c099c98d99997706dfca12a2c47c282d1e5",
+      "clean-artwork": "sources/clean-artwork/03_sova_drone_selfie.png",
+      "clean-artwork_sha256": "627629fc7f5d6b27d940c64bfe5854e159bfbac2ab79c6202253d3de71b65510",
+      "composition": "sources/composition/03_sova_drone_selfie.png",
+      "composition_sha256": "1db3b2e9bba52c779eac275e7a560e09c350fcb96d8ad9b21f2991b1a80c1b21"
+    },
+    {
+      "design": "04_raze_paint_mishap",
+      "native_dimensions": [
+        1408,
+        768
+      ],
+      "native_sha256": "bdd9373aeeae299bdada4ebd7d9beefe5318c9abc500e77b5f93de5bab358c08",
+      "native": "sources/native/04_raze_paint_mishap.png",
+      "selected-input": "sources/selected-input/04_raze_paint_mishap.png",
+      "selected-input_sha256": "352e986adf02eb0ea13407fc76323cff8c42af878eef07c616b2bb28182e482b",
+      "clean-artwork": "sources/clean-artwork/04_raze_paint_mishap.png",
+      "clean-artwork_sha256": "552eabb6b8867b6484969a63c79a3b4fe937764e2823f2a2b46fa54a99d2ab77",
+      "composition": "sources/composition/04_raze_paint_mishap.png",
+      "composition_sha256": "e48338420060b2ab547562685574e5cf2cfc85483a4c74425cd77bfaea4c5a3b"
+    },
+    {
+      "design": "05_killjoy_cable_knot",
+      "native_dimensions": [
+        1408,
+        768
+      ],
+      "native_sha256": "3d5106f4a32613ca71a21b0dd6dddc66e7a175c95bcd53175bf7e93a53f08f41",
+      "native": "sources/native/05_killjoy_cable_knot.png",
+      "selected-input": "sources/selected-input/05_killjoy_cable_knot.png",
+      "selected-input_sha256": "19793829ee20f4c91e956621dfd8cb478d3f4b0b4b8cc23eab2959aafdf13a48",
+      "clean-artwork": "sources/clean-artwork/05_killjoy_cable_knot.png",
+      "clean-artwork_sha256": "9f83859cbf23b875b48771c91b321dd2a10b5f425f18bdbbcfe17d0b3347e92c",
+      "composition": "sources/composition/05_killjoy_cable_knot.png",
+      "composition_sha256": "6970eaee46a3e6bcabc677c3b5ff3a720f459756610620eb0f45371bbab0646f"
+    },
+    {
+      "design": "06_breach_tiny_teacup",
+      "native_dimensions": [
+        1408,
+        768
+      ],
+      "native_sha256": "811f188f07d6d4c7e9ffd630104bf3e01b2124addc570d96707e531b54014f92",
+      "native": "sources/native/06_breach_tiny_teacup.png",
+      "selected-input": "sources/selected-input/06_breach_tiny_teacup.png",
+      "selected-input_sha256": "dcd5c9bcf122f94551168ae21e3ac03b54028fc8e43563e493af4af595d90572",
+      "clean-artwork": "sources/clean-artwork/06_breach_tiny_teacup.png",
+      "clean-artwork_sha256": "d07cd8769015e617383342c7ef6c15257ad7bf0b100da3e3c71123f02a36674d",
+      "composition": "sources/composition/06_breach_tiny_teacup.png",
+      "composition_sha256": "e7a424412a7b03b8b7c942b7d0db324d89478a9428281fddbfbd71423a132793"
+    },
+    {
+      "design": "07_chamber_vending_machine",
+      "native_dimensions": [
+        1408,
+        768
+      ],
+      "native_sha256": "6587a427f5f713ede3300c146d2a94a6d36a2934012331c395fe5909d815401c",
+      "native": "sources/native/07_chamber_vending_machine.png",
+      "selected-input": "sources/selected-input/07_chamber_vending_machine.png",
+      "selected-input_sha256": "d650a63699a15dec1ef8a6ac392fe1cd3b4a5951238763be5d6055a7c0011d54",
+      "clean-artwork": "sources/clean-artwork/07_chamber_vending_machine.png",
+      "clean-artwork_sha256": "40fc222c10ebce44b85bed56d9951a678c2a504bf51e869e9480a0559775b794",
+      "composition": "sources/composition/07_chamber_vending_machine.png",
+      "composition_sha256": "cd3ea8ce1aef253e920f11fbf6ff92c8797af5e79a2bd19ac9cc1d73700a678f"
+    },
+    {
+      "design": "08_neon_shoelace_pause",
+      "native_dimensions": [
+        1408,
+        768
+      ],
+      "native_sha256": "79f39602571324d18ba0218f6a72a9354e98dbe56247ffda630eb7e7192b3618",
+      "native": "sources/native/08_neon_shoelace_pause.png",
+      "selected-input": "sources/selected-input/08_neon_shoelace_pause.png",
+      "selected-input_sha256": "7dc1cbffc9ae07e0730b81df670d996c61b16ee101def88cdcaa338fe24526cb",
+      "clean-artwork": "sources/clean-artwork/08_neon_shoelace_pause.png",
+      "clean-artwork_sha256": "b4c0e804a3af45e427c1e0af7527295186c4c75f93734f46884d7a306882b020",
+      "composition": "sources/composition/08_neon_shoelace_pause.png",
+      "composition_sha256": "6537eec7871a953f049aa5ed9746d616b59d548f06b940f31a9dd2154d497d3e"
+    },
+    {
+      "design": "09_viper_onion_tears",
+      "native_dimensions": [
+        1408,
+        768
+      ],
+      "native_sha256": "24975d778d7efe4235eeb86278ab1c3da7f91028af154984bf5c3b4183110ddd",
+      "native": "sources/native/09_viper_onion_tears.png",
+      "selected-input": "sources/selected-input/09_viper_onion_tears.png",
+      "selected-input_sha256": "7e3b7e3b343ade2915b0badbbd40eb416e472cc1d7d59b83300e5c3dc45f2d15",
+      "clean-artwork": "sources/clean-artwork/09_viper_onion_tears.png",
+      "clean-artwork_sha256": "e42909eee4c368a5d942bbeb00b1f7bb29ce224e0937b2df633faee2b43ef900",
+      "composition": "sources/composition/09_viper_onion_tears.png",
+      "composition_sha256": "2ea0d9af6018b9b77ea90a3eeb68e5fb4016ccd2e26474c46c64d247cf41f297"
+    },
+    {
+      "design": "10_gekko_wingman_popcorn",
+      "native_dimensions": [
+        1408,
+        768
+      ],
+      "native_sha256": "454d1fea62a296572aec8e608e7a72a89b52a8fa256a3abb5c6d80bb1ca91145",
+      "native": "sources/native/10_gekko_wingman_popcorn.png",
+      "selected-input": "sources/selected-input/10_gekko_wingman_popcorn.png",
+      "selected-input_sha256": "d156c6a95fe2c85fb03cf4a760d53949d532984c601478418c7970821fa22ec5",
+      "clean-artwork": "sources/clean-artwork/10_gekko_wingman_popcorn.png",
+      "clean-artwork_sha256": "edb6acbfd36fbba6f0618c1e37b6e4926e24cfbe3b2bc48dd7a643a30ba5292b",
+      "composition": "sources/composition/10_gekko_wingman_popcorn.png",
+      "composition_sha256": "0bdd344cebb79824ccf88998e39c11015b6b5970df12aedf9d785401721c6c93"
+    }
+  ],
+  "lettering": "no written slogans or watermarks; Omen has an illustrative question mark",
+  "shop_tag": "elmestka",
+  "shop_name_printed_in_art": false,
+  "shop_tag_in_all_languages": true
+}

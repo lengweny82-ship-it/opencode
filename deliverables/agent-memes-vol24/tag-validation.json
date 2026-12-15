@@ -1,0 +1,3411 @@
+{
+  "total_tags": 600,
+  "total_listing_sets": 40,
+  "word_limit": null,
+  "character_limit_exclusive": 50,
+  "brand": "elmestka",
+  "brand_occurrences": 40,
+  "maximum_words_observed": 8,
+  "validation": [
+    {
+      "design": "01_jett_noodle_wind",
+      "language": "English",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Jett and the flying ramen noodles",
+          "characters": 33,
+          "words": 6
+        },
+        {
+          "tag": "white hair bun and cyan tactical jacket",
+          "characters": 39,
+          "words": 7
+        },
+        {
+          "tag": "tiny wind spiral lifting ramen noodles",
+          "characters": 38,
+          "words": 6
+        },
+        {
+          "tag": "orange noodle bowl and chopsticks",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "surprised gamer having a chaotic lunch",
+          "characters": 38,
+          "words": 6
+        },
+        {
+          "tag": "Valorant fan art",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "unofficial gaming artwork",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "chibi gamer humor",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "everyday gaming meme",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "colorful character illustration",
+          "characters": 31,
+          "words": 3
+        },
+        {
+          "tag": "cute tactical character",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "funny daily life scene",
+          "characters": 22,
+          "words": 4
+        },
+        {
+          "tag": "playful cartoon artwork",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "gaming fan gift idea",
+          "characters": 20,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "01_jett_noodle_wind",
+      "language": "Deutsch",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Jett und die fliegenden Ramennudeln",
+          "characters": 35,
+          "words": 5
+        },
+        {
+          "tag": "weißer Dutt und türkise Taktikjacke",
+          "characters": 35,
+          "words": 5
+        },
+        {
+          "tag": "kleiner Windwirbel hebt Ramennudeln an",
+          "characters": 38,
+          "words": 5
+        },
+        {
+          "tag": "orange Nudelschüssel und Essstäbchen",
+          "characters": 36,
+          "words": 4
+        },
+        {
+          "tag": "überraschte Gamerin beim chaotischen Mittagessen",
+          "characters": 48,
+          "words": 5
+        },
+        {
+          "tag": "Valorant Fankunst",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "inoffizielle Gaming Illustration",
+          "characters": 32,
+          "words": 3
+        },
+        {
+          "tag": "Chibi Gaming Humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "alltägliches Gaming Meme",
+          "characters": 24,
+          "words": 3
+        },
+        {
+          "tag": "bunte Charakterillustration",
+          "characters": 27,
+          "words": 2
+        },
+        {
+          "tag": "niedliche taktische Figur",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "lustige Alltagsszene",
+          "characters": 20,
+          "words": 2
+        },
+        {
+          "tag": "verspielte Cartoonkunst",
+          "characters": 23,
+          "words": 2
+        },
+        {
+          "tag": "Geschenkidee für Gaming Fans",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "01_jett_noodle_wind",
+      "language": "Français",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Jett et les nouilles ramen qui s’envolent",
+          "characters": 41,
+          "words": 7
+        },
+        {
+          "tag": "chignon blanc et veste tactique turquoise",
+          "characters": 41,
+          "words": 6
+        },
+        {
+          "tag": "petit tourbillon soulevant les nouilles ramen",
+          "characters": 45,
+          "words": 6
+        },
+        {
+          "tag": "bol orange et baguettes",
+          "characters": 23,
+          "words": 4
+        },
+        {
+          "tag": "joueuse surprise devant un déjeuner chaotique",
+          "characters": 45,
+          "words": 6
+        },
+        {
+          "tag": "fan art Valorant",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "illustration gaming non officielle",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "humour gamer chibi",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "mème gaming du quotidien",
+          "characters": 24,
+          "words": 4
+        },
+        {
+          "tag": "illustration de personnage colorée",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "adorable personnage tactique",
+          "characters": 28,
+          "words": 3
+        },
+        {
+          "tag": "scène de vie quotidienne amusante",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "dessin de personnage fantaisiste",
+          "characters": 32,
+          "words": 4
+        },
+        {
+          "tag": "idée cadeau pour fan de jeux",
+          "characters": 28,
+          "words": 6
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "01_jett_noodle_wind",
+      "language": "Español",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Jett y los fideos ramen voladores",
+          "characters": 33,
+          "words": 6
+        },
+        {
+          "tag": "moño blanco y chaqueta táctica turquesa",
+          "characters": 39,
+          "words": 6
+        },
+        {
+          "tag": "pequeño remolino que levanta los fideos",
+          "characters": 39,
+          "words": 6
+        },
+        {
+          "tag": "cuenco naranja y palillos",
+          "characters": 25,
+          "words": 4
+        },
+        {
+          "tag": "gamer sorprendida ante un almuerzo caótico",
+          "characters": 42,
+          "words": 6
+        },
+        {
+          "tag": "fan art de Valorant",
+          "characters": 19,
+          "words": 4
+        },
+        {
+          "tag": "ilustración gamer no oficial",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "humor gamer chibi",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "meme gamer cotidiano",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "ilustración de personaje colorido",
+          "characters": 33,
+          "words": 4
+        },
+        {
+          "tag": "personaje táctico adorable",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "escena cotidiana divertida",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "dibujo de personaje divertido",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "idea de regalo para gamers",
+          "characters": 26,
+          "words": 5
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "02_omen_fitted_sheet",
+      "language": "English",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Omen struggling with a fitted bedsheet",
+          "characters": 38,
+          "words": 6
+        },
+        {
+          "tag": "purple hood and three glowing cyan face slits",
+          "characters": 45,
+          "words": 8
+        },
+        {
+          "tag": "pale blue elastic bedsheet around both arms",
+          "characters": 43,
+          "words": 7
+        },
+        {
+          "tag": "tangled bedding and visible little boots",
+          "characters": 40,
+          "words": 6
+        },
+        {
+          "tag": "confused character folding everyday laundry",
+          "characters": 43,
+          "words": 5
+        },
+        {
+          "tag": "Valorant fan art",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "unofficial gaming artwork",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "chibi gamer humor",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "everyday gaming meme",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "colorful character illustration",
+          "characters": 31,
+          "words": 3
+        },
+        {
+          "tag": "cute tactical character",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "funny daily life scene",
+          "characters": 22,
+          "words": 4
+        },
+        {
+          "tag": "playful cartoon artwork",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "gaming fan gift idea",
+          "characters": 20,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "02_omen_fitted_sheet",
+      "language": "Deutsch",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Omen kämpft mit einem Spannbettlaken",
+          "characters": 36,
+          "words": 5
+        },
+        {
+          "tag": "lila Kapuze und drei leuchtende Gesichtslinien",
+          "characters": 46,
+          "words": 6
+        },
+        {
+          "tag": "hellblaues Spannbettlaken um beide Arme",
+          "characters": 39,
+          "words": 5
+        },
+        {
+          "tag": "verwickelte Bettwäsche und sichtbare Stiefel",
+          "characters": 44,
+          "words": 5
+        },
+        {
+          "tag": "ratlose Figur beim Wäschefalten",
+          "characters": 31,
+          "words": 4
+        },
+        {
+          "tag": "Valorant Fankunst",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "inoffizielle Gaming Illustration",
+          "characters": 32,
+          "words": 3
+        },
+        {
+          "tag": "Chibi Gaming Humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "alltägliches Gaming Meme",
+          "characters": 24,
+          "words": 3
+        },
+        {
+          "tag": "bunte Charakterillustration",
+          "characters": 27,
+          "words": 2
+        },
+        {
+          "tag": "niedliche taktische Figur",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "lustige Alltagsszene",
+          "characters": 20,
+          "words": 2
+        },
+        {
+          "tag": "verspielte Cartoonkunst",
+          "characters": 23,
+          "words": 2
+        },
+        {
+          "tag": "Geschenkidee für Gaming Fans",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "02_omen_fitted_sheet",
+      "language": "Français",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Omen se débat avec un drap housse",
+          "characters": 33,
+          "words": 7
+        },
+        {
+          "tag": "capuche violette et trois traits cyan lumineux",
+          "characters": 46,
+          "words": 7
+        },
+        {
+          "tag": "drap bleu pâle élastique autour des bras",
+          "characters": 40,
+          "words": 7
+        },
+        {
+          "tag": "linge emmêlé et petites bottes visibles",
+          "characters": 39,
+          "words": 6
+        },
+        {
+          "tag": "personnage perplexe devant le pliage du linge",
+          "characters": 45,
+          "words": 7
+        },
+        {
+          "tag": "fan art Valorant",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "illustration gaming non officielle",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "humour gamer chibi",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "mème gaming du quotidien",
+          "characters": 24,
+          "words": 4
+        },
+        {
+          "tag": "illustration de personnage colorée",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "adorable personnage tactique",
+          "characters": 28,
+          "words": 3
+        },
+        {
+          "tag": "scène de vie quotidienne amusante",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "dessin de personnage fantaisiste",
+          "characters": 32,
+          "words": 4
+        },
+        {
+          "tag": "idée cadeau pour fan de jeux",
+          "characters": 28,
+          "words": 6
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "02_omen_fitted_sheet",
+      "language": "Español",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Omen luchando con una sábana ajustable",
+          "characters": 38,
+          "words": 6
+        },
+        {
+          "tag": "capucha violeta y tres líneas cian brillantes",
+          "characters": 45,
+          "words": 7
+        },
+        {
+          "tag": "sábana azul elástica alrededor de los brazos",
+          "characters": 44,
+          "words": 7
+        },
+        {
+          "tag": "ropa de cama enredada y botas visibles",
+          "characters": 38,
+          "words": 7
+        },
+        {
+          "tag": "personaje confuso doblando la ropa cotidiana",
+          "characters": 44,
+          "words": 6
+        },
+        {
+          "tag": "fan art de Valorant",
+          "characters": 19,
+          "words": 4
+        },
+        {
+          "tag": "ilustración gamer no oficial",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "humor gamer chibi",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "meme gamer cotidiano",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "ilustración de personaje colorido",
+          "characters": 33,
+          "words": 4
+        },
+        {
+          "tag": "personaje táctico adorable",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "escena cotidiana divertida",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "dibujo de personaje divertido",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "idea de regalo para gamers",
+          "characters": 26,
+          "words": 5
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "03_sova_drone_selfie",
+      "language": "English",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Sova setting up an owl drone selfie",
+          "characters": 35,
+          "words": 7
+        },
+        {
+          "tag": "blond tactical character with blue fur collar",
+          "characters": 45,
+          "words": 7
+        },
+        {
+          "tag": "hovering owl drone and handheld remote",
+          "characters": 38,
+          "words": 6
+        },
+        {
+          "tag": "serious thumbs up for the wrong camera angle",
+          "characters": 44,
+          "words": 8
+        },
+        {
+          "tag": "elaborate everyday selfie setup",
+          "characters": 31,
+          "words": 4
+        },
+        {
+          "tag": "Valorant fan art",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "unofficial gaming artwork",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "chibi gamer humor",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "everyday gaming meme",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "colorful character illustration",
+          "characters": 31,
+          "words": 3
+        },
+        {
+          "tag": "cute tactical character",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "funny daily life scene",
+          "characters": 22,
+          "words": 4
+        },
+        {
+          "tag": "playful cartoon artwork",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "gaming fan gift idea",
+          "characters": 20,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "03_sova_drone_selfie",
+      "language": "Deutsch",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Sova plant ein Selfie mit der Eulendrohne",
+          "characters": 41,
+          "words": 7
+        },
+        {
+          "tag": "blonde taktische Figur mit blauem Fellkragen",
+          "characters": 44,
+          "words": 6
+        },
+        {
+          "tag": "schwebende Eulendrohne und Handsteuerung",
+          "characters": 40,
+          "words": 4
+        },
+        {
+          "tag": "ernster Daumen hoch im falschen Kamerawinkel",
+          "characters": 44,
+          "words": 6
+        },
+        {
+          "tag": "aufwendiger Aufbau für ein alltägliches Selfie",
+          "characters": 46,
+          "words": 6
+        },
+        {
+          "tag": "Valorant Fankunst",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "inoffizielle Gaming Illustration",
+          "characters": 32,
+          "words": 3
+        },
+        {
+          "tag": "Chibi Gaming Humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "alltägliches Gaming Meme",
+          "characters": 24,
+          "words": 3
+        },
+        {
+          "tag": "bunte Charakterillustration",
+          "characters": 27,
+          "words": 2
+        },
+        {
+          "tag": "niedliche taktische Figur",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "lustige Alltagsszene",
+          "characters": 20,
+          "words": 2
+        },
+        {
+          "tag": "verspielte Cartoonkunst",
+          "characters": 23,
+          "words": 2
+        },
+        {
+          "tag": "Geschenkidee für Gaming Fans",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "03_sova_drone_selfie",
+      "language": "Français",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Sova prépare un selfie avec son drone hibou",
+          "characters": 43,
+          "words": 8
+        },
+        {
+          "tag": "personnage blond au col de fourrure bleu",
+          "characters": 40,
+          "words": 7
+        },
+        {
+          "tag": "drone hibou volant et télécommande en main",
+          "characters": 42,
+          "words": 7
+        },
+        {
+          "tag": "pouce levé sérieux et mauvais angle photo",
+          "characters": 41,
+          "words": 7
+        },
+        {
+          "tag": "préparation élaborée d’un selfie ordinaire",
+          "characters": 42,
+          "words": 5
+        },
+        {
+          "tag": "fan art Valorant",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "illustration gaming non officielle",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "humour gamer chibi",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "mème gaming du quotidien",
+          "characters": 24,
+          "words": 4
+        },
+        {
+          "tag": "illustration de personnage colorée",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "adorable personnage tactique",
+          "characters": 28,
+          "words": 3
+        },
+        {
+          "tag": "scène de vie quotidienne amusante",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "dessin de personnage fantaisiste",
+          "characters": 32,
+          "words": 4
+        },
+        {
+          "tag": "idée cadeau pour fan de jeux",
+          "characters": 28,
+          "words": 6
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "03_sova_drone_selfie",
+      "language": "Español",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Sova prepara un selfi con su dron búho",
+          "characters": 38,
+          "words": 8
+        },
+        {
+          "tag": "personaje rubio con cuello de pelo azul",
+          "characters": 39,
+          "words": 7
+        },
+        {
+          "tag": "dron búho flotante y mando en la mano",
+          "characters": 37,
+          "words": 8
+        },
+        {
+          "tag": "pulgar levantado serio ante un mal ángulo",
+          "characters": 41,
+          "words": 7
+        },
+        {
+          "tag": "preparación elaborada de un selfi cotidiano",
+          "characters": 43,
+          "words": 6
+        },
+        {
+          "tag": "fan art de Valorant",
+          "characters": 19,
+          "words": 4
+        },
+        {
+          "tag": "ilustración gamer no oficial",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "humor gamer chibi",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "meme gamer cotidiano",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "ilustración de personaje colorido",
+          "characters": 33,
+          "words": 4
+        },
+        {
+          "tag": "personaje táctico adorable",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "escena cotidiana divertida",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "dibujo de personaje divertido",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "idea de regalo para gamers",
+          "characters": 26,
+          "words": 5
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "04_raze_paint_mishap",
+      "language": "English",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Raze covered in turquoise paint",
+          "characters": 31,
+          "words": 5
+        },
+        {
+          "tag": "orange cap and headphones with paint splashes",
+          "characters": 45,
+          "words": 7
+        },
+        {
+          "tag": "roller and open unbranded paint tin",
+          "characters": 35,
+          "words": 6
+        },
+        {
+          "tag": "proud grin after a messy DIY afternoon",
+          "characters": 38,
+          "words": 7
+        },
+        {
+          "tag": "turquoise paint on cheeks and tactical outfit",
+          "characters": 45,
+          "words": 7
+        },
+        {
+          "tag": "Valorant fan art",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "unofficial gaming artwork",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "chibi gamer humor",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "everyday gaming meme",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "colorful character illustration",
+          "characters": 31,
+          "words": 3
+        },
+        {
+          "tag": "cute tactical character",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "funny daily life scene",
+          "characters": 22,
+          "words": 4
+        },
+        {
+          "tag": "playful cartoon artwork",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "gaming fan gift idea",
+          "characters": 20,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "04_raze_paint_mishap",
+      "language": "Deutsch",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Raze ist voller türkisfarbener Farbe",
+          "characters": 36,
+          "words": 5
+        },
+        {
+          "tag": "orange Mütze und Kopfhörer mit Farbspritzern",
+          "characters": 44,
+          "words": 6
+        },
+        {
+          "tag": "Farbroller und offene neutrale Farbdose",
+          "characters": 39,
+          "words": 5
+        },
+        {
+          "tag": "stolzes Grinsen nach chaotischem Heimwerken",
+          "characters": 43,
+          "words": 5
+        },
+        {
+          "tag": "türkise Farbe auf Wangen und Taktikoutfit",
+          "characters": 41,
+          "words": 6
+        },
+        {
+          "tag": "Valorant Fankunst",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "inoffizielle Gaming Illustration",
+          "characters": 32,
+          "words": 3
+        },
+        {
+          "tag": "Chibi Gaming Humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "alltägliches Gaming Meme",
+          "characters": 24,
+          "words": 3
+        },
+        {
+          "tag": "bunte Charakterillustration",
+          "characters": 27,
+          "words": 2
+        },
+        {
+          "tag": "niedliche taktische Figur",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "lustige Alltagsszene",
+          "characters": 20,
+          "words": 2
+        },
+        {
+          "tag": "verspielte Cartoonkunst",
+          "characters": 23,
+          "words": 2
+        },
+        {
+          "tag": "Geschenkidee für Gaming Fans",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "04_raze_paint_mishap",
+      "language": "Français",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Raze couverte de peinture turquoise",
+          "characters": 35,
+          "words": 5
+        },
+        {
+          "tag": "casquette orange et casque tachés de peinture",
+          "characters": 45,
+          "words": 7
+        },
+        {
+          "tag": "rouleau et pot de peinture sans marque",
+          "characters": 38,
+          "words": 7
+        },
+        {
+          "tag": "sourire fier après un bricolage salissant",
+          "characters": 41,
+          "words": 6
+        },
+        {
+          "tag": "peinture turquoise sur joues et tenue tactique",
+          "characters": 46,
+          "words": 7
+        },
+        {
+          "tag": "fan art Valorant",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "illustration gaming non officielle",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "humour gamer chibi",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "mème gaming du quotidien",
+          "characters": 24,
+          "words": 4
+        },
+        {
+          "tag": "illustration de personnage colorée",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "adorable personnage tactique",
+          "characters": 28,
+          "words": 3
+        },
+        {
+          "tag": "scène de vie quotidienne amusante",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "dessin de personnage fantaisiste",
+          "characters": 32,
+          "words": 4
+        },
+        {
+          "tag": "idée cadeau pour fan de jeux",
+          "characters": 28,
+          "words": 6
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "04_raze_paint_mishap",
+      "language": "Español",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Raze cubierta de pintura turquesa",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "gorra naranja y auriculares con salpicaduras",
+          "characters": 44,
+          "words": 6
+        },
+        {
+          "tag": "rodillo y bote de pintura sin marca",
+          "characters": 35,
+          "words": 7
+        },
+        {
+          "tag": "sonrisa orgullosa tras una tarde de bricolaje",
+          "characters": 45,
+          "words": 7
+        },
+        {
+          "tag": "pintura turquesa en mejillas y traje táctico",
+          "characters": 44,
+          "words": 7
+        },
+        {
+          "tag": "fan art de Valorant",
+          "characters": 19,
+          "words": 4
+        },
+        {
+          "tag": "ilustración gamer no oficial",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "humor gamer chibi",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "meme gamer cotidiano",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "ilustración de personaje colorido",
+          "characters": 33,
+          "words": 4
+        },
+        {
+          "tag": "personaje táctico adorable",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "escena cotidiana divertida",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "dibujo de personaje divertido",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "idea de regalo para gamers",
+          "characters": 26,
+          "words": 5
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "05_killjoy_cable_knot",
+      "language": "English",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Killjoy untangling a knot of computer cables",
+          "characters": 44,
+          "words": 7
+        },
+        {
+          "tag": "yellow jacket green beanie and round glasses",
+          "characters": 44,
+          "words": 7
+        },
+        {
+          "tag": "two USB plugs and a tangled cable ball",
+          "characters": 38,
+          "words": 8
+        },
+        {
+          "tag": "laptop beside a frustrated seated engineer",
+          "characters": 42,
+          "words": 6
+        },
+        {
+          "tag": "everyday desk setup cable management joke",
+          "characters": 41,
+          "words": 6
+        },
+        {
+          "tag": "Valorant fan art",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "unofficial gaming artwork",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "chibi gamer humor",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "everyday gaming meme",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "colorful character illustration",
+          "characters": 31,
+          "words": 3
+        },
+        {
+          "tag": "cute tactical character",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "funny daily life scene",
+          "characters": 22,
+          "words": 4
+        },
+        {
+          "tag": "playful cartoon artwork",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "gaming fan gift idea",
+          "characters": 20,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "05_killjoy_cable_knot",
+      "language": "Deutsch",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Killjoy entwirrt einen Knoten aus Computerkabeln",
+          "characters": 48,
+          "words": 6
+        },
+        {
+          "tag": "gelbe Jacke grüne Mütze und runde Brille",
+          "characters": 40,
+          "words": 7
+        },
+        {
+          "tag": "zwei USB Stecker und ein Kabelknäuel",
+          "characters": 36,
+          "words": 6
+        },
+        {
+          "tag": "Laptop neben einer frustrierten Ingenieurin",
+          "characters": 43,
+          "words": 5
+        },
+        {
+          "tag": "alltägliches Kabelmanagement am Schreibtisch",
+          "characters": 44,
+          "words": 4
+        },
+        {
+          "tag": "Valorant Fankunst",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "inoffizielle Gaming Illustration",
+          "characters": 32,
+          "words": 3
+        },
+        {
+          "tag": "Chibi Gaming Humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "alltägliches Gaming Meme",
+          "characters": 24,
+          "words": 3
+        },
+        {
+          "tag": "bunte Charakterillustration",
+          "characters": 27,
+          "words": 2
+        },
+        {
+          "tag": "niedliche taktische Figur",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "lustige Alltagsszene",
+          "characters": 20,
+          "words": 2
+        },
+        {
+          "tag": "verspielte Cartoonkunst",
+          "characters": 23,
+          "words": 2
+        },
+        {
+          "tag": "Geschenkidee für Gaming Fans",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "05_killjoy_cable_knot",
+      "language": "Français",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Killjoy démêle un nœud de câbles informatiques",
+          "characters": 46,
+          "words": 7
+        },
+        {
+          "tag": "veste jaune bonnet vert et lunettes rondes",
+          "characters": 42,
+          "words": 7
+        },
+        {
+          "tag": "deux prises USB et une boule de câbles",
+          "characters": 38,
+          "words": 8
+        },
+        {
+          "tag": "ordinateur près d’une ingénieure frustrée",
+          "characters": 41,
+          "words": 5
+        },
+        {
+          "tag": "humour de rangement des câbles de bureau",
+          "characters": 40,
+          "words": 7
+        },
+        {
+          "tag": "fan art Valorant",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "illustration gaming non officielle",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "humour gamer chibi",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "mème gaming du quotidien",
+          "characters": 24,
+          "words": 4
+        },
+        {
+          "tag": "illustration de personnage colorée",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "adorable personnage tactique",
+          "characters": 28,
+          "words": 3
+        },
+        {
+          "tag": "scène de vie quotidienne amusante",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "dessin de personnage fantaisiste",
+          "characters": 32,
+          "words": 4
+        },
+        {
+          "tag": "idée cadeau pour fan de jeux",
+          "characters": 28,
+          "words": 6
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "05_killjoy_cable_knot",
+      "language": "Español",
+      "title_words": 7,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Killjoy desenreda un nudo de cables de ordenador",
+          "characters": 48,
+          "words": 8
+        },
+        {
+          "tag": "chaqueta amarilla gorro verde y gafas redondas",
+          "characters": 46,
+          "words": 7
+        },
+        {
+          "tag": "dos conectores USB y una bola de cables",
+          "characters": 39,
+          "words": 8
+        },
+        {
+          "tag": "portátil junto a una ingeniera frustrada",
+          "characters": 40,
+          "words": 6
+        },
+        {
+          "tag": "humor cotidiano de organización de cables",
+          "characters": 41,
+          "words": 6
+        },
+        {
+          "tag": "fan art de Valorant",
+          "characters": 19,
+          "words": 4
+        },
+        {
+          "tag": "ilustración gamer no oficial",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "humor gamer chibi",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "meme gamer cotidiano",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "ilustración de personaje colorido",
+          "characters": 33,
+          "words": 4
+        },
+        {
+          "tag": "personaje táctico adorable",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "escena cotidiana divertida",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "dibujo de personaje divertido",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "idea de regalo para gamers",
+          "characters": 26,
+          "words": 5
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "06_breach_tiny_teacup",
+      "language": "English",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Breach holding an absurdly tiny teacup",
+          "characters": 38,
+          "words": 6
+        },
+        {
+          "tag": "huge orange mechanical hands and porcelain cup",
+          "characters": 46,
+          "words": 7
+        },
+        {
+          "tag": "ginger beard and green tactical vest",
+          "characters": 36,
+          "words": 6
+        },
+        {
+          "tag": "refined tea sipping on a little wooden stool",
+          "characters": 44,
+          "words": 8
+        },
+        {
+          "tag": "delicate everyday task with oversized fingers",
+          "characters": 45,
+          "words": 6
+        },
+        {
+          "tag": "Valorant fan art",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "unofficial gaming artwork",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "chibi gamer humor",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "everyday gaming meme",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "colorful character illustration",
+          "characters": 31,
+          "words": 3
+        },
+        {
+          "tag": "cute tactical character",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "funny daily life scene",
+          "characters": 22,
+          "words": 4
+        },
+        {
+          "tag": "playful cartoon artwork",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "gaming fan gift idea",
+          "characters": 20,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "06_breach_tiny_teacup",
+      "language": "Deutsch",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Breach hält eine winzige Porzellantasse",
+          "characters": 39,
+          "words": 5
+        },
+        {
+          "tag": "riesige orange Roboterhände und Porzellantasse",
+          "characters": 46,
+          "words": 5
+        },
+        {
+          "tag": "roter Bart und grüne Taktikweste",
+          "characters": 32,
+          "words": 5
+        },
+        {
+          "tag": "feines Teetrinken auf kleinem Holzhocker",
+          "characters": 40,
+          "words": 5
+        },
+        {
+          "tag": "zarte Alltagsaufgabe mit riesigen Fingern",
+          "characters": 41,
+          "words": 5
+        },
+        {
+          "tag": "Valorant Fankunst",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "inoffizielle Gaming Illustration",
+          "characters": 32,
+          "words": 3
+        },
+        {
+          "tag": "Chibi Gaming Humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "alltägliches Gaming Meme",
+          "characters": 24,
+          "words": 3
+        },
+        {
+          "tag": "bunte Charakterillustration",
+          "characters": 27,
+          "words": 2
+        },
+        {
+          "tag": "niedliche taktische Figur",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "lustige Alltagsszene",
+          "characters": 20,
+          "words": 2
+        },
+        {
+          "tag": "verspielte Cartoonkunst",
+          "characters": 23,
+          "words": 2
+        },
+        {
+          "tag": "Geschenkidee für Gaming Fans",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "06_breach_tiny_teacup",
+      "language": "Français",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Breach tient une minuscule tasse de thé",
+          "characters": 39,
+          "words": 7
+        },
+        {
+          "tag": "énormes mains mécaniques et tasse en porcelaine",
+          "characters": 47,
+          "words": 7
+        },
+        {
+          "tag": "barbe rousse et gilet tactique vert",
+          "characters": 35,
+          "words": 6
+        },
+        {
+          "tag": "thé raffiné sur un petit tabouret de bois",
+          "characters": 41,
+          "words": 8
+        },
+        {
+          "tag": "tâche délicate avec des doigts géants",
+          "characters": 37,
+          "words": 6
+        },
+        {
+          "tag": "fan art Valorant",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "illustration gaming non officielle",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "humour gamer chibi",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "mème gaming du quotidien",
+          "characters": 24,
+          "words": 4
+        },
+        {
+          "tag": "illustration de personnage colorée",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "adorable personnage tactique",
+          "characters": 28,
+          "words": 3
+        },
+        {
+          "tag": "scène de vie quotidienne amusante",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "dessin de personnage fantaisiste",
+          "characters": 32,
+          "words": 4
+        },
+        {
+          "tag": "idée cadeau pour fan de jeux",
+          "characters": 28,
+          "words": 6
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "06_breach_tiny_teacup",
+      "language": "Español",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Breach sostiene una diminuta taza de té",
+          "characters": 39,
+          "words": 7
+        },
+        {
+          "tag": "enormes manos mecánicas y taza de porcelana",
+          "characters": 43,
+          "words": 7
+        },
+        {
+          "tag": "barba pelirroja y chaleco táctico verde",
+          "characters": 39,
+          "words": 6
+        },
+        {
+          "tag": "té refinado en un pequeño taburete de madera",
+          "characters": 44,
+          "words": 8
+        },
+        {
+          "tag": "tarea delicada con dedos gigantes",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "fan art de Valorant",
+          "characters": 19,
+          "words": 4
+        },
+        {
+          "tag": "ilustración gamer no oficial",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "humor gamer chibi",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "meme gamer cotidiano",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "ilustración de personaje colorido",
+          "characters": 33,
+          "words": 4
+        },
+        {
+          "tag": "personaje táctico adorable",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "escena cotidiana divertida",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "dibujo de personaje divertido",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "idea de regalo para gamers",
+          "characters": 26,
+          "words": 5
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "07_chamber_vending_machine",
+      "language": "English",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Chamber versus the stuck vending machine snack",
+          "characters": 46,
+          "words": 7
+        },
+        {
+          "tag": "elegant navy waistcoat and folded arms",
+          "characters": 38,
+          "words": 6
+        },
+        {
+          "tag": "one crisp bag trapped in a spiral coil",
+          "characters": 38,
+          "words": 8
+        },
+        {
+          "tag": "compact unbranded vending machine and blank keys",
+          "characters": 48,
+          "words": 7
+        },
+        {
+          "tag": "annoyed sophisticated gamer denied a snack",
+          "characters": 42,
+          "words": 6
+        },
+        {
+          "tag": "Valorant fan art",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "unofficial gaming artwork",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "chibi gamer humor",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "everyday gaming meme",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "colorful character illustration",
+          "characters": 31,
+          "words": 3
+        },
+        {
+          "tag": "cute tactical character",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "funny daily life scene",
+          "characters": 22,
+          "words": 4
+        },
+        {
+          "tag": "playful cartoon artwork",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "gaming fan gift idea",
+          "characters": 20,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "07_chamber_vending_machine",
+      "language": "Deutsch",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Chamber gegen den feststeckenden Automatensnack",
+          "characters": 47,
+          "words": 5
+        },
+        {
+          "tag": "elegante marineblaue Weste und verschränkte Arme",
+          "characters": 48,
+          "words": 6
+        },
+        {
+          "tag": "eine Chipstüte hängt in einer Automatenspirale",
+          "characters": 46,
+          "words": 6
+        },
+        {
+          "tag": "kompakter neutraler Automat mit leeren Tasten",
+          "characters": 45,
+          "words": 6
+        },
+        {
+          "tag": "genervter eleganter Gamer ohne seinen Snack",
+          "characters": 43,
+          "words": 6
+        },
+        {
+          "tag": "Valorant Fankunst",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "inoffizielle Gaming Illustration",
+          "characters": 32,
+          "words": 3
+        },
+        {
+          "tag": "Chibi Gaming Humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "alltägliches Gaming Meme",
+          "characters": 24,
+          "words": 3
+        },
+        {
+          "tag": "bunte Charakterillustration",
+          "characters": 27,
+          "words": 2
+        },
+        {
+          "tag": "niedliche taktische Figur",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "lustige Alltagsszene",
+          "characters": 20,
+          "words": 2
+        },
+        {
+          "tag": "verspielte Cartoonkunst",
+          "characters": 23,
+          "words": 2
+        },
+        {
+          "tag": "Geschenkidee für Gaming Fans",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "07_chamber_vending_machine",
+      "language": "Français",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Chamber face au snack coincé dans le distributeur",
+          "characters": 49,
+          "words": 8
+        },
+        {
+          "tag": "gilet marine élégant et bras croisés",
+          "characters": 36,
+          "words": 6
+        },
+        {
+          "tag": "un sachet de chips bloqué dans une spirale",
+          "characters": 42,
+          "words": 8
+        },
+        {
+          "tag": "distributeur sans marque aux touches vierges",
+          "characters": 44,
+          "words": 6
+        },
+        {
+          "tag": "gamer élégant contrarié privé de son snack",
+          "characters": 42,
+          "words": 7
+        },
+        {
+          "tag": "fan art Valorant",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "illustration gaming non officielle",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "humour gamer chibi",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "mème gaming du quotidien",
+          "characters": 24,
+          "words": 4
+        },
+        {
+          "tag": "illustration de personnage colorée",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "adorable personnage tactique",
+          "characters": 28,
+          "words": 3
+        },
+        {
+          "tag": "scène de vie quotidienne amusante",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "dessin de personnage fantaisiste",
+          "characters": 32,
+          "words": 4
+        },
+        {
+          "tag": "idée cadeau pour fan de jeux",
+          "characters": 28,
+          "words": 6
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "07_chamber_vending_machine",
+      "language": "Español",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Chamber y el aperitivo atascado en la máquina",
+          "characters": 45,
+          "words": 8
+        },
+        {
+          "tag": "chaleco azul marino elegante y brazos cruzados",
+          "characters": 46,
+          "words": 7
+        },
+        {
+          "tag": "bolsa de patatas atrapada en una espiral",
+          "characters": 40,
+          "words": 7
+        },
+        {
+          "tag": "máquina compacta sin marca con botones vacíos",
+          "characters": 45,
+          "words": 7
+        },
+        {
+          "tag": "gamer elegante molesto sin su aperitivo",
+          "characters": 39,
+          "words": 6
+        },
+        {
+          "tag": "fan art de Valorant",
+          "characters": 19,
+          "words": 4
+        },
+        {
+          "tag": "ilustración gamer no oficial",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "humor gamer chibi",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "meme gamer cotidiano",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "ilustración de personaje colorido",
+          "characters": 33,
+          "words": 4
+        },
+        {
+          "tag": "personaje táctico adorable",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "escena cotidiana divertida",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "dibujo de personaje divertido",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "idea de regalo para gamers",
+          "characters": 26,
+          "words": 5
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "08_neon_shoelace_pause",
+      "language": "English",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Neon fighting a tangled shoelace knot",
+          "characters": 37,
+          "words": 6
+        },
+        {
+          "tag": "blue twin buns and electric yellow streaks",
+          "characters": 42,
+          "words": 7
+        },
+        {
+          "tag": "impatient runner kneeling over one sneaker",
+          "characters": 42,
+          "words": 6
+        },
+        {
+          "tag": "small cyan sparks around an annoyed face",
+          "characters": 40,
+          "words": 7
+        },
+        {
+          "tag": "oversized lace knot slowing down the speedster",
+          "characters": 46,
+          "words": 7
+        },
+        {
+          "tag": "Valorant fan art",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "unofficial gaming artwork",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "chibi gamer humor",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "everyday gaming meme",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "colorful character illustration",
+          "characters": 31,
+          "words": 3
+        },
+        {
+          "tag": "cute tactical character",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "funny daily life scene",
+          "characters": 22,
+          "words": 4
+        },
+        {
+          "tag": "playful cartoon artwork",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "gaming fan gift idea",
+          "characters": 20,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "08_neon_shoelace_pause",
+      "language": "Deutsch",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Neon kämpft gegen einen Schnürsenkelknoten",
+          "characters": 42,
+          "words": 5
+        },
+        {
+          "tag": "blaue Duttfrisur und elektrische gelbe Strähnen",
+          "characters": 47,
+          "words": 6
+        },
+        {
+          "tag": "ungeduldige Läuferin kniet über einem Sneaker",
+          "characters": 45,
+          "words": 6
+        },
+        {
+          "tag": "kleine cyanfarbene Funken am genervten Gesicht",
+          "characters": 46,
+          "words": 6
+        },
+        {
+          "tag": "großer Schnürsenkelknoten bremst die Sprinterin",
+          "characters": 47,
+          "words": 5
+        },
+        {
+          "tag": "Valorant Fankunst",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "inoffizielle Gaming Illustration",
+          "characters": 32,
+          "words": 3
+        },
+        {
+          "tag": "Chibi Gaming Humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "alltägliches Gaming Meme",
+          "characters": 24,
+          "words": 3
+        },
+        {
+          "tag": "bunte Charakterillustration",
+          "characters": 27,
+          "words": 2
+        },
+        {
+          "tag": "niedliche taktische Figur",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "lustige Alltagsszene",
+          "characters": 20,
+          "words": 2
+        },
+        {
+          "tag": "verspielte Cartoonkunst",
+          "characters": 23,
+          "words": 2
+        },
+        {
+          "tag": "Geschenkidee für Gaming Fans",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "08_neon_shoelace_pause",
+      "language": "Français",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Neon lutte contre un lacet noué",
+          "characters": 31,
+          "words": 6
+        },
+        {
+          "tag": "deux chignons bleus et mèches jaunes",
+          "characters": 36,
+          "words": 6
+        },
+        {
+          "tag": "coureuse impatiente penchée sur une basket",
+          "characters": 42,
+          "words": 6
+        },
+        {
+          "tag": "étincelles cyan autour d’un visage agacé",
+          "characters": 40,
+          "words": 6
+        },
+        {
+          "tag": "gros nœud de lacet freinant la vitesse",
+          "characters": 38,
+          "words": 7
+        },
+        {
+          "tag": "fan art Valorant",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "illustration gaming non officielle",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "humour gamer chibi",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "mème gaming du quotidien",
+          "characters": 24,
+          "words": 4
+        },
+        {
+          "tag": "illustration de personnage colorée",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "adorable personnage tactique",
+          "characters": 28,
+          "words": 3
+        },
+        {
+          "tag": "scène de vie quotidienne amusante",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "dessin de personnage fantaisiste",
+          "characters": 32,
+          "words": 4
+        },
+        {
+          "tag": "idée cadeau pour fan de jeux",
+          "characters": 28,
+          "words": 6
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "08_neon_shoelace_pause",
+      "language": "Español",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Neon lucha contra un cordón enredado",
+          "characters": 36,
+          "words": 6
+        },
+        {
+          "tag": "dos moños azules y mechones amarillos",
+          "characters": 37,
+          "words": 6
+        },
+        {
+          "tag": "corredora impaciente ante una zapatilla",
+          "characters": 39,
+          "words": 5
+        },
+        {
+          "tag": "chispas cian alrededor de una cara molesta",
+          "characters": 42,
+          "words": 7
+        },
+        {
+          "tag": "nudo enorme de cordón frenando la velocidad",
+          "characters": 43,
+          "words": 7
+        },
+        {
+          "tag": "fan art de Valorant",
+          "characters": 19,
+          "words": 4
+        },
+        {
+          "tag": "ilustración gamer no oficial",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "humor gamer chibi",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "meme gamer cotidiano",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "ilustración de personaje colorido",
+          "characters": 33,
+          "words": 4
+        },
+        {
+          "tag": "personaje táctico adorable",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "escena cotidiana divertida",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "dibujo de personaje divertido",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "idea de regalo para gamers",
+          "characters": 26,
+          "words": 5
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "09_viper_onion_tears",
+      "language": "English",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Viper crying while slicing an onion",
+          "characters": 35,
+          "words": 6
+        },
+        {
+          "tag": "black bob green tactical suit and plain apron",
+          "characters": 45,
+          "words": 8
+        },
+        {
+          "tag": "streaming tears despite a tough expression",
+          "characters": 42,
+          "words": 6
+        },
+        {
+          "tag": "kitchen knife onion slices and chopping board",
+          "characters": 45,
+          "words": 7
+        },
+        {
+          "tag": "ordinary cooking defeats the poison specialist",
+          "characters": 46,
+          "words": 6
+        },
+        {
+          "tag": "Valorant fan art",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "unofficial gaming artwork",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "chibi gamer humor",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "everyday gaming meme",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "colorful character illustration",
+          "characters": 31,
+          "words": 3
+        },
+        {
+          "tag": "cute tactical character",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "funny daily life scene",
+          "characters": 22,
+          "words": 4
+        },
+        {
+          "tag": "playful cartoon artwork",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "gaming fan gift idea",
+          "characters": 20,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "09_viper_onion_tears",
+      "language": "Deutsch",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Viper weint beim Schneiden einer Zwiebel",
+          "characters": 40,
+          "words": 6
+        },
+        {
+          "tag": "schwarzer Bob grüner Taktikanzug und Schürze",
+          "characters": 44,
+          "words": 6
+        },
+        {
+          "tag": "Tränen trotz entschlossenem Gesicht",
+          "characters": 35,
+          "words": 4
+        },
+        {
+          "tag": "Küchenmesser Zwiebelscheiben und Schneidebrett",
+          "characters": 46,
+          "words": 4
+        },
+        {
+          "tag": "normales Kochen besiegt die Giftspezialistin",
+          "characters": 44,
+          "words": 5
+        },
+        {
+          "tag": "Valorant Fankunst",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "inoffizielle Gaming Illustration",
+          "characters": 32,
+          "words": 3
+        },
+        {
+          "tag": "Chibi Gaming Humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "alltägliches Gaming Meme",
+          "characters": 24,
+          "words": 3
+        },
+        {
+          "tag": "bunte Charakterillustration",
+          "characters": 27,
+          "words": 2
+        },
+        {
+          "tag": "niedliche taktische Figur",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "lustige Alltagsszene",
+          "characters": 20,
+          "words": 2
+        },
+        {
+          "tag": "verspielte Cartoonkunst",
+          "characters": 23,
+          "words": 2
+        },
+        {
+          "tag": "Geschenkidee für Gaming Fans",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "09_viper_onion_tears",
+      "language": "Français",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Viper pleure en découpant un oignon",
+          "characters": 35,
+          "words": 6
+        },
+        {
+          "tag": "carré noir tenue tactique verte et tablier",
+          "characters": 42,
+          "words": 7
+        },
+        {
+          "tag": "larmes malgré une expression déterminée",
+          "characters": 39,
+          "words": 5
+        },
+        {
+          "tag": "couteau de cuisine oignon et planche à découper",
+          "characters": 47,
+          "words": 8
+        },
+        {
+          "tag": "cuisine ordinaire contre spécialiste du poison",
+          "characters": 46,
+          "words": 6
+        },
+        {
+          "tag": "fan art Valorant",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "illustration gaming non officielle",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "humour gamer chibi",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "mème gaming du quotidien",
+          "characters": 24,
+          "words": 4
+        },
+        {
+          "tag": "illustration de personnage colorée",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "adorable personnage tactique",
+          "characters": 28,
+          "words": 3
+        },
+        {
+          "tag": "scène de vie quotidienne amusante",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "dessin de personnage fantaisiste",
+          "characters": 32,
+          "words": 4
+        },
+        {
+          "tag": "idée cadeau pour fan de jeux",
+          "characters": 28,
+          "words": 6
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "09_viper_onion_tears",
+      "language": "Español",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Viper llora mientras corta una cebolla",
+          "characters": 38,
+          "words": 6
+        },
+        {
+          "tag": "melena negra traje táctico verde y delantal",
+          "characters": 43,
+          "words": 7
+        },
+        {
+          "tag": "lágrimas pese a una expresión decidida",
+          "characters": 38,
+          "words": 6
+        },
+        {
+          "tag": "cuchillo de cocina cebolla y tabla de cortar",
+          "characters": 44,
+          "words": 8
+        },
+        {
+          "tag": "cocina normal contra especialista del veneno",
+          "characters": 44,
+          "words": 6
+        },
+        {
+          "tag": "fan art de Valorant",
+          "characters": 19,
+          "words": 4
+        },
+        {
+          "tag": "ilustración gamer no oficial",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "humor gamer chibi",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "meme gamer cotidiano",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "ilustración de personaje colorido",
+          "characters": 33,
+          "words": 4
+        },
+        {
+          "tag": "personaje táctico adorable",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "escena cotidiana divertida",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "dibujo de personaje divertido",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "idea de regalo para gamers",
+          "characters": 26,
+          "words": 5
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "10_gekko_wingman_popcorn",
+      "language": "English",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Gekko Wingman and the missing popcorn",
+          "characters": 37,
+          "words": 6
+        },
+        {
+          "tag": "Gekko holding an empty striped popcorn tub",
+          "characters": 42,
+          "words": 7
+        },
+        {
+          "tag": "yellow Wingman with comically puffed cheeks",
+          "characters": 43,
+          "words": 6
+        },
+        {
+          "tag": "green hair purple vest and guilty snack helper",
+          "characters": 46,
+          "words": 8
+        },
+        {
+          "tag": "movie snack mystery with crumbs as evidence",
+          "characters": 43,
+          "words": 7
+        },
+        {
+          "tag": "Valorant fan art",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "unofficial gaming artwork",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "chibi gamer humor",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "everyday gaming meme",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "colorful character illustration",
+          "characters": 31,
+          "words": 3
+        },
+        {
+          "tag": "cute tactical character",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "funny daily life scene",
+          "characters": 22,
+          "words": 4
+        },
+        {
+          "tag": "playful cartoon artwork",
+          "characters": 23,
+          "words": 3
+        },
+        {
+          "tag": "gaming fan gift idea",
+          "characters": 20,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "10_gekko_wingman_popcorn",
+      "language": "Deutsch",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Gekko Wingman und das verschwundene Popcorn",
+          "characters": 43,
+          "words": 6
+        },
+        {
+          "tag": "Gekko hält einen leeren gestreiften Popcorneimer",
+          "characters": 48,
+          "words": 6
+        },
+        {
+          "tag": "gelber Wingman mit aufgeblähten Wangen",
+          "characters": 38,
+          "words": 5
+        },
+        {
+          "tag": "grünes Haar lila Weste und schuldige Snackhilfe",
+          "characters": 47,
+          "words": 7
+        },
+        {
+          "tag": "Filmsnackrätsel mit Krümeln als Beweismittel",
+          "characters": 44,
+          "words": 5
+        },
+        {
+          "tag": "Valorant Fankunst",
+          "characters": 17,
+          "words": 2
+        },
+        {
+          "tag": "inoffizielle Gaming Illustration",
+          "characters": 32,
+          "words": 3
+        },
+        {
+          "tag": "Chibi Gaming Humor",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "alltägliches Gaming Meme",
+          "characters": 24,
+          "words": 3
+        },
+        {
+          "tag": "bunte Charakterillustration",
+          "characters": 27,
+          "words": 2
+        },
+        {
+          "tag": "niedliche taktische Figur",
+          "characters": 25,
+          "words": 3
+        },
+        {
+          "tag": "lustige Alltagsszene",
+          "characters": 20,
+          "words": 2
+        },
+        {
+          "tag": "verspielte Cartoonkunst",
+          "characters": 23,
+          "words": 2
+        },
+        {
+          "tag": "Geschenkidee für Gaming Fans",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "10_gekko_wingman_popcorn",
+      "language": "Français",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Gekko Wingman et le popcorn disparu",
+          "characters": 35,
+          "words": 6
+        },
+        {
+          "tag": "Gekko tient un pot de popcorn rayé vide",
+          "characters": 39,
+          "words": 8
+        },
+        {
+          "tag": "Wingman jaune aux joues comiquement gonflées",
+          "characters": 44,
+          "words": 6
+        },
+        {
+          "tag": "cheveux verts gilet violet et aide coupable",
+          "characters": 43,
+          "words": 7
+        },
+        {
+          "tag": "mystère du goûter avec miettes comme indices",
+          "characters": 44,
+          "words": 7
+        },
+        {
+          "tag": "fan art Valorant",
+          "characters": 16,
+          "words": 3
+        },
+        {
+          "tag": "illustration gaming non officielle",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "humour gamer chibi",
+          "characters": 18,
+          "words": 3
+        },
+        {
+          "tag": "mème gaming du quotidien",
+          "characters": 24,
+          "words": 4
+        },
+        {
+          "tag": "illustration de personnage colorée",
+          "characters": 34,
+          "words": 4
+        },
+        {
+          "tag": "adorable personnage tactique",
+          "characters": 28,
+          "words": 3
+        },
+        {
+          "tag": "scène de vie quotidienne amusante",
+          "characters": 33,
+          "words": 5
+        },
+        {
+          "tag": "dessin de personnage fantaisiste",
+          "characters": 32,
+          "words": 4
+        },
+        {
+          "tag": "idée cadeau pour fan de jeux",
+          "characters": 28,
+          "words": 6
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    },
+    {
+      "design": "10_gekko_wingman_popcorn",
+      "language": "Español",
+      "title_words": 8,
+      "supporting_count": 14,
+      "brand_tag": "elmestka",
+      "brand_count": 1,
+      "tags": [
+        {
+          "tag": "Gekko Wingman y las palomitas desaparecidas",
+          "characters": 43,
+          "words": 6
+        },
+        {
+          "tag": "Gekko sostiene un cubo rayado de palomitas vacío",
+          "characters": 48,
+          "words": 8
+        },
+        {
+          "tag": "Wingman amarillo con mejillas muy hinchadas",
+          "characters": 43,
+          "words": 6
+        },
+        {
+          "tag": "pelo verde chaleco violeta y ayudante culpable",
+          "characters": 46,
+          "words": 7
+        },
+        {
+          "tag": "misterio del aperitivo con migas como prueba",
+          "characters": 44,
+          "words": 7
+        },
+        {
+          "tag": "fan art de Valorant",
+          "characters": 19,
+          "words": 4
+        },
+        {
+          "tag": "ilustración gamer no oficial",
+          "characters": 28,
+          "words": 4
+        },
+        {
+          "tag": "humor gamer chibi",
+          "characters": 17,
+          "words": 3
+        },
+        {
+          "tag": "meme gamer cotidiano",
+          "characters": 20,
+          "words": 3
+        },
+        {
+          "tag": "ilustración de personaje colorido",
+          "characters": 33,
+          "words": 4
+        },
+        {
+          "tag": "personaje táctico adorable",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "escena cotidiana divertida",
+          "characters": 26,
+          "words": 3
+        },
+        {
+          "tag": "dibujo de personaje divertido",
+          "characters": 29,
+          "words": 4
+        },
+        {
+          "tag": "idea de regalo para gamers",
+          "characters": 26,
+          "words": 5
+        },
+        {
+          "tag": "elmestka",
+          "characters": 8,
+          "words": 1
+        }
+      ]
+    }
+  ]
+}

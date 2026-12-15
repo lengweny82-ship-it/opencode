@@ -1,0 +1,197 @@
+[
+  {
+    "file": "01_jett_noodle_wind.png",
+    "source_dimensions": [
+      1408,
+      768
+    ],
+    "crop_box": [
+      363,
+      23,
+      981,
+      750
+    ],
+    "background_method": "edge-connected neutral white and gray, with selected enclosed gaps; intentional whites retained",
+    "background_components": [
+      180,
+      337,
+      575,
+      613
+    ],
+    "internal_pixels_removed": 6070,
+    "floor_tint_pixels_removed": 0
+  },
+  {
+    "file": "02_omen_fitted_sheet.png",
+    "source_dimensions": [
+      1408,
+      768
+    ],
+    "crop_box": [
+      391,
+      30,
+      998,
+      740
+    ],
+    "background_method": "edge-connected neutral white and gray, with selected enclosed gaps; intentional whites retained",
+    "background_components": [
+      9
+    ],
+    "internal_pixels_removed": 1513,
+    "floor_tint_pixels_removed": 0
+  },
+  {
+    "file": "03_sova_drone_selfie.png",
+    "source_dimensions": [
+      1408,
+      768
+    ],
+    "crop_box": [
+      488,
+      49,
+      1115,
+      742
+    ],
+    "background_method": "edge-connected neutral white and gray, with selected enclosed gaps; intentional whites retained",
+    "background_components": [],
+    "internal_pixels_removed": 0,
+    "floor_tint_pixels_removed": 0
+  },
+  {
+    "file": "04_raze_paint_mishap.png",
+    "source_dimensions": [
+      1408,
+      768
+    ],
+    "crop_box": [
+      522,
+      56,
+      967,
+      715
+    ],
+    "background_method": "edge-connected neutral white and gray, with selected enclosed gaps; intentional whites retained",
+    "background_components": [
+      19
+    ],
+    "internal_pixels_removed": 1420,
+    "floor_tint_pixels_removed": 0
+  },
+  {
+    "file": "05_killjoy_cable_knot.png",
+    "source_dimensions": [
+      1408,
+      768
+    ],
+    "crop_box": [
+      411,
+      49,
+      1162,
+      733
+    ],
+    "background_method": "edge-connected neutral white and gray, with selected enclosed gaps; intentional whites retained",
+    "background_components": [
+      34,
+      38,
+      39,
+      43,
+      46
+    ],
+    "internal_pixels_removed": 5326,
+    "floor_tint_pixels_removed": 0
+  },
+  {
+    "file": "06_breach_tiny_teacup.png",
+    "source_dimensions": [
+      1408,
+      768
+    ],
+    "crop_box": [
+      455,
+      37,
+      956,
+      741
+    ],
+    "background_method": "edge-connected neutral white and gray, with selected enclosed gaps; intentional whites retained",
+    "background_components": [
+      23,
+      25,
+      26
+    ],
+    "internal_pixels_removed": 713,
+    "floor_tint_pixels_removed": 0
+  },
+  {
+    "file": "07_chamber_vending_machine.png",
+    "source_dimensions": [
+      1408,
+      768
+    ],
+    "crop_box": [
+      318,
+      37,
+      1018,
+      731
+    ],
+    "background_method": "edge-connected neutral white and gray, with selected enclosed gaps; intentional whites retained",
+    "background_components": [],
+    "internal_pixels_removed": 0,
+    "floor_tint_pixels_removed": 0
+  },
+  {
+    "file": "08_neon_shoelace_pause.png",
+    "source_dimensions": [
+      1408,
+      768
+    ],
+    "crop_box": [
+      452,
+      55,
+      964,
+      711
+    ],
+    "background_method": "edge-connected neutral white and gray, with selected enclosed gaps; intentional whites retained",
+    "background_components": [
+      16,
+      17,
+      19,
+      24,
+      32
+    ],
+    "internal_pixels_removed": 3003,
+    "floor_tint_pixels_removed": 0
+  },
+  {
+    "file": "09_viper_onion_tears.png",
+    "source_dimensions": [
+      460,
+      768
+    ],
+    "crop_box": [
+      8,
+      21,
+      419,
+      757
+    ],
+    "background_method": "edge-connected neutral white and gray, with selected enclosed gaps; intentional whites retained",
+    "background_components": [],
+    "internal_pixels_removed": 0,
+    "floor_tint_pixels_removed": 0
+  },
+  {
+    "file": "10_gekko_wingman_popcorn.png",
+    "source_dimensions": [
+      1408,
+      768
+    ],
+    "crop_box": [
+      249,
+      39,
+      1205,
+      745
+    ],
+    "background_method": "edge-connected neutral white and gray, with selected enclosed gaps; intentional whites retained",
+    "background_components": [],
+    "internal_pixels_removed": 0,
+    "floor_tint_pixels_removed": 0
+  }
+]

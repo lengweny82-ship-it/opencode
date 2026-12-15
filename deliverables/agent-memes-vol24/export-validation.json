@@ -1,0 +1,212 @@
+[
+  {
+    "file": "01_jett_noodle_wind_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      740,
+      253,
+      6260,
+      6747
+    ],
+    "transparent_pixels": 27859215,
+    "partial_alpha_pixels": 1783012,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "02_omen_fitted_sheet_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      724,
+      253,
+      6276,
+      6747
+    ],
+    "transparent_pixels": 25517347,
+    "partial_alpha_pixels": 812462,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "03_sova_drone_selfie_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      562,
+      253,
+      6438,
+      6747
+    ],
+    "transparent_pixels": 30424473,
+    "partial_alpha_pixels": 1079788,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "04_raze_paint_mishap_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      1307,
+      253,
+      5692,
+      6747
+    ],
+    "transparent_pixels": 33412576,
+    "partial_alpha_pixels": 1128258,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "05_killjoy_cable_knot_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      253,
+      542,
+      6747,
+      6457
+    ],
+    "transparent_pixels": 29776203,
+    "partial_alpha_pixels": 989637,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "06_breach_tiny_teacup_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      1189,
+      253,
+      5811,
+      6747
+    ],
+    "transparent_pixels": 29428102,
+    "partial_alpha_pixels": 835223,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "07_chamber_vending_machine_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      253,
+      281,
+      6747,
+      6719
+    ],
+    "transparent_pixels": 23143974,
+    "partial_alpha_pixels": 882775,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "08_neon_shoelace_pause_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      965,
+      253,
+      6034,
+      6747
+    ],
+    "transparent_pixels": 27253740,
+    "partial_alpha_pixels": 1623263,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "09_viper_onion_tears_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      1687,
+      253,
+      5313,
+      6747
+    ],
+    "transparent_pixels": 33658750,
+    "partial_alpha_pixels": 967966,
+    "corner_alpha_zero": true
+  },
+  {
+    "file": "10_gekko_wingman_popcorn_7000x7000.png",
+    "mode": "RGBA",
+    "size": [
+      7000,
+      7000
+    ],
+    "alpha_extrema": [
+      0,
+      255
+    ],
+    "alpha_bounding_box": [
+      253,
+      1102,
+      6747,
+      5898
+    ],
+    "transparent_pixels": 31156715,
+    "partial_alpha_pixels": 565909,
+    "corner_alpha_zero": true
+  }
+]
